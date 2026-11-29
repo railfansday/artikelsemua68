@@ -4,8 +4,20 @@
     <title>Portal Berita - Business & Policy</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for Business & Policy.</description>
-    <lastBuildDate>Sun, 29 Nov 2026 15:00:17 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 23:39:46 -0000</lastBuildDate>
     
+            <item>
+                <title>Ulysses Sequence Parallelism: Training with Million-Token Contexts</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/ulysses-sequence-parallelism-training-with-million-token-contexts-13661.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/ulysses-sequence-parallelism-training-with-million-token-contexts-13661.html</guid>
+                <description>Industry observers note that training large language models on long sequences has become essential for building capable AI systems. As models are increasingly used for tasks like document analysis, code understanding, complex reasoning, and RAG workloads, the need to process sequ...</description>
+            </item>
+            <item>
+                <title>Industry News: DeepSeek-V4: a million-token context that agents can actually use</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-deepseek-v4-a-million-token-context-that-agents-can-13636.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-deepseek-v4-a-million-token-context-that-agents-can-13636.html</guid>
+                <description>DeepSeek released V4 today. Two MoE checkpoints are on the Hub: DeepSeek-V4-Pro at 1.6T total parameters with 49B active, and DeepSeek-V4-Flash at 284B total with 13B active. Both have a 1M-token context window. The benchmark numbers are competitive, but not SOTA. It doesn't matt...</description>
+            </item>
             <item>
                 <title>Industry News: Brilliant Moves: Coffee with The Coca-Cola Manufacturer CEO Henrique Braun</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-brilliant-moves-coffee-with-the-coca-cola-manufactu-13564.html</link>
@@ -83,18 +95,6 @@
                 <link>https://railfansday.github.io/artikelsemua68/artikel/sec-announces-fiscal-year-2027-examination-priorities-13494.html</link>
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/sec-announces-fiscal-year-2027-examination-priorities-13494.html</guid>
                 <description>The Securities and Exchange Commission today announced the Division of Examinations’ Fiscal Year 2027 examination priorities. The annual report identifies key areas of focus as the Division carries out its mission to promote compliance, prevent fraud,…. → Read original article...</description>
-            </item>
-            <item>
-                <title>Latest Update: Medicare sets 2028 prices for 13 latest drugs under Biden-era law</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-medicare-sets-2028-prices-for-13-latest-drugs-under-13492.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-medicare-sets-2028-prices-for-13-latest-drugs-under-13492.html</guid>
-                <description>Drugs nearing or past patent expiration are facing steep cuts as the Inflation Reduction Act expands the number of medicines subject to cost controls. Drugs nearing or past patent expiration are facing steep cuts as the Inflation Reduction Act expands the number of medicines subj...</description>
-            </item>
-            <item>
-                <title>Two Entities Charged in $130 Million Fraud Scheme That Used False SEC Filings to Boost Investor Confidence</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/two-entities-charged-in-130-million-fraud-scheme-that-used-false--13483.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/two-entities-charged-in-130-million-fraud-scheme-that-used-false--13483.html</guid>
-                <description>The Securities and Exchange Commission today charged two foreign-operated, Colorado-incorporated entities, BG Wealth Sharing Ltd and DSJ Exchange Pty Ltd, for orchestrating a fraud scheme that used false SEC filings to boost confidence in their…. → Read original article...</description>
             </item>
 </channel>
 </rss>

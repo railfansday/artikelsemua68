@@ -4,8 +4,44 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Sun, 29 Nov 2026 15:00:17 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 23:39:46 -0000</lastBuildDate>
     
+            <item>
+                <title>Get your VLM running in 3 simple steps on Intel CPUs</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/get-your-vlm-running-in-3-simple-steps-on-intel-cpus-13730.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/get-your-vlm-running-in-3-simple-steps-on-intel-cpus-13730.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Join the AMD Open Robotics Hackathon</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/join-the-amd-open-robotics-hackathon-13712.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/join-the-amd-open-robotics-hackathon-13712.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Industry News: The Open Evaluation Standard: Benchmarking NVIDIA Nemotron 3 Nano with NeMo Evaluator</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-the-open-evaluation-standard-benchmarking-nvidia-ne-13695.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-the-open-evaluation-standard-benchmarking-nvidia-ne-13695.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>NVIDIA brings agents to life with DGX Spark and Reachy Mini</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/nvidia-brings-agents-to-life-with-dgx-spark-and-reachy-mini-13692.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/nvidia-brings-agents-to-life-with-dgx-spark-and-reachy-mini-13692.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Introducing NVIDIA Nemotron 3 Nano Omni: Long-Context Multimodal Intelligence for Documents, Audio and Video Agents</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-nvidia-nemotron-3-nano-omni-long-context-multimodal-i-13634.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-nvidia-nemotron-3-nano-omni-long-context-multimodal-i-13634.html</guid>
+                <description>Benchmark highlightsBuilding on Nemotron Nano V2 VL, Nemotron 3 Nano Omni delivers substantial visual gains and adds entirely new audio and video+audio capabilities - while also leading another open-weights omni model, Qwen3-Omni, in many domains. Sources indicate that efficiency...</description>
+            </item>
+            <item>
+                <title>Accelerating Transformers Fine-Tuning with NVIDIA NeMo AutoModel</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/accelerating-transformers-fine-tuning-with-nvidia-nemo-automodel-13596.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/accelerating-transformers-fine-tuning-with-nvidia-nemo-automodel-13596.html</guid>
+                <description>Sources indicate that huggingFace Transformers has become the foundation of the open-source AI ecosystem, and the recent Transformers v5 release strengthened it with first-class support for Mixture-of-Experts (MoE) models, now the dominant architecture for frontier models. v5 shi...</description>
+            </item>
             <item>
                 <title>NVIDIA Cosmos-H-Dreams: Bringing Real-Time Generative Simulation to Surgical Robotics</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/nvidia-cosmos-h-dreams-bringing-real-time-generative-simulation-t-13558.html</link>
@@ -60,42 +96,6 @@ for efficient inference using integer quantized neural network for inference alo
                 <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-cpu-optimized-embeddings-with-optimum-intel-and-fas-13311.html</link>
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-cpu-optimized-embeddings-with-optimum-intel-and-fas-13311.html</guid>
                 <description>It has been revealed that embedding models are useful for many applications such as retrieval, reranking, clustering, and classification. The research community has witnessed significant advancements in recent years in embedding models, leading to substantial enhancements in all ...</description>
-            </item>
-            <item>
-                <title>A Chatbot on your Laptop: Phi-2 on Intel Meteor Lake</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/a-chatbot-on-your-laptop-phi-2-on-intel-meteor-lake-13306.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/a-chatbot-on-your-laptop-phi-2-on-intel-meteor-lake-13306.html</guid>
-                <description>It has been revealed that because of their impressive abilities, large language models (LLMs) require significant computing power, which is seldom available on personal computers. Consequently, we have no choice but to deploy them on powerful bespoke AI servers hosted on-premises...</description>
-            </item>
-            <item>
-                <title>Bringing serverless GPU inference to Hugging Face owners</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/bringing-serverless-gpu-inference-to-hugging-face-owners-13301.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/bringing-serverless-gpu-inference-to-hugging-face-owners-13301.html</guid>
-                <description>Industry observers note that today, we are thrilled to announce the launch of Deploy on Cloudflare Workers AI, a new integration on the Hugging Face Hub. Deploy on Cloudflare Workers AI makes using open models as a serverless API easy, powered by state-of-the-art GPUs deployed in...</description>
-            </item>
-            <item>
-                <title>Blazing Fast SetFit Inference with 🤗 Optimum Intel on Xeon</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/blazing-fast-setfit-inference-with-optimum-intel-on-xeon-13300.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/blazing-fast-setfit-inference-with-optimum-intel-on-xeon-13300.html</guid>
-                <description>SetFit is a promising solution for a common modeling problem: how to deal with lack of labeled data for training. Developed with Hugging Face’s research partners at Intel Labs and the UKP Lab, SetFit is an efficient framework for few-shot fine-tuning of Sentence Transformers mode...</description>
-            </item>
-            <item>
-                <title>Building Cost-Efficient Enterprise RAG applications with Intel Gaudi 2 and Intel Xeon</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/building-cost-efficient-enterprise-rag-applications-with-intel-ga-13279.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/building-cost-efficient-enterprise-rag-applications-with-intel-ga-13279.html</guid>
-                <description>Industry observers note that retrieval-augmented generation (RAG) enhances text generation with a large language model by incorporating fresh domain knowledge stored in an external datastore. Separating your company data from the knowledge learned by language models during traini...</description>
-            </item>
-            <item>
-                <title>Breaking: Hugging Face on AMD Instinct MI300 GPU</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-hugging-face-on-amd-instinct-mi300-gpu-13271.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-hugging-face-on-amd-instinct-mi300-gpu-13271.html</guid>
-                <description>Join the next Hugging Cast on June 6th to ask questions to the post authors, watch a live demo deploying Llama 3 on MI300X on Azure, plus a bonus demo deploying models locally on Ryzen AI PC! Register at https://streamyard.com/watch/iMZUvJnmz8BV. At Hugging Face we want to make i...</description>
-            </item>
-            <item>
-                <title>Faster assisted generation support for Intel Gaudi</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/faster-assisted-generation-support-for-intel-gaudi-13262.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/faster-assisted-generation-support-for-intel-gaudi-13262.html</guid>
-                <description>Sources indicate that as model sizes grow, Generative AI implementations require significant inference resources. This not only increases the cost per generation, but also increases the power consumption used to serve such requests. It has been revealed that inference optimizatio...</description>
             </item>
 </channel>
 </rss>
