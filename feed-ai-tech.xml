@@ -4,97 +4,97 @@
     <title>Portal Berita - AI & Tech</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for AI & Tech.</description>
-    <lastBuildDate>Sat, 28 Nov 2026 23:18:41 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:24:08 -0000</lastBuildDate>
     
             <item>
-                <title>Ethics and Society Newsletter #6: Building Better AI: The Importance of Data Quality</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/ethics-and-society-newsletter-6-building-better-ai-the-importance-13251.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/ethics-and-society-newsletter-6-building-better-ai-the-importance-13251.html</guid>
+                <title>Proving AI’s business value: Views from PayPal Ads SVP and GM Mark Grether</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/proving-ais-business-value-views-from-paypal-ads-svp-and-gm-mark--13418.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/proving-ais-business-value-views-from-paypal-ads-svp-and-gm-mark--13418.html</guid>
+                <description>PayPal Ads’ Mark Grether describes how marketers connect technology investment to measurable outcomes by using proprietary transaction data, CMO–CFO alignment, and changes to customer journeys. → Read original article...</description>
+            </item>
+            <item>
+                <title>AI in Asia: Reimagining insurance operations through agentic AI</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/ai-in-asia-reimagining-insurance-operations-through-agentic-ai-13411.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/ai-in-asia-reimagining-insurance-operations-through-agentic-ai-13411.html</guid>
+                <description>Insurers in Asia–Pacific can realize value from agentic AI by redesigning insurance operations around what AI and agents now make possible. → Read original article...</description>
+            </item>
+            <item>
+                <title>Navigating the AI infrastructure mismatch: Equinix CEO Adaire Fox-Martin</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/navigating-the-ai-infrastructure-mismatch-equinix-ceo-adaire-fox--13409.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/navigating-the-ai-infrastructure-mismatch-equinix-ceo-adaire-fox--13409.html</guid>
+                <description>A data center sector leader discusses how shifting economics, energy constraints, and a looming connectivity bottleneck are impacting AI infrastructure development. → Read original article...</description>
+            </item>
+            <item>
+                <title>Infrastructure entrepreneurs: How HOCHTIEF captures growth with AI</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/infrastructure-entrepreneurs-how-hochtief-captures-growth-with-ai-13406.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/infrastructure-entrepreneurs-how-hochtief-captures-growth-with-ai-13406.html</guid>
+                <description>How does a 150-year-old engineering manufacturer become a growth champion? McKinsey Partner Jerome Königsfeld interviews two leaders from HOCHTIEF PPP Solutions to learn about their innovation playbook. → Read original article...</description>
+            </item>
+            <item>
+                <title>What is cloud computing? -test1</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/what-is-cloud-computing-test1-13404.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/what-is-cloud-computing-test1-13404.html</guid>
+                <description>Cloud computing allows companies to store their infrastructures remotely via the internet, ultimately reducing costs and creating value. → Read original article...</description>
+            </item>
+            <item>
+                <title>What is cloud computing? -test</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/what-is-cloud-computing-test-13403.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/what-is-cloud-computing-test-13403.html</guid>
+                <description>Cloud computing allows companies to store their infrastructures remotely via the internet, ultimately reducing costs and creating value. → Read original article...</description>
+            </item>
+            <item>
+                <title>Tech Report: Advancing US economic mobility in the age of AI</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-advancing-us-economic-mobility-in-the-age-of-ai-13399.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-advancing-us-economic-mobility-in-the-age-of-ai-13399.html</guid>
+                <description>AI could widen economic gaps in the United States—or help close them. Whether it becomes a force for opportunity depends on the choices leaders make now. → Read original article...</description>
+            </item>
+            <item>
+                <title>Physical AI is breaking out of the box</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/physical-ai-is-breaking-out-of-the-box-13398.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/physical-ai-is-breaking-out-of-the-box-13398.html</guid>
+                <description>As physical AI scales, the biggest opportunities may extend well beyond today’s most visible applications and best-funded technologies. → Read original article...</description>
+            </item>
+            <item>
+                <title>My Journey to a serverless transformers pipeline on Google Cloud</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/my-journey-to-a-serverless-transformers-pipeline-on-google-cloud-13381.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/my-journey-to-a-serverless-transformers-pipeline-on-google-cloud-13381.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Fine-tuning Florence-2 - Microsoft's Cutting-edge Vision Language Models</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/fine-tuning-florence-2-microsofts-cutting-edge-vision-language-mo-13250.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/fine-tuning-florence-2-microsofts-cutting-edge-vision-language-mo-13250.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Make LLM Fine-tuning 2x faster with Unsloth and 🤗 TRL</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/make-llm-fine-tuning-2x-faster-with-unsloth-and-trl-13346.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/make-llm-fine-tuning-2x-faster-with-unsloth-and-trl-13346.html</guid>
+                <description>According to recent reports, pulling your hair out because LLM fine-tuning is taking forever? In this post, we introduce a lightweight tool developed by the community to make LLM fine-tuning go super fast! Before diving into Unsloth, it may be helpful to read our QLoRA blog post,...</description>
             </item>
             <item>
-                <title>Welcome Gemma 2 - Google’s new open LLM</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/welcome-gemma-2-googles-new-open-llm-13248.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/welcome-gemma-2-googles-new-open-llm-13248.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Hugging Face and Google partner for open AI collaboration</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/hugging-face-and-google-partner-for-open-ai-collaboration-13338.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/hugging-face-and-google-partner-for-open-ai-collaboration-13338.html</guid>
+                <description>11/13/2025 Update: we announced a new and deeper partnership with Google Cloud to enable companies to build their own AI with open models! At Hugging Face, we want to enable all companies to build their own AI, leveraging open models and open source technologies. Our goal is to b...</description>
             </item>
             <item>
-                <title>Google Cloud TPUs made available to Hugging Face users</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/google-cloud-tpus-made-available-to-hugging-face-users-13243.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/google-cloud-tpus-made-available-to-hugging-face-users-13243.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>An Introduction to AI Secure LLM Safety Leaderboard</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/an-introduction-to-ai-secure-llm-safety-leaderboard-13337.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/an-introduction-to-ai-secure-llm-safety-leaderboard-13337.html</guid>
+                <description>According to recent reports, given the widespread adoption of LLMs, it is critical to understand their safety and risks in different scenarios before extensive deployments in the real world. In particular, the US Whitehouse has published an executive order on safe, secure, and tr...</description>
             </item>
             <item>
-                <title>Tech Report: Google releases Gemma 2 2B, ShieldGemma and Gemma Scope</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-google-releases-gemma-2-2b-shieldgemma-and-gemma-scop-13229.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-google-releases-gemma-2-2b-shieldgemma-and-gemma-scop-13229.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Constitutional AI with Open LLMs</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/constitutional-ai-with-open-llms-13331.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/constitutional-ai-with-open-llms-13331.html</guid>
+                <description>Sources indicate that since the launch of ChatGPT in 2022, we have seen tremendous progress in LLMs, ranging from the release of powerful pretrained models like Llama 2 and Mixtral, to the development of upcoming alignment techniques like Direct Preference Optimization. However, ...</description>
             </item>
             <item>
-                <title>Deploy Meta Llama 3.1 405B on Google Cloud Vertex AI</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/deploy-meta-llama-31-405b-on-google-cloud-vertex-ai-13221.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/deploy-meta-llama-31-405b-on-google-cloud-vertex-ai-13221.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>From OpenAI to Open LLMs with Messages API on Hugging Face</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/from-openai-to-open-llms-with-messages-api-on-hugging-face-13328.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/from-openai-to-open-llms-with-messages-api-on-hugging-face-13328.html</guid>
+                <description>We are excited to introduce the Messages API to provide OpenAI compatibility with Text Generation Inference (TGI) and Inference Endpoints. It has been revealed that starting with version 1.4.0, TGI offers an API compatible with the OpenAI Chat Completion API. The new Messages API...</description>
             </item>
             <item>
-                <title>🇨🇿 BenCzechMark - Can your LLM Understand Czech?</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/benczechmark-can-your-llm-understand-czech-13207.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/benczechmark-can-your-llm-understand-czech-13207.html</guid>
-                <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>Industry News: A Short Summary of Chinese AI Global Expansion</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-a-short-summary-of-chinese-ai-global-expansion-13206.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-a-short-summary-of-chinese-ai-global-expansion-13206.html</guid>
-                <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>Scaling AI-based Data Processing with Hugging Face + Dask</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/scaling-ai-based-data-processing-with-hugging-face-dask-13202.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/scaling-ai-based-data-processing-with-hugging-face-dask-13202.html</guid>
-                <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>Hugging Face Teams Up with Protect AI: Enhancing Model Security for the ML Community</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/hugging-face-teams-up-with-protect-ai-enhancing-model-security-fo-13192.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/hugging-face-teams-up-with-protect-ai-enhancing-model-security-fo-13192.html</guid>
-                <description>We are pleased to announce our partnership with Protect AI, as part of our long-standing commitment to provide a safe and reliable platform for the ML community. Protect AI is a tech giant founded with a mission to create a safer AI-powered world. They are developing powerful too...</description>
-            </item>
-            <item>
-                <title>Breaking: Introducing HUGS - Scale your AI with Open Models</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-introducing-hugs-scale-your-ai-with-open-models-13190.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-introducing-hugs-scale-your-ai-with-open-models-13190.html</guid>
-                <description>September 2025 Update: We no longer offer HUGS model deployment containers. To easily deploy optimized Hugging Face model in your infra, check out the Dell Enterprise Hub and the Hugging Face Collection in Azure AI Foundry. Today, we are thrilled to announce the launch of Hugging...</description>
-            </item>
-            <item>
-                <title>Industry News: Expert Support case study: Bolstering a RAG app with LLM-as-a-Judge</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-expert-support-case-study-bolstering-a-rag-app-with-13187.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-expert-support-case-study-bolstering-a-rag-app-with-13187.html</guid>
-                <description>It has been revealed that this is a guest blog post authored by Digital Green. Digital green is participating in a CGIAR-led collaboration to bring agricultural support to smallholder farmers. Industry observers note that there are an estimated 500 million smallholder farmers glo...</description>
-            </item>
-            <item>
-                <title>Industry News: Letting Large Models Debate: The First Multilingual LLM Debate Competition</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-letting-large-models-debate-the-first-multilingual--13178.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-letting-large-models-debate-the-first-multilingual--13178.html</guid>
-                <description>Industry observers note that current static evaluations and user-driven arenas have exhibited their limitations and biases in the previous year. Here, we explore a novel way to evaluate LLMs: debate. Debate is an excellent way to showcase reasoning strength and language abilities...</description>
-            </item>
-            <item>
-                <title>Open Source Developers Guide to the EU AI Act</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/open-source-developers-guide-to-the-eu-ai-act-13174.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/open-source-developers-guide-to-the-eu-ai-act-13174.html</guid>
-                <description>It has been revealed that the EU AI Act, the world’s first comprehensive legislation on artificial intelligence, has officially come into force, and it’s set to impact the way we develop and use AI – including in the open source community. If you’re an open source developer navig...</description>
-            </item>
-            <item>
-                <title>Investing in Performance: Fine-tune small models with LLM insights  - a CFM case study</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/investing-in-performance-fine-tune-small-models-with-llm-insights-13173.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/investing-in-performance-fine-tune-small-models-with-llm-insights-13173.html</guid>
-                <description>Overview: This article presents a deep dive into Capital Fund Management’s (CFM) use of open-source large language models (LLMs) and the Hugging Face (HF) ecosystem to optimize Named Entity Recognition (NER) for financial data. By leveraging LLM-assisted labeling with HF Inferenc...</description>
+                <title>AMD Pervasive AI Developer Contest!</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/amd-pervasive-ai-developer-contest-13327.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/amd-pervasive-ai-developer-contest-13327.html</guid>
+                <description>AMD and Hugging Face are actively engaged in helping developers seamlessly deploy cutting-edge AI models on AMD hardware. This year, AMD takes their commitment one step further by providing developers free, hands-on access to state-of-the-art AMD hardware through their recently c...</description>
             </item>
 </channel>
 </rss>
