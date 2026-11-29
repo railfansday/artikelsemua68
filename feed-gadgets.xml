@@ -4,8 +4,17 @@
     <title>Portal Berita - Gadgets</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for Gadgets.</description>
-    <lastBuildDate>Sun, 29 Nov 2026 05:24:08 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:00:17 -0000</lastBuildDate>
     
+            <item>
+                <title>Tech Report: AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-anylanguagemodel-10-one-year-of-local-models-on-apple-13532.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-anylanguagemodel-10-one-year-of-local-models-on-apple-13532.html</guid>
+                <description>Last November, we introduced AnyLanguageModel on this blog:
+a drop-in replacement for Apple's Foundation Models framework
+that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
+but weren't always sure how to get...</description>
+            </item>
             <item>
                 <title>Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--12921.html</link>
@@ -35,15 +44,6 @@
                 <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-12554.html</link>
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-12554.html</guid>
                 <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>Breaking: AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-anylanguagemodel-10-one-year-of-local-models-on-apple-pl-12378.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-anylanguagemodel-10-one-year-of-local-models-on-apple-pl-12378.html</guid>
-                <description>According to recent reports, last November, we introduced AnyLanguageModel on this blog:
-a drop-in replacement for Apple's Foundation Models framework
-that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
-but w...</description>
             </item>
 </channel>
 </rss>
