@@ -4,14 +4,77 @@
     <title>Portal Berita - EV & Auto</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for EV & Auto.</description>
-    <lastBuildDate>Sat, 28 Nov 2026 01:01:49 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:00:47 -0000</lastBuildDate>
     
             <item>
-                <title>Kairos: Fast and Reliable Symbolic Task Planning for Autonomous Robots</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/kairos-fast-and-reliable-symbolic-task-planning-for-autonomous-ro-11821.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/kairos-fast-and-reliable-symbolic-task-planning-for-autonomous-ro-11821.html</guid>
-                <description>arXiv:2610.39454v3 Announce Type: replace 
-Abstract: Robots that plan while they act need a task planner that reads the models their designers write, answers within milliseconds, and states what each answer means. Models are written in the Planning Domain Definition Language (PDD...</description>
+                <title>CARLA-GS: Decoupling Representation, Reasoning, and Physics Simulation for Autonomous Driving Corner-Case Synthesis</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/carla-gs-decoupling-representation-reasoning-and-physics-simulati-14803.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/carla-gs-decoupling-representation-reasoning-and-physics-simulati-14803.html</guid>
+                <description>arXiv:2607.07601v2 Announce Type: replace-cross 
+Abstract: Safety evaluation for autonomous driving is dominated by rare, safety-critical interactions, motivating simulators that can deliberately synthesize corner cases with photorealistic observations. Corner-case generation is ...</description>
+            </item>
+            <item>
+                <title>Industry News: GuidedWAM: Training-Free Energy Guidance for World Action Models in Autonomous Driving</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-guidedwam-training-free-energy-guidance-for-world-a-14704.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-guidedwam-training-free-energy-guidance-for-world-a-14704.html</guid>
+                <description>arXiv:2611.07912v2 Announce Type: replace 
+Abstract: World action models (WAMs) for autonomous driving couple the driving policy and the visual world model in a single generative network whose objectives are fixed post-training. Conditioning on a newly introduced driving objectiv...</description>
+            </item>
+            <item>
+                <title>IRadiDINO: Radiometric Variation-Aware Domain Generalization for Aerial Thermal Infrared Vehicle Detection</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/iradidino-radiometric-variation-aware-domain-generalization-for-a-14586.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/iradidino-radiometric-variation-aware-domain-generalization-for-a-14586.html</guid>
+                <description>arXiv:2611.37092v1 Announce Type: cross 
+Abstract: Cross-dataset UAV-borne thermal infrared vehicle detection suffers from radiometric shifts and complex background interference, which alter vehicle responses and create false local features, degrading detection. While vision foun...</description>
+            </item>
+            <item>
+                <title>BoschDreams-7V: Controllable Surround-View Video World Model for Long-Horizon Autonomous Driving</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/boschdreams-7v-controllable-surround-view-video-world-model-for-l-14528.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/boschdreams-7v-controllable-surround-view-video-world-model-for-l-14528.html</guid>
+                <description>In a recent development, arXiv:2611.36334v1 Announce Type: cross 
+Abstract: Closed-loop validation of autonomous driving requires surround-camera video streams that preserve 3D geometric coherence across overlapping views, remain visually stable over multi-minute rollouts, respon...</description>
+            </item>
+            <item>
+                <title>A 360 Vision Dataset for Two-Wheeler-Centric Autonomous Driving in Mixed Traffic</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/a-360-vision-dataset-for-two-wheeler-centric-autonomous-driving-i-14474.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/a-360-vision-dataset-for-two-wheeler-centric-autonomous-driving-i-14474.html</guid>
+                <description>Recent findings suggest that arXiv:2611.35802v1 Announce Type: cross 
+Abstract: A scooter observes traffic from a low viewpoint that tilts through turns, with nearby road users visible beside and behind the rider. We introduce Indi2Go, a dataset of Indian mixed traffic collected ...</description>
+            </item>
+            <item>
+                <title>Breaking: Integrating Simulation and Machine Learning for Autonomous Aerial Combat Agents</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-integrating-simulation-and-machine-learning-for-autonomo-14421.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-integrating-simulation-and-machine-learning-for-autonomo-14421.html</guid>
+                <description>Recent findings suggest that arXiv:2611.35490v1 Announce Type: cross 
+Abstract: This work presents a research framework that brings together detailed simulation and machine learning to improve decision support and autonomy for aerial vehicles, with beyond-visual-range (BVR) air c...</description>
+            </item>
+            <item>
+                <title>Vehicle-Dynamics-Aware Motion Planning for Pothole-Hazard Mitigation</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/vehicle-dynamics-aware-motion-planning-for-pothole-hazard-mitigat-14369.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/vehicle-dynamics-aware-motion-planning-for-pothole-hazard-mitigat-14369.html</guid>
+                <description>Sources indicate that arXiv:2611.35065v1 Announce Type: cross 
+Abstract: Potholes, recognized as the second most frequent pre-crash event, compromise traffic safety, vehicle structural integrity, and ride comfort. Existing countermeasures, primarily active suspension control and ...</description>
+            </item>
+            <item>
+                <title>Fixed modal compression makes delay-augmented covariance estimable for motor-imagery EEG decoding: a cross-disciplinary benchmark</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/fixed-modal-compression-makes-delay-augmented-covariance-estimabl-14345.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/fixed-modal-compression-makes-delay-augmented-covariance-estimabl-14345.html</guid>
+                <description>arXiv:2611.34959v1 Announce Type: cross 
+Abstract: Motor-imagery EEG decoders usually rely on spatial filters, band powers or covariance matrices. A delay-augmented covariance matrix (ACM) adds short-lag dynamics to that object but grows quadratically with channel count and becom...</description>
+            </item>
+            <item>
+                <title>Industry News: CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-cytocoscientist-within-task-recursive-self-improvem-14311.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-cytocoscientist-within-task-recursive-self-improvem-14311.html</guid>
+                <description>Industry observers note that arXiv:2611.37495v1 Announce Type: upcoming 
+Abstract: We present CytoCoScientist, an autonomous biological research system built for long-horizon scientific exploration that realizes within-task recursive self-improvement (RSI) under fixed model param...</description>
+            </item>
+            <item>
+                <title>Agree to Disagree: Multimodal Autonomous Negotiation and Calibration for Entity Representation Learning</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/agree-to-disagree-multimodal-autonomous-negotiation-and-calibrati-14259.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/agree-to-disagree-multimodal-autonomous-negotiation-and-calibrati-14259.html</guid>
+                <description>According to recent reports, arXiv:2611.36986v1 Announce Type: upcoming 
+Abstract: Learning high-quality multimodal entity representations is essential for advancing reasoning tasks such as multimodal knowledge graph completion (MMKGC). However, rigid alignment in existing fusion...</description>
             </item>
 </channel>
 </rss>

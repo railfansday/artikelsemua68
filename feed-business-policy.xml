@@ -4,8 +4,42 @@
     <title>Portal Berita - Business & Policy</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for Business & Policy.</description>
-    <lastBuildDate>Mon, 30 Nov 2026 18:14:49 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:00:47 -0000</lastBuildDate>
     
+            <item>
+                <title>Nemotron-CC-Math: A 133 Billion-Token-Scale High Quality Math Pretraining Dataset</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/nemotron-cc-math-a-133-billion-token-scale-high-quality-math-pret-14743.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/nemotron-cc-math-a-133-billion-token-scale-high-quality-math-pret-14743.html</guid>
+                <description>arXiv:2508.15096v2 Announce Type: replace-cross 
+Abstract: Pretraining large language models (LLMs) on high-quality, structured data such as mathematics and code, substantially enhances reasoning capabilities. However, existing math-focused datasets built from Common Crawl suffer...</description>
+            </item>
+            <item>
+                <title>MixTraining: A Better Trade-Off Between Compute and Performance</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/mixtraining-a-better-trade-off-between-compute-and-performance-14734.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/mixtraining-a-better-trade-off-between-compute-and-performance-14734.html</guid>
+                <description>arXiv:2502.19513v3 Announce Type: replace-cross 
+Abstract: Integrating self-supervised learning (SSL) prior to supervised learning (SL) is a prevalent strategy for enhancing model performance, especially in scenarios with limited labeled data. Nonetheless, this approach inherentl...</description>
+            </item>
+            <item>
+                <title>Retention You Can Predict, Scope and Delete: a $(\mu,\gamma,T)$ Law and a Structural Deletion Guarantee for a Physics-Structured Memory Store</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/retention-you-can-predict-scope-and-delete-a-mugammat-law-and-a-s-14354.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/retention-you-can-predict-scope-and-delete-a-mugammat-law-and-a-s-14354.html</guid>
+                <description>Sources indicate that arXiv:2611.34987v1 Announce Type: cross 
+Abstract: Deployed memory systems enforce retention with explicit bookkeeping: decay factors, expiry timestamps, or learned forget gates decide when an entry expires. However, these rules do not specify the rate at wh...</description>
+            </item>
+            <item>
+                <title>Resolving Multi-Goal Trade-Offs in Single-Pass Decision Models: Selten's Aspiration Adaptation and the Bartleby Refusal</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/resolving-multi-goal-trade-offs-in-single-pass-decision-models-se-14222.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/resolving-multi-goal-trade-offs-in-single-pass-decision-models-se-14222.html</guid>
+                <description>arXiv:2611.36690v1 Announce Type: fresh 
+Abstract: Single-pass decision models evaluate typed readout heads (choice, noul, score) in one O(1) forward pass. We prove and show empirically that training unconditioned heads under proper scoring rules over conflicting goals forces the...</description>
+            </item>
+            <item>
+                <title>Trade groups to set standards</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/trade-groups-to-set-standards-14072.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/trade-groups-to-set-standards-14072.html</guid>
+                <description>Several payments industry groups are convening fintech firms and banks to simplify the process of vetting and accessing third parties. Several payments industry groups are convening fintech firms and banks to simplify the process of vetting and accessing third parties. → Read ori...</description>
+            </item>
             <item>
                 <title>Latest Update: BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-botpsy-on-device-personal-assistant-with-a-sub-bill-13952.html</link>
@@ -65,36 +99,6 @@
                 <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-deepseek-v4-a-million-token-context-that-agents-can-13636.html</link>
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-deepseek-v4-a-million-token-context-that-agents-can-13636.html</guid>
                 <description>DeepSeek released V4 today. Two MoE checkpoints are on the Hub: DeepSeek-V4-Pro at 1.6T total parameters with 49B active, and DeepSeek-V4-Flash at 284B total with 13B active. Both have a 1M-token context window. The benchmark numbers are competitive, but not SOTA. It doesn't matt...</description>
-            </item>
-            <item>
-                <title>Industry News: Brilliant Moves: Coffee with The Coca-Cola Manufacturer CEO Henrique Braun</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-brilliant-moves-coffee-with-the-coca-cola-manufactu-13564.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-brilliant-moves-coffee-with-the-coca-cola-manufactu-13564.html</guid>
-                <description>The Coca-Cola Company’s Henrique Braun and McKinsey’s Vik Malhotra discuss how an enduring institution keeps moving forward, and why staying constructively discontented may be the secret to staying relevant. → Read original article...</description>
-            </item>
-            <item>
-                <title>SEC Charges Meyer Global Management and Its CEO With Defrauding Retail Investors in Private Funds That Held Interests in SpaceX and Other Pre-IPO Securities</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/sec-charges-meyer-global-management-and-its-ceo-with-defrauding-r-13549.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/sec-charges-meyer-global-management-and-its-ceo-with-defrauding-r-13549.html</guid>
-                <description>Sources indicate that the Securities and Exchange Commission today charged private fund adviser Meyer Global Management LLC (MGM) and its CEO, Owen E.H. Meyer, with defrauding investors and MGM-managed funds in connection with investments in SpaceX and other pre-IPO…. → Read orig...</description>
-            </item>
-            <item>
-                <title>Latest Update: SEC’s Division of Examinations Reveals New Exam Handbook</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-secs-division-of-examinations-reveals-new-exam-hand-13547.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-secs-division-of-examinations-reveals-new-exam-hand-13547.html</guid>
-                <description>The Securities and Exchange Commission’s Division of Examinations today published its upcoming handbook, “The SEC Exam Handbook: A Practical Guide on Process and Engagement,” which replaces and expands upon the previous examination brochure by providing…. → Read original article...</description>
-            </item>
-            <item>
-                <title>SEC Proposal Would Address How Investment Advisers and Funds Can Custody Crypto Assets Under the Federal Securities Laws</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/sec-proposal-would-address-how-investment-advisers-and-funds-can--13542.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/sec-proposal-would-address-how-investment-advisers-and-funds-can--13542.html</guid>
-                <description>According to recent reports, the Securities and Exchange Commission today proposed fresh rules and amendments to provide a tailored framework for the custody of crypto assets for registered investment advisers and regulated funds, i.e. registered investment companies and business...</description>
-            </item>
-            <item>
-                <title>SEC Coordinates with Global Financial Regulators to Raise Fraud Awareness During World Investor Week</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/sec-coordinates-with-global-financial-regulators-to-raise-fraud-a-13538.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/sec-coordinates-with-global-financial-regulators-to-raise-fraud-a-13538.html</guid>
-                <description>In a recent development, the Securities and Exchange Commission, in coordination with other U.S. and global financial regulators, today issued a joint investor bulletin as part of World Investor Week (WIW). The bulletin encourages investors to be resilient in changing…. → Read or...</description>
             </item>
 </channel>
 </rss>

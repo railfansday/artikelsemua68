@@ -4,191 +4,216 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Mon, 30 Nov 2026 18:14:49 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:00:47 -0000</lastBuildDate>
     
         <item>
-            <title>Author Talks: Defining customer needs locally to create global value</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/author-talks-defining-customer-needs-locally-to-create-global-val-14062.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/author-talks-defining-customer-needs-locally-to-create-global-val-14062.html</guid>
-            <description>It has been revealed that what is one of the biggest mistakes companies make when designing products? Dartmouth’s Vijay Govindarajan outlines a playbook for high-performance, low-cost innovations that scale across markets. → Read original article...</description>
+            <title>AI economics in action: What four companies have done and learned</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/ai-economics-in-action-what-four-companies-have-done-and-learned-14895.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/ai-economics-in-action-what-four-companies-have-done-and-learned-14895.html</guid>
+            <description>As the cost of AI increases, some companies have found a way to lower expenses and improve outcomes. → Read original article...</description>
         </item>
         <item>
-            <title>Building pharma’s laboratory of the future</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/building-pharmas-laboratory-of-the-future-14061.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/building-pharmas-laboratory-of-the-future-14061.html</guid>
-            <description>Leading biopharma organizations are integrating artificial intelligence and physical automation into their laboratories to escape the R&amp;D productivity trap. → Read original article...</description>
+            <title>Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/maco-rl-scaling-agent-capabilities-with-mixed-task-reinforcement--14894.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/maco-rl-scaling-agent-capabilities-with-mixed-task-reinforcement--14894.html</guid>
+            <description>arXiv:2611.34703v2 Announce Type: replace-cross 
+Abstract: Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra distillation stage. Despite it...</description>
         </item>
         <item>
-            <title>Tech Report: Is Japan due for a business reset?</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-is-japan-due-for-a-business-reset-14060.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-is-japan-due-for-a-business-reset-14060.html</guid>
-            <description>After three decades of stagnant economic growth, a new McKinsey report shows how Japan could unlock its potential through a new era of corporate dynamism. → Read original article...</description>
+            <title>Industry News: Evacuation Traffic Prediction for Dynamic Transportation Networks over Multiple Hurricanes: A Generalized Graph Learning Approach</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-evacuation-traffic-prediction-for-dynamic-transport-14893.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-evacuation-traffic-prediction-for-dynamic-transport-14893.html</guid>
+            <description>Recent findings suggest that arXiv:2611.34687v2 Announce Type: replace-cross 
+Abstract: High traffic demand during hurricane evacuations causes severe congestion on major highways, leading to delays and safety risks for evacuees. Predicting evacuation traffic in real-time can sig...</description>
         </item>
         <item>
-            <title>Industry News: The unit of activation: How industrial companies can make AI work</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-the-unit-of-activation-how-industrial-companies-can-14059.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-the-unit-of-activation-how-industrial-companies-can-14059.html</guid>
-            <description>It has been revealed that industrial companies won’t unlock AI’s full potential by adding upcoming tools to old processes. They need to redesign workflows—and a practical way to make that transformation happen. → Read original article...</description>
+            <title>Motion Beyond Pixels: Learning Future Visual Representations for Object-Centric Dynamics</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/motion-beyond-pixels-learning-future-visual-representations-for-o-14892.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/motion-beyond-pixels-learning-future-visual-representations-for-o-14892.html</guid>
+            <description>arXiv:2611.34644v2 Announce Type: replace-cross 
+Abstract: Many embodied world models predict future states in latent spaces optimized for RGB reconstruction, which do not explicitly prioritize object-level semantics and geometry relevant to motion generation. We present MotionRe...</description>
         </item>
         <item>
-            <title>What it really takes to get value from AI: Highlights from McKinsey Media Day</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/what-it-really-takes-to-get-value-from-ai-highlights-from-mckinse-14058.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/what-it-really-takes-to-get-value-from-ai-highlights-from-mckinse-14058.html</guid>
-            <description>In a recent development, companies are pouring money into AI, but few see returns. McKinsey leaders explain what separates the few—from picking problems to redesigning roles. → Read original article...</description>
+            <title>Latest Update: LUDIUS: A Benchmark for Embodied Social Intelligence in Everyday Human-Robot Interactions</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-ludius-a-benchmark-for-embodied-social-intelligence-14891.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-ludius-a-benchmark-for-embodied-social-intelligence-14891.html</guid>
+            <description>According to recent reports, arXiv:2611.34328v2 Announce Type: replace-cross 
+Abstract: Social intelligence in a robot requires interpreting a situation from the perspectives of the people involved and using that understanding to decide when and how to act. We introduce LUDIUS, a...</description>
         </item>
         <item>
-            <title>Tech Report: How cash optimization can make AI pay for itself</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-how-cash-optimization-can-make-ai-pay-for-itself-14057.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-how-cash-optimization-can-make-ai-pay-for-itself-14057.html</guid>
-            <description>Sources indicate that manufacturers don’t have to choose between protecting the balance sheet and investing in AI. The technology itself can help free up cash—and fund the next wave of AI and automation. → Read original article...</description>
+            <title>Weakly Conditioned Diffusion Model Augmentation for Prostate Segmentation</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/weakly-conditioned-diffusion-model-augmentation-for-prostate-segm-14890.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/weakly-conditioned-diffusion-model-augmentation-for-prostate-segm-14890.html</guid>
+            <description>Recent findings suggest that arXiv:2611.34230v2 Announce Type: replace-cross 
+Abstract: Deep learning models for prostate MRI segmentation often struggle to generalize when trained on limited heterogeneous data, leading to boundary errors and over-segmentation. We present an augm...</description>
         </item>
         <item>
-            <title>How M Group built a platform-led operating model to deliver better and faster outcomes for its clients</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/how-m-group-built-a-platform-led-operating-model-to-deliver-bette-14056.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/how-m-group-built-a-platform-led-operating-model-to-deliver-bette-14056.html</guid>
-            <description>Working with McKinsey, UK infrastructure services company M Group redesigned its operating model to improve productivity, service quality, and scalability. By standardizing operational support while preserving local flexibility, the company is delivering better outcomes for clien...</description>
+            <title>Latest Update: MolGPAO: Molecular Generative Pre-trained Autoregressive Octrees with Seamless Speculative Decoding</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-molgpao-molecular-generative-pre-trained-autoregres-14889.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-molgpao-molecular-generative-pre-trained-autoregres-14889.html</guid>
+            <description>Industry observers note that arXiv:2611.33985v2 Announce Type: replace-cross 
+Abstract: Autoregressive generation over adaptive three-dimensional octrees offers an intrinsic $\mathcal{O}(N \log N)$ spatial sparsity advantage over dense $\mathcal{O}(N^2)$ diffusion and flow-matchi...</description>
         </item>
         <item>
-            <title>🧨 Stable Diffusion  in JAX / Flax !</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/stable-diffusion-in-jax-flax-14055.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/stable-diffusion-in-jax-flax-14055.html</guid>
-            <description>Content not available. → Read original article...</description>
+            <title>Industry News: Pitfalls of Dependency-Ready Decoding for Masked Diffusion Language Models</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-pitfalls-of-dependency-ready-decoding-for-masked-di-14888.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-pitfalls-of-dependency-ready-decoding-for-masked-di-14888.html</guid>
+            <description>It has been revealed that arXiv:2611.33823v2 Announce Type: replace-cross 
+Abstract: Masked diffusion models (MDMs) have shown strong performance on structured reasoning tasks such as Sudoku, Trip Planning, and Countdown. MDMs introduce a freedom in the order in which tokens may ...</description>
         </item>
         <item>
-            <title>Getting Started with Hugging Face Inference Endpoints</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/getting-started-with-hugging-face-inference-endpoints-14054.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/getting-started-with-hugging-face-inference-endpoints-14054.html</guid>
-            <description>Training machine learning models has become quite simple, especially with the rise of pre-trained models and transfer learning. OK, sometimes it's not that simple, but at least, training models will never break critical applications, and make customers unhappy about your quality ...</description>
+            <title>Formalization, Transparency, and Collusion in Open-Source Game Theory</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/formalization-transparency-and-collusion-in-open-source-game-theo-14887.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/formalization-transparency-and-collusion-in-open-source-game-theo-14887.html</guid>
+            <description>It has been revealed that arXiv:2611.33193v2 Announce Type: replace-cross 
+Abstract: Cooperation among AI agents will undermine alignment protocols when it takes the form of collusion. Under these protocols, agents often have some information about one another, and how much they ...</description>
         </item>
         <item>
-            <title>MTEB: Massive Text Embedding Benchmark</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/mteb-massive-text-embedding-benchmark-14053.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/mteb-massive-text-embedding-benchmark-14053.html</guid>
-            <description>MTEB is a massive benchmark for measuring the performance of text embedding models on diverse embedding tasks. The 🥇 leaderboard provides a holistic view of the best text embedding models out there on a variety of tasks. The 📝 paper gives background on the tasks and datasets in M...</description>
+            <title>Blaming the Machine, Billing the Victim? How Mock Jurors Reassign Fault from Generative AI Systems and Respond to Liability Cliffs in Tort</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/blaming-the-machine-billing-the-victim-how-mock-jurors-reassign-f-14886.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/blaming-the-machine-billing-the-victim-how-mock-jurors-reassign-f-14886.html</guid>
+            <description>arXiv:2611.32188v2 Announce Type: replace-cross 
+Abstract: Generative AI complicates tort liability attribution when people blame a generative AI system that cannot itself bear legally relevant fault. We investigate where this blame goes when fault must be allocated among legal p...</description>
         </item>
         <item>
-            <title>Latest Update: From PyTorch DDP to Accelerate to Trainer, mastery of distributed training with ease</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-from-pytorch-ddp-to-accelerate-to-trainer-mastery-o-14052.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-from-pytorch-ddp-to-accelerate-to-trainer-mastery-o-14052.html</guid>
-            <description>Sources indicate that this tutorial assumes you have a basic understanding of PyTorch and how to train a simple model. It will showcase training on multiple GPUs through a process called Distributed Data Parallelism (DDP) through three different levels of increasing abstraction:....</description>
+            <title>Agentic Discovery of Soundness Bugs in Safe Rust Bindings</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/agentic-discovery-of-soundness-bugs-in-safe-rust-bindings-14885.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/agentic-discovery-of-soundness-bugs-in-safe-rust-bindings-14885.html</guid>
+            <description>It has been revealed that arXiv:2611.31813v2 Announce Type: replace-cross 
+Abstract: Rust crates confine unsafe calls into C and C++ code behind safe interfaces that must uphold Rust's invariants. If an interface encodes a rule of the code beneath it too weakly, a program in pure...</description>
         </item>
         <item>
-            <title>Evaluating Language Model Bias with 🤗 Evaluate</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/evaluating-language-model-bias-with-evaluate-14051.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/evaluating-language-model-bias-with-evaluate-14051.html</guid>
-            <description>Industry observers note that while the size and capabilities of large language models have drastically increased over the past couple of years, so too has the concern around biases imprinted into these models and their training data. In fact, many popular language models have bee...</description>
+            <title>FoveaWAM: Role-Aware 4D World-Action Modeling for Dynamic Manipulation</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/foveawam-role-aware-4d-world-action-modeling-for-dynamic-manipula-14884.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/foveawam-role-aware-4d-world-action-modeling-for-dynamic-manipula-14884.html</guid>
+            <description>arXiv:2611.31705v2 Announce Type: replace-cross 
+Abstract: To manipulate a moving object, a policy must predict the scene at the moment its action executes, yet every millisecond spent predicting pushes that moment further away. Scene-level forecasts are computationally expensive...</description>
         </item>
         <item>
-            <title>Tech Report: Accelerate your models with 🤗 Optimum Intel and OpenVINO</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-accelerate-your-models-with-optimum-intel-and-openvin-14050.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-accelerate-your-models-with-optimum-intel-and-openvin-14050.html</guid>
-            <description>Industry observers note that last July, we announced that Intel and Hugging Face would collaborate on building state-of-the-art yet simple hardware acceleration tools for Transformer models. ​
-Today, we are very happy to announce that we added Intel OpenVINO to Optimum Intel. You...</description>
+            <title>Breaking: Learning Neurovascular Codes for EEG-to-fMRI Synthesis</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-learning-neurovascular-codes-for-eeg-to-fmri-synthesis-14883.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-learning-neurovascular-codes-for-eeg-to-fmri-synthesis-14883.html</guid>
+            <description>arXiv:2611.31194v2 Announce Type: replace-cross 
+Abstract: In this paper, we introduce Neurovascular Codes as shared EEG representations for fMRI generation. We first train a separate EEG encoder to predict each fMRI signal, learning target-specific temporal and spectral features...</description>
         </item>
         <item>
-            <title>Fine-Tune Whisper For Multilingual ASR with 🤗 Transformers</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/fine-tune-whisper-for-multilingual-asr-with-transformers-14049.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/fine-tune-whisper-for-multilingual-asr-with-transformers-14049.html</guid>
-            <description>In this blog, we present a step-by-step guide on fine-tuning Whisper 
-for any multilingual ASR dataset using Hugging Face 🤗 Transformers. This blog 
-provides in-depth explanations of the Whisper model, the Common Voice dataset and 
-the theory behind fine-tuning, with accompanying...</description>
+            <title>Attention Temperature Confounds Zero-Shot Context Extension</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/attention-temperature-confounds-zero-shot-context-extension-14882.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/attention-temperature-confounds-zero-shot-context-extension-14882.html</guid>
+            <description>In a recent development, arXiv:2611.31113v2 Announce Type: replace-cross 
+Abstract: A training-time attention change is usually judged for zero-shot context extension against a dense baseline beyond the training length at the default temperature, $\tau = 1$. The outcome depends o...</description>
         </item>
         <item>
-            <title>Industry News: Training Stable Diffusion with Dreambooth using Diffusers</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-training-stable-diffusion-with-dreambooth-using-dif-14048.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-training-stable-diffusion-with-dreambooth-using-dif-14048.html</guid>
-            <description>According to recent reports, dreambooth is a technique to teach upcoming concepts to Stable Diffusion using a specialized form of fine-tuning. Some people have been using it with a few of their photos to place themselves in fantastic situations, while others are using it to incor...</description>
+            <title>DKnown-Jev-2: Article-Level Answer-Evidence Classification and Efficient Inference with a Pre-trained Language Model</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/dknown-jev-2-article-level-answer-evidence-classification-and-eff-14881.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/dknown-jev-2-article-level-answer-evidence-classification-and-eff-14881.html</guid>
+            <description>arXiv:2611.31056v2 Announce Type: replace-cross 
+Abstract: Evidence selection in normative knowledge question answering requires determining whether a candidate article contains content that directly supports an answer under the applicable conditions of the question. We present D...</description>
         </item>
         <item>
-            <title>Introducing our new pricing</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-our-new-pricing-14047.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-our-new-pricing-14047.html</guid>
-            <description>As you might have noticed, our pricing page has changed a lot recently. According to recent reports, first of all, we are sunsetting the Paid tier of the Inference API service. The Inference API will still be available for everyone to use for free. But if you're looking for a fas...</description>
+            <title>Industry News: CyberDualEval: Measuring Dual-Use Cyber Risks in Frontier Language Models</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-cyberdualeval-measuring-dual-use-cyber-risks-in-fro-14880.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-cyberdualeval-measuring-dual-use-cyber-risks-in-fro-14880.html</guid>
+            <description>In a recent development, arXiv:2611.30533v2 Announce Type: replace-cross 
+Abstract: While frontier language models are becoming capable cybersecurity assistants, they also create a dual-use cyber risk: the same capabilities that help defenders identify and analyze vulnerabilities...</description>
         </item>
         <item>
-            <title>Latest Update: Generating Human-level Text with Contrastive Search in Transformers 🤗</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-generating-human-level-text-with-contrastive-search-14046.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-generating-human-level-text-with-contrastive-search-14046.html</guid>
-            <description>Natural language generation (i.e. text generation) is one of the core tasks in natural language processing (NLP). In this blog, we introduce the current state-of-the-art decoding method, Contrastive Search, for neural text generation. Contrastive search is originally proposed in ...</description>
+            <title>sudo L7: Can Coding Agents Act Like Staff Engineers?</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/sudo-l7-can-coding-agents-act-like-staff-engineers-14879.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/sudo-l7-can-coding-agents-act-like-staff-engineers-14879.html</guid>
+            <description>In a recent development, arXiv:2611.30517v2 Announce Type: replace-cross 
+Abstract: Coding agents can now turn a well-specified ticket into a patch that passes its tests. Experienced engineers also notice risks the request never mentioned, question flawed premises, reuse what alr...</description>
         </item>
         <item>
-            <title>Sentiment Analysis on Encrypted Data with Homomorphic Encryption</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/sentiment-analysis-on-encrypted-data-with-homomorphic-encryption-14045.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/sentiment-analysis-on-encrypted-data-with-homomorphic-encryption-14045.html</guid>
-            <description>In a recent development, it is well-known that a sentiment analysis model determines whether a text is positive, negative, or neutral. However, this process typically requires access to unencrypted text, which can pose privacy concerns. In a recent development, homomorphic encryp...</description>
+            <title>Industry News: JEPA-ICL: Progress-Aligned Latent Plans for In-Context Robotic Manipulation</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-jepa-icl-progress-aligned-latent-plans-for-in-conte-14878.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-jepa-icl-progress-aligned-latent-plans-for-in-conte-14878.html</guid>
+            <description>arXiv:2611.30516v2 Announce Type: replace-cross 
+Abstract: Demonstrations show how a task can be completed, but differences in embodiment, appearance, and execution speed make it difficult to identify the guidance relevant to the robot's current progress. We introduce JEPA-ICL, a...</description>
         </item>
         <item>
-            <title>Hugging Face Machine Learning Demos on arXiv</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/hugging-face-machine-learning-demos-on-arxiv-14044.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/hugging-face-machine-learning-demos-on-arxiv-14044.html</guid>
-            <description>We’re very excited to announce that Hugging Face has collaborated with arXiv to make papers more accessible, discoverable, and fun! Starting today, Hugging Face Spaces is integrated with arXivLabs through a Demo tab that includes links to demos created by the community or the aut...</description>
+            <title>Industry News: MF-EDA: Joining Membership Functions to Adapt the Number of Distributions in Gaussian EDAs</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-mf-eda-joining-membership-functions-to-adapt-the-nu-14877.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-mf-eda-joining-membership-functions-to-adapt-the-nu-14877.html</guid>
+            <description>Sources indicate that arXiv:2611.30436v2 Announce Type: replace-cross 
+Abstract: An estimation-of-distribution algorithm (EDA) estimates one distribution from the selected individuals, usually one Gaussian, peaked where most of them are. On a double funnel the wider funnel suppli...</description>
         </item>
         <item>
-            <title>An overview of inference solutions on Hugging Face</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/an-overview-of-inference-solutions-on-hugging-face-14043.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/an-overview-of-inference-solutions-on-hugging-face-14043.html</guid>
-            <description>Every day, developers and organizations are adopting models hosted on Hugging Face to turn ideas into proof-of-concept demos, and demos into production-grade applications. For instance, Transformer models have become a popular architecture for a wide range of machine learning (ML...</description>
+            <title>Latest Update: TesseraFlow: Scalable Video Diffusion for Dynamic Medical Imaging Inverse Problems</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-tesseraflow-scalable-video-diffusion-for-dynamic-me-14876.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-tesseraflow-scalable-video-diffusion-for-dynamic-me-14876.html</guid>
+            <description>In a recent development, arXiv:2611.29099v2 Announce Type: replace-cross 
+Abstract: Generative priors are state-of-the-art for modeling medical images in image reconstruction tasks, but reconstruction with video priors takes tens of seconds to minutes per frame. Latent priors inh...</description>
         </item>
         <item>
-            <title>Tech Report: Accelerating Document AI</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-accelerating-document-ai-14042.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-accelerating-document-ai-14042.html</guid>
-            <description>Enterprises are full of documents containing knowledge that isn't accessible by digital workflows. These documents can vary from letters, invoices, forms, reports, to receipts. With the improvements in text, vision, and multimodal AI, it's now possible to unlock that information....</description>
+            <title>A Design Space for Data Agents: Insights from KDD Cup 2026</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/a-design-space-for-data-agents-insights-from-kdd-cup-2026-14875.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/a-design-space-for-data-agents-insights-from-kdd-cup-2026-14875.html</guid>
+            <description>arXiv:2611.28970v2 Announce Type: replace-cross 
+Abstract: Data agents interpret analytical requests, gather evidence from heterogeneous sources, and compute results within finite resource budgets. We analyze the final code submissions of the ten highest-ranked teams in the KDD C...</description>
         </item>
         <item>
-            <title>Director of Machine Learning Insights [Part 4]</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/director-of-machine-learning-insights-part-4-14041.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/director-of-machine-learning-insights-part-4-14041.html</guid>
-            <description>If you're interested in building ML solutions faster visit: hf.co/support today! 👋 Welcome back to our Director of ML Insights Series! If you missed earlier Editions you can find them here:. 🚀 In this fourth installment, you’ll hear what the following top Machine Learning Directo...</description>
+            <title>LoopSeek: Decoupling System One Search from System Two Answering for Long Video Understanding</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/loopseek-decoupling-system-one-search-from-system-two-answering-f-14874.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/loopseek-decoupling-system-one-search-from-system-two-answering-f-14874.html</guid>
+            <description>Industry observers note that arXiv:2611.28635v2 Announce Type: replace-cross 
+Abstract: Long video question answering requires finding relevant evidence before reasoning over it. With a limited frame budget, single-pass frame selection can miss critical evidence, while adaptive s...</description>
         </item>
         <item>
-            <title>Industry News: Diffusion Models Live Event</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-diffusion-models-live-event-14040.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-diffusion-models-live-event-14040.html</guid>
-            <description>Sources indicate that we are excited to share that the Diffusion Models Class with Hugging Face and Jonathan Whitaker will be released on November 28th 🥳! In this free course, you will learn all about the theory and application of diffusion models -- one of the most exciting deve...</description>
+            <title>Automated Safety Analysis for Agentic Workflows</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/automated-safety-analysis-for-agentic-workflows-14873.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/automated-safety-analysis-for-agentic-workflows-14873.html</guid>
+            <description>Recent findings suggest that arXiv:2611.28469v2 Announce Type: replace-cross 
+Abstract: LLM applications are increasingly built as agentic workflows: programs that combine model calls, external tools, and control logic to act autonomously on a user's behalf. Because these workflo...</description>
         </item>
         <item>
-            <title>Breaking: We are hiring interns!</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-we-are-hiring-interns-14039.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-we-are-hiring-interns-14039.html</guid>
-            <description>Industry observers note that want to help build the future at -- if we may say so ourselves -- one of the coolest places in AI? Today we’re announcing our internship program for 2023. Together with your Hugging Face mentor(s), we’ll be working on cutting edge problems in AI and m...</description>
+            <title>Frontier Open-Weight AI Risk Management Framework</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/frontier-open-weight-ai-risk-management-framework-14872.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/frontier-open-weight-ai-risk-management-framework-14872.html</guid>
+            <description>Sources indicate that arXiv:2611.28082v3 Announce Type: replace-cross 
+Abstract: Open-weight models advance transparency, research, and innovation, and spread the benefits of AI more widely. They also carry distinct risks: a release cannot be undone, safeguards can be removed thr...</description>
         </item>
         <item>
-            <title>VQ-Diffusion</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/vq-diffusion-14038.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/vq-diffusion-14038.html</guid>
-            <description>Vector Quantized Diffusion (VQ-Diffusion) is a conditional latent diffusion model developed by the University of Science and Technology of China and Microsoft. Unlike most commonly studied diffusion models, VQ-Diffusion's noising and denoising processes operate on a quantized lat...</description>
+            <title>Many Solutions, One Answer: Search Order Shapes the Default Solutions of Language Models</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/many-solutions-one-answer-search-order-shapes-the-default-solutio-14871.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/many-solutions-one-answer-search-order-shapes-the-default-solutio-14871.html</guid>
+            <description>arXiv:2611.25916v2 Announce Type: replace-cross 
+Abstract: Language models homogenise their answers: when a problem has several correct ones, they tend to give the same one. Whether the others are lost or merely not preferred decides whether this collapse can be undone. We study ...</description>
         </item>
         <item>
-            <title>Probabilistic Time Series Forecasting with 🤗 Transformers</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/probabilistic-time-series-forecasting-with-transformers-14037.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/probabilistic-time-series-forecasting-with-transformers-14037.html</guid>
-            <description>According to recent reports, time series forecasting is an essential scientific and business problem and as such has also seen a lot of innovation recently with the use of deep learning based models in addition to the classical methods. An important difference between classical m...</description>
+            <title>A$^2$-VLA: Adapting Vision-Language-Action Policies to Upcoming Tools through Agentic Affordance Discovery</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/a2-vla-adapting-vision-language-action-policies-to-upcoming-tools-14870.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/a2-vla-adapting-vision-language-action-policies-to-upcoming-tools-14870.html</guid>
+            <description>arXiv:2611.25656v2 Announce Type: replace-cross 
+Abstract: Tools with different shapes can have similar functions, but transferring manipulation skills across tools requires understanding how tool geometry relates to the specific task and adjusting the manipulation strategy accor...</description>
         </item>
         <item>
-            <title>Using Stable Diffusion with Core ML on Apple Silicon</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-14036.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-14036.html</guid>
-            <description>Thanks to Apple engineers, you can now run Stable Diffusion on Apple Silicon using Core ML! It has been revealed that this Apple repo provides conversion scripts and inference code based on 🧨 Diffusers, and we love it! To make it as easy as possible for you, we converted the weig...</description>
+            <title>Tech Report: WeightCode: Installing Latest Capabilities into Neural Networks via Weight-Space Programming</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-weightcode-installing-latest-capabilities-into-neural-14869.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-weightcode-installing-latest-capabilities-into-neural-14869.html</guid>
+            <description>arXiv:2611.25476v2 Announce Type: replace-cross 
+Abstract: Neural networks encode learned capabilities in their weights, yet extending those capabilities with explicit task knowledge remains a fundamental challenge. Here we show that Weight-Space Programming (WSP), in which execu...</description>
         </item>
         <item>
-            <title>Industry News: Deep Learning with Proteins</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-deep-learning-with-proteins-14035.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-deep-learning-with-proteins-14035.html</guid>
-            <description>I have two audiences in mind while writing this. One is biologists who are trying to get into machine learning, and the other is machine learners who are trying to get into biology. If you’re not familiar with either biology or machine learning then you’re still welcome to come a...</description>
+            <title>Soft Mixture of Quantum Experts for Hybrid Quantum-Classical Learning</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/soft-mixture-of-quantum-experts-for-hybrid-quantum-classical-lear-14868.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/soft-mixture-of-quantum-experts-for-hybrid-quantum-classical-lear-14868.html</guid>
+            <description>According to recent reports, arXiv:2611.24798v2 Announce Type: replace-cross 
+Abstract: Quantum Machine Learning (QML) has attracted increasing interest as a possible route to construct feature representations that are difficult to reproduce with classical models. However, near-t...</description>
         </item>
         <item>
-            <title>From GPT2 to Stable Diffusion: Hugging Face arrives to the Elixir community</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/from-gpt2-to-stable-diffusion-hugging-face-arrives-to-the-elixir--14034.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/from-gpt2-to-stable-diffusion-hugging-face-arrives-to-the-elixir--14034.html</guid>
-            <description>According to recent reports, the Elixir community is glad to announce the arrival of several Neural Networks models, from GPT2 to Stable Diffusion, to Elixir. This is possible thanks to the just announced Bumblebee library, which is an implementation of Hugging Face Transformers ...</description>
+            <title>Generalist CT Foundation Models for Liver Tumor Differentiation: Zero-Shot Evaluation and Linear Probing</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/generalist-ct-foundation-models-for-liver-tumor-differentiation-z-14867.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/generalist-ct-foundation-models-for-liver-tumor-differentiation-z-14867.html</guid>
+            <description>It has been revealed that arXiv:2611.24122v2 Announce Type: replace-cross 
+Abstract: Generalist CT foundation models detect many findings with high performance, but their ability to differentiate detected tumors remains largely unevaluated. We assessed the zero-shot ability of tw...</description>
         </item>
         <item>
-            <title>Illustrating Reinforcement Learning from Human Feedback (RLHF)</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/illustrating-reinforcement-learning-from-human-feedback-rlhf-14033.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/illustrating-reinforcement-learning-from-human-feedback-rlhf-14033.html</guid>
-            <description>This article has been translated to Chinese 简体中文 and Vietnamese đọc tiếng việt. According to recent reports, language models have shown impressive capabilities in the past few years by generating diverse and compelling text from human input prompts. However, what makes a "good" t...</description>
+            <title>FutureBench: A Renewable Framework for Evaluating Knowledge-Context Conflict in LLMs</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/futurebench-a-renewable-framework-for-evaluating-knowledge-contex-14866.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/futurebench-a-renewable-framework-for-evaluating-knowledge-contex-14866.html</guid>
+            <description>Industry observers note that arXiv:2611.23601v2 Announce Type: replace-cross 
+Abstract: Asking a model to check retrieved text can also tell it which source to trust. We introduce FutureBench, a renewable framework for evaluating knowledge-context conflict using timestamped quest...</description>
         </item>
 </channel>
 </rss>

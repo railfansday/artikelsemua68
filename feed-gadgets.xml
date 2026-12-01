@@ -4,8 +4,28 @@
     <title>Portal Berita - Gadgets</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for Gadgets.</description>
-    <lastBuildDate>Mon, 30 Nov 2026 18:14:49 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:00:47 -0000</lastBuildDate>
     
+            <item>
+                <title>PULSE: Single-Pass Pixel-Level Uncertainty for Medical Image-to-Image Models with a Beta Output Head</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/pulse-single-pass-pixel-level-uncertainty-for-medical-image-to-im-14534.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/pulse-single-pass-pixel-level-uncertainty-for-medical-image-to-im-14534.html</guid>
+                <description>arXiv:2611.36411v1 Announce Type: cross 
+Abstract: Medical image-to-image models, such as those used for low-dose CT denoising and nucleus segmentation, produce dense predictions without indicating where those predictions may be unreliable. A clinician reviewing a denoised scan t...</description>
+            </item>
+            <item>
+                <title>Latest Update: Evolving Pixel-Based Game Agent: Generalizable Strategy Learning from Open-World Exploration</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-evolving-pixel-based-game-agent-generalizable-strat-14253.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-evolving-pixel-based-game-agent-generalizable-strat-14253.html</guid>
+                <description>Industry observers note that arXiv:2611.36945v1 Announce Type: upcoming 
+Abstract: Enabling agents to autonomously master complex, open-ended environments with minimal human preparation is a critical step toward general-purpose agents. However, existing approaches often rely on l...</description>
+            </item>
+            <item>
+                <title>Breaking: Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-introducing-anyspeechrecognizer-and-anydecisionmodel-ope-14123.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-introducing-anyspeechrecognizer-and-anydecisionmodel-ope-14123.html</guid>
+                <description>In a recent development, language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. Industry observers note that say a customer calls your support line. First, you want to know what they stated (s...</description>
+            </item>
             <item>
                 <title>Using Stable Diffusion with Core ML on Apple Silicon</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-14036.html</link>
@@ -38,12 +58,6 @@
 a drop-in replacement for Apple's Foundation Models framework
 that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
 but weren't always sure how to get...</description>
-            </item>
-            <item>
-                <title>Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--12921.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--12921.html</guid>
-                <description>In a recent development, language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. Say a customer calls your support line. First, you want to know what they noted (speech recognition). Then, you ...</description>
             </item>
 </channel>
 </rss>
