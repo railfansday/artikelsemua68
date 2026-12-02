@@ -4,8 +4,35 @@
     <title>Portal Berita - Gadgets</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for Gadgets.</description>
-    <lastBuildDate>Tue, 01 Dec 2026 14:00:47 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:57:48 -0000</lastBuildDate>
     
+            <item>
+                <title>Faster Stable Diffusion with Core ML on iPhone, iPad, and Mac</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-15600.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-15600.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Releasing Swift Transformers: Run On-Device LLMs in Apple Devices</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-15574.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-15574.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Industry News: Introducing AnyLanguageModel: One API for Local and Remote LLMs on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-introducing-anylanguagemodel-one-api-for-local-and--15185.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-introducing-anylanguagemodel-one-api-for-local-and--15185.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-15010.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-15010.html</guid>
+                <description>Recent findings suggest that last November, we introduced AnyLanguageModel on this blog:
+a drop-in replacement for Apple's Foundation Models framework
+that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
+but w...</description>
+            </item>
             <item>
                 <title>PULSE: Single-Pass Pixel-Level Uncertainty for Medical Image-to-Image Models with a Beta Output Head</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/pulse-single-pass-pixel-level-uncertainty-for-medical-image-to-im-14534.html</link>
@@ -31,33 +58,6 @@ Abstract: Enabling agents to autonomously master complex, open-ended environment
                 <link>https://railfansday.github.io/artikelsemua68/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-14036.html</link>
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-14036.html</guid>
                 <description>Thanks to Apple engineers, you can now run Stable Diffusion on Apple Silicon using Core ML! It has been revealed that this Apple repo provides conversion scripts and inference code based on 🧨 Diffusers, and we love it! To make it as easy as possible for you, we converted the weig...</description>
-            </item>
-            <item>
-                <title>Tech Report: Faster Stable Diffusion with Core ML on iPhone, iPad, and Mac</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-faster-stable-diffusion-with-core-ml-on-iphone-ipad-a-13871.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-faster-stable-diffusion-with-core-ml-on-iphone-ipad-a-13871.html</guid>
-                <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>Releasing Swift Transformers: Run On-Device LLMs in Apple Devices</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-13845.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-13845.html</guid>
-                <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>Breaking: Introducing AnyLanguageModel: One API for Local and Remote LLMs on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-introducing-anylanguagemodel-one-api-for-local-and-remot-13709.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-introducing-anylanguagemodel-one-api-for-local-and-remot-13709.html</guid>
-                <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>Tech Report: AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-anylanguagemodel-10-one-year-of-local-models-on-apple-13532.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-anylanguagemodel-10-one-year-of-local-models-on-apple-13532.html</guid>
-                <description>Last November, we introduced AnyLanguageModel on this blog:
-a drop-in replacement for Apple's Foundation Models framework
-that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
-but weren't always sure how to get...</description>
             </item>
 </channel>
 </rss>
