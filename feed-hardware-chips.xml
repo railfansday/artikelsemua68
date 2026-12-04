@@ -4,8 +4,47 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Thu, 03 Dec 2026 19:19:49 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:45:07 -0000</lastBuildDate>
     
+            <item>
+                <title>Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/training-expressive-video-diffusion-world-models-from-scratch-in--16520.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/training-expressive-video-diffusion-world-models-from-scratch-in--16520.html</guid>
+                <description>arXiv:2612.06312v1 Announce Type: cross 
+Abstract: Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highl...</description>
+            </item>
+            <item>
+                <title>Extending GPU Databases with Semantic Queries over Multimodal Data</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/extending-gpu-databases-with-semantic-queries-over-multimodal-dat-16431.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/extending-gpu-databases-with-semantic-queries-over-multimodal-dat-16431.html</guid>
+                <description>arXiv:2612.05153v1 Announce Type: cross 
+Abstract: Data analysts increasingly want to run SQL over unstructured, multimodal data (text, images, audio) with AI operators that filter, classify, extract, score, and join rows using large language models. GPU databases accelerate rela...</description>
+            </item>
+            <item>
+                <title>NVIDIA Cosmos-H-Dreams: Bringing Real-Time Generative Simulation to Surgical Robotics</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/nvidia-cosmos-h-dreams-bringing-real-time-generative-simulation-t-16269.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/nvidia-cosmos-h-dreams-bringing-real-time-generative-simulation-t-16269.html</guid>
+                <description>According to recent reports, surgical robotics is moving rapidly from teleoperation toward increasingly capable vision-language-action policies. But evaluating and training these systems remains difficult. Physical robotic platforms are expensive to operate, experiments are slow ...</description>
+            </item>
+            <item>
+                <title>GPU Management: Why Idle GPUs Are the Latest Grounded Aircraft</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/gpu-management-why-idle-gpus-are-the-latest-grounded-aircraft-16267.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/gpu-management-why-idle-gpus-are-the-latest-grounded-aircraft-16267.html</guid>
+                <description>It has been revealed that aviation learned this the hard way. For most of the industry's history, the number that best predicted whether an airline would survive was how much of the day each aircraft spent on the ground. The reason is structural. An aircraft's costs accrue by the...</description>
+            </item>
+            <item>
+                <title>Build Low-Latency Multilingual Voice Agents: Open Weights &amp; Full Deployment Control with NVIDIA Magpie TTS</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/build-low-latency-multilingual-voice-agents-open-weights-full-dep-16255.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/build-low-latency-multilingual-voice-agents-open-weights-full-dep-16255.html</guid>
+                <description>Every voice interaction has a latency budget. By the time a user hears your application respond, you've already spent precious milliseconds capturing audio, transcribing speech, running an LLM, retrieving context, and generating a response. Text-to-speech (TTS) is the final step ...</description>
+            </item>
+            <item>
+                <title>A Game-Integrated On-Device Gaming Assistant</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/a-game-integrated-on-device-gaming-assistant-16158.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/a-game-integrated-on-device-gaming-assistant-16158.html</guid>
+                <description>In a recent development, arXiv:2612.04595v1 Announce Type: latest 
+Abstract: Strategy games layer many complex, interconnected mechanics, resulting in steep learning curves for new players. Traditional onboarding approaches can alleviate some of these learning barriers, but they ...</description>
+            </item>
             <item>
                 <title>Intel and Hugging Face Partner to Democratize Machine Learning Hardware Acceleration</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/intel-and-hugging-face-partner-to-democratize-machine-learning-ha-16041.html</link>
@@ -59,42 +98,6 @@
                 <link>https://railfansday.github.io/artikelsemua68/artikel/no-gpu-left-behind-unlocking-efficiency-with-co-located-vllm-in-t-15879.html</link>
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/no-gpu-left-behind-unlocking-efficiency-with-co-located-vllm-in-t-15879.html</guid>
                 <description>In a recent development, TRL supports training LLMs using GRPO, an online learning algorithm recently introduced in the DeepSeekMath paper. In GRPO, the model learns from its own outputs: it generates responses during training, receives feedback, and uses that feedback to improve...</description>
-            </item>
-            <item>
-                <title>Industry News: Introducing Training Cluster as a Service - a new collaboration with NVIDIA</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-introducing-training-cluster-as-a-service-a-new-col-15873.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-introducing-training-cluster-as-a-service-a-new-col-15873.html</guid>
-                <description>Today at GTC Paris, we are excited to announce Training Cluster as a Service in collaboration with NVIDIA, to make large GPU clusters more easily accessible for research organizations all over the world, so they can train the foundational models of tomorrow in every domain. Sourc...</description>
-            </item>
-            <item>
-                <title>Tech Report: Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-introducing-the-llamacpp-benchmark-dashboard-for-amd--15790.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-introducing-the-llamacpp-benchmark-dashboard-for-amd--15790.html</guid>
-                <description>The llama.cpp × AMD Benchmark dashboard is available on Hugging Face. It lets you track prompt processing and text generation performance across llama.cpp builds, models, and quantizations, so you can explore how local inference performs on AMD Ryzen and Radeon hardware. Local in...</description>
-            </item>
-            <item>
-                <title>Breaking: Scaling-up BERT Inference on CPU (Part 1)</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-scaling-up-bert-inference-on-cpu-part-1-15672.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-scaling-up-bert-inference-on-cpu-part-1-15672.html</guid>
-                <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>Industry News: Scaling up BERT-like model Inference on modern CPU  - Part 2</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-scaling-up-bert-like-model-inference-on-modern-cpu--15655.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-scaling-up-bert-like-model-inference-on-modern-cpu--15655.html</guid>
-                <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>Accelerating PyTorch distributed fine-tuning with Intel technologies</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/accelerating-pytorch-distributed-fine-tuning-with-intel-technolog-15653.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/accelerating-pytorch-distributed-fine-tuning-with-intel-technolog-15653.html</guid>
-                <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>Industry News: Optimizing Stable Diffusion for Intel CPUs with NNCF and 🤗 Optimum</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-optimizing-stable-diffusion-for-intel-cpus-with-nnc-15613.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-optimizing-stable-diffusion-for-intel-cpus-with-nnc-15613.html</guid>
-                <description>Content not available. → Read original article...</description>
             </item>
 </channel>
 </rss>

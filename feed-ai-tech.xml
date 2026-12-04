@@ -4,97 +4,111 @@
     <title>Portal Berita - AI & Tech</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for AI & Tech.</description>
-    <lastBuildDate>Thu, 03 Dec 2026 19:19:49 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:45:07 -0000</lastBuildDate>
     
             <item>
-                <title>Breaking: The unit of activation: How industrial companies can make AI work</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-the-unit-of-activation-how-industrial-companies-can-make-16065.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-the-unit-of-activation-how-industrial-companies-can-make-16065.html</guid>
-                <description>Sources indicate that industrial companies won’t unlock AI’s full potential by adding new tools to old processes. They need to redesign workflows—and a practical way to make that transformation happen. → Read original article...</description>
+                <title>ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/resoar-towards-responsive-and-self-organizing-agentic-robot-syste-16654.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/resoar-towards-responsive-and-self-organizing-agentic-robot-syste-16654.html</guid>
+                <description>arXiv:2612.02952v2 Announce Type: replace-cross 
+Abstract: Agentic robot systems, in which multimodal large language models (MLLMs) strategy and act through tools, can follow open-ended instructions. When controlling a physical robot that works alongside people, however, they are...</description>
             </item>
             <item>
-                <title>Latest Update: What it really takes to get value from AI: Highlights from McKinsey Media Day</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-what-it-really-takes-to-get-value-from-ai-highlight-16064.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-what-it-really-takes-to-get-value-from-ai-highlight-16064.html</guid>
-                <description>It has been revealed that companies are pouring money into AI, but few see returns. McKinsey leaders explain what separates the few—from picking problems to redesigning roles. → Read original article...</description>
+                <title>Breaking: AI economics in action: What four companies have done and learned</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-ai-economics-in-action-what-four-companies-have-done-and-16651.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-ai-economics-in-action-what-four-companies-have-done-and-16651.html</guid>
+                <description>As the cost of AI increases, some companies have found a way to lower expenses and improve outcomes. → Read original article...</description>
             </item>
             <item>
-                <title>Industry News: How cash optimization can make AI pay for itself</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-how-cash-optimization-can-make-ai-pay-for-itself-16062.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-how-cash-optimization-can-make-ai-pay-for-itself-16062.html</guid>
-                <description>It has been revealed that manufacturers don’t have to choose between protecting the balance sheet and investing in AI. The technology itself can help free up cash—and fund the next wave of AI and automation. → Read original article...</description>
+                <title>Breaking: What Comes Next? Teens Learning About and Designing Markov Chains Through Unplugged AI Activities</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-what-comes-next-teens-learning-about-and-designing-marko-16648.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-what-comes-next-teens-learning-about-and-designing-marko-16648.html</guid>
+                <description>It has been revealed that arXiv:2611.41631v2 Announce Type: replace-cross 
+Abstract: A Markov chain is a process that describes the probability of a future event based on the most recent event or sequence of events. Despite the foundational role of Markov chains in probabilistic ...</description>
             </item>
             <item>
-                <title>Comments on U.S. National AI Research Resource Interim Report</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/comments-on-us-national-ai-research-resource-interim-report-16025.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/comments-on-us-national-ai-research-resource-interim-report-16025.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/reinforcement-building-toward-self-improving-harnesses-for-defens-16642.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/reinforcement-building-toward-self-improving-harnesses-for-defens-16642.html</guid>
+                <description>Industry observers note that arXiv:2611.36559v2 Announce Type: replace-cross 
+Abstract: Large language model (LLM) agents have become capable of discovering and exploiting vulnerabilities in real-world software with limited human intervention, which widens an asymmetry that alrea...</description>
             </item>
             <item>
-                <title>Tech Report: Deploying 🤗 ViT on Vertex AI</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-deploying-vit-on-vertex-ai-16015.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-deploying-vit-on-vertex-ai-16015.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>The Detour Is the Danger: Workflow Security Downgrades in LLM Agent Recovery</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/the-detour-is-the-danger-workflow-security-downgrades-in-llm-agen-16641.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/the-detour-is-the-danger-workflow-security-downgrades-in-llm-agen-16641.html</guid>
+                <description>arXiv:2611.33605v2 Announce Type: replace-cross 
+Abstract: LLM agents increasingly rely on external tools and reusable Skills to execute complex workflows, autonomously replanning when operations fail. However, such recovery may preserve task functionality while silently discardi...</description>
             </item>
             <item>
-                <title>OpenRAIL: Towards open and responsible AI licensing frameworks</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/openrail-towards-open-and-responsible-ai-licensing-frameworks-16011.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/openrail-towards-open-and-responsible-ai-licensing-frameworks-16011.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Breaking: Semantic Behavioral Watermarking: Paraphrase-Robust and Forgery-Resistant Provenance for LLM Agents</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-semantic-behavioral-watermarking-paraphrase-robust-and-f-16624.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-semantic-behavioral-watermarking-paraphrase-robust-and-f-16624.html</guid>
+                <description>In a recent development, arXiv:2610.08668v2 Announce Type: replace-cross 
+Abstract: Behavioral watermarking embeds an owner identifier in an LLM agent's high-level action choices, giving provenance without touching output tokens. Prior agent watermarks break in two ways. First, a...</description>
             </item>
             <item>
-                <title>Accelerating Document AI</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/accelerating-document-ai-15985.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/accelerating-document-ai-15985.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>CSPO: Hidden-State Cloud Geometry for Semi-Supervised Preference Optimization in LLM Reasoning</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/cspo-hidden-state-cloud-geometry-for-semi-supervised-preference-o-16613.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/cspo-hidden-state-cloud-geometry-for-semi-supervised-preference-o-16613.html</guid>
+                <description>arXiv:2608.01014v3 Announce Type: replace-cross 
+Abstract: Preference optimization improves mathematical reasoning in large language models (LLMs), yet building reliable preference pairs typically requires costly external supervision. We investigate whether preference supervision...</description>
             </item>
             <item>
-                <title>AI is changing the way consumers shop. Are CMOs ready?</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/ai-is-changing-the-way-consumers-shop-are-cmos-ready-15978.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/ai-is-changing-the-way-consumers-shop-are-cmos-ready-15978.html</guid>
-                <description>Sources indicate that the era of campaign-centric marketing is fast becoming obsolete—yet fewer than 10 percent of marketing functions have rebuilt their work to keep pace. Five capabilities can help CMOs close the gap. → Read original article...</description>
+                <title>PromptPET: Prompt Obfuscation Against Profiling by AI Agents</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/promptpet-prompt-obfuscation-against-profiling-by-ai-agents-16610.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/promptpet-prompt-obfuscation-against-profiling-by-ai-agents-16610.html</guid>
+                <description>It has been revealed that arXiv:2607.02932v2 Announce Type: replace-cross 
+Abstract: Privacy is an important challenge when users interact with AI agents, since users share sensitive information, explicitly or implicitly, and AI agents provider can use this information for user p...</description>
             </item>
             <item>
-                <title>AI for Game Development: Creating a Farming Game in 5 Days. Part 1</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/ai-for-game-development-creating-a-farming-game-in-5-days-part-1-15968.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/ai-for-game-development-creating-a-farming-game-in-5-days-part-1-15968.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Industry News: Persistent AI Agents in Academic Research: A Single-Investigator Implementation Case Study</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-persistent-ai-agents-in-academic-research-a-single--16602.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-persistent-ai-agents-in-academic-research-a-single--16602.html</guid>
+                <description>arXiv:2605.26870v2 Announce Type: replace-cross 
+Abstract: Objective. To describe how a persistent AI agent was used in one physician-scientist's academic work, what it helped produce, and what could be measured about resource use and oversight. Methods. We applied the Persistent...</description>
             </item>
             <item>
-                <title>AI for Game Development: Creating a Farming Game in 5 Days. Part 2</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/ai-for-game-development-creating-a-farming-game-in-5-days-part-2-15966.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/ai-for-game-development-creating-a-farming-game-in-5-days-part-2-15966.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>LCC-LLM: Leveraging Code-Centric Large Language Models for Malware Attribution</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/lcc-llm-leveraging-code-centric-large-language-models-for-malware-16598.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/lcc-llm-leveraging-code-centric-large-language-models-for-malware-16598.html</guid>
+                <description>arXiv:2605.05807v2 Announce Type: replace-cross 
+Abstract: LLMs are increasingly explored for malware analysis; however, current LLM-based malware attribution remains limited by unsupported indicators and insufficient code-level grounding for identifying malicious and vulnerable ...</description>
             </item>
             <item>
-                <title>3D Asset Generation: AI for Game Development #3</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/3d-asset-generation-ai-for-game-development-3-15962.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/3d-asset-generation-ai-for-game-development-3-15962.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Constraint Adherence in Multi-Turn LLM Ideation</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/constraint-adherence-in-multi-turn-llm-ideation-16596.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/constraint-adherence-in-multi-turn-llm-ideation-16596.html</guid>
+                <description>According to recent reports, arXiv:2604.28031v4 Announce Type: replace-cross 
+Abstract: When researchers refine ideas with large language models over several turns, do the models preserve the original brief's constraints? We introduce DriftBench, a benchmark for constraint adhere...</description>
             </item>
             <item>
-                <title>Industry News: 2D Asset Generation: AI for Game Development #4</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-2d-asset-generation-ai-for-game-development-4-15958.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-2d-asset-generation-ai-for-game-development-4-15958.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>AI-Powered Facial Mask Removal Is Not Suitable For Identification</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/ai-powered-facial-mask-removal-is-not-suitable-for-identification-16591.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/ai-powered-facial-mask-removal-is-not-suitable-for-identification-16591.html</guid>
+                <description>According to recent reports, arXiv:2603.27747v3 Announce Type: replace-cross 
+Abstract: Recently, crowd-sourced online criminal investigations have used generative-AI to enhance low-quality visual evidence. In one high-profile case, social-media consumers circulated an "AI-unmask...</description>
             </item>
             <item>
-                <title>Introducing ⚔️ AI vs. AI ⚔️ a deep reinforcement learning multi-agents competition system</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-ai-vs-ai-a-deep-reinforcement-learning-multi-agents-c-15954.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-ai-vs-ai-a-deep-reinforcement-learning-multi-agents-c-15954.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Breaking: Value-Based Pre-Training With Downstream Feedback: Meta-Learn Your Pre-Training Objectives</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-value-based-pre-training-with-downstream-feedback-meta-l-16588.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-value-based-pre-training-with-downstream-feedback-meta-l-16588.html</guid>
+                <description>It has been revealed that arXiv:2601.22108v3 Announce Type: replace-cross 
+Abstract: Continued pretraining is optimized with fixed self-supervised tasks but selected by downstream performance, creating a coarse feedback loop in which practitioners evaluate checkpoints, change dat...</description>
             </item>
             <item>
-                <title>Generating Stories: AI for Game Development #5</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/generating-stories-ai-for-game-development-5-15953.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/generating-stories-ai-for-game-development-5-15953.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Industry News: Next-Generation LLM for UAV: From Natural Language to Autonomous Flight</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-next-generation-llm-for-uav-from-natural-language-t-16585.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-next-generation-llm-for-uav-from-natural-language-t-16585.html</guid>
+                <description>arXiv:2510.21739v2 Announce Type: replace-cross 
+Abstract: Large Language Models (LLMs) are increasingly applied to Unmanned Aerial Vehicle (UAV) operations, though mostly to isolated components of small platforms, such as path planning for toy drones, leaving medium- and long-ra...</description>
             </item>
             <item>
-                <title>Hugging Face and AWS partner to make AI more accessible</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/hugging-face-and-aws-partner-to-make-ai-more-accessible-15948.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/hugging-face-and-aws-partner-to-make-ai-more-accessible-15948.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Liaohe-CobotMagic-PnP: An Imitation Learning Dataset of Intelligent Robot for Industrial Applications</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/liaohe-cobotmagic-pnp-an-imitation-learning-dataset-of-intelligen-16584.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/liaohe-cobotmagic-pnp-an-imitation-learning-dataset-of-intelligen-16584.html</guid>
+                <description>Industry observers note that arXiv:2509.23111v3 Announce Type: replace-cross 
+Abstract: In Industry 4.0 applications, dynamic environmental interference induces highly nonlinear and strongly coupled interactions between the environmental state and robotic behavior. Effectively re...</description>
             </item>
 </channel>
 </rss>

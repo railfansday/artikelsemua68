@@ -4,14 +4,28 @@
     <title>Portal Berita - EV & Auto</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for EV & Auto.</description>
-    <lastBuildDate>Thu, 03 Dec 2026 19:19:49 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:45:07 -0000</lastBuildDate>
     
             <item>
-                <title>CARLA-GS: Decoupling Representation, Reasoning, and Physics Simulation for Autonomous Driving Corner-Case Synthesis</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/carla-gs-decoupling-representation-reasoning-and-physics-simulati-14803.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/carla-gs-decoupling-representation-reasoning-and-physics-simulati-14803.html</guid>
-                <description>arXiv:2607.07601v2 Announce Type: replace-cross 
-Abstract: Safety evaluation for autonomous driving is dominated by rare, safety-critical interactions, motivating simulators that can deliberately synthesize corner cases with photorealistic observations. Corner-case generation is ...</description>
+                <title>Industry News: UniCORN: Unified Vision-Centric 4D Occupancy Forecasting and ReasoNing for Autonomous Driving</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-unicorn-unified-vision-centric-4d-occupancy-forecas-16456.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-unicorn-unified-vision-centric-4d-occupancy-forecas-16456.html</guid>
+                <description>Recent findings suggest that arXiv:2612.05416v1 Announce Type: cross 
+Abstract: Understanding and reasoning about 3D environmental dynamics of diverse traffic scenes are both critical for safe navigation in autonomous driving. Existing priors can solely understand spatio temporal...</description>
+            </item>
+            <item>
+                <title>Causally aware reinforcement learning agents for autonomous cyber defence</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/causally-aware-reinforcement-learning-agents-for-autonomous-cyber-16365.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/causally-aware-reinforcement-learning-agents-for-autonomous-cyber-16365.html</guid>
+                <description>arXiv:2612.04458v1 Announce Type: cross 
+Abstract: Artificial Intelligence (AI) is seen as a disruptive solution to the ever increasing security threats on network infrastructures. To automate the process of defending networked environments from such threats, approaches such as R...</description>
+            </item>
+            <item>
+                <title>Copanion: Towards a Trustworthy Autonomous Research Agent</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/copanion-towards-a-trustworthy-autonomous-research-agent-16227.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/copanion-towards-a-trustworthy-autonomous-research-agent-16227.html</guid>
+                <description>It has been revealed that arXiv:2612.04936v1 Announce Type: new 
+Abstract: Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local explorat...</description>
             </item>
 </channel>
 </rss>
