@@ -4,7 +4,7 @@
     <title>Portal Berita - EV & Auto</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for EV & Auto.</description>
-    <lastBuildDate>Sat, 05 Dec 2026 00:35:25 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:15:13 -0000</lastBuildDate>
     
             <item>
                 <title>Industry News: UniCORN: Unified Vision-Centric 4D Occupancy Forecasting and ReasoNing for Autonomous Driving</title>
@@ -19,13 +19,6 @@ Abstract: Understanding and reasoning about 3D environmental dynamics of diverse
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/causally-aware-reinforcement-learning-agents-for-autonomous-cyber-16365.html</guid>
                 <description>arXiv:2612.04458v1 Announce Type: cross 
 Abstract: Artificial Intelligence (AI) is seen as a disruptive solution to the ever increasing security threats on network infrastructures. To automate the process of defending networked environments from such threats, approaches such as R...</description>
-            </item>
-            <item>
-                <title>Copanion: Towards a Trustworthy Autonomous Research Agent</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/copanion-towards-a-trustworthy-autonomous-research-agent-16227.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/copanion-towards-a-trustworthy-autonomous-research-agent-16227.html</guid>
-                <description>It has been revealed that arXiv:2612.04936v1 Announce Type: new 
-Abstract: Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local explorat...</description>
             </item>
 </channel>
 </rss>
