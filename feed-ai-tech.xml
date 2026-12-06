@@ -4,97 +4,97 @@
     <title>Portal Berita - AI & Tech</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for AI & Tech.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 15:08:56 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 23:52:36 -0000</lastBuildDate>
     
             <item>
-                <title>Hugging Face and Google partner for open AI collaboration</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/hugging-face-and-google-partner-for-open-ai-collaboration-18287.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/hugging-face-and-google-partner-for-open-ai-collaboration-18287.html</guid>
+                <title>Announcing the 🤗 AI Research Residency Program</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/announcing-the-ai-research-residency-program-18424.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/announcing-the-ai-research-residency-program-18424.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>An Introduction to AI Secure LLM Safety Leaderboard</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/an-introduction-to-ai-secure-llm-safety-leaderboard-18286.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/an-introduction-to-ai-secure-llm-safety-leaderboard-18286.html</guid>
+                <title>Hugging Face Collaborates with Microsoft to launch Hugging Face Model Catalog on Azure</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/hugging-face-collaborates-with-microsoft-to-launch-hugging-face-m-18407.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/hugging-face-collaborates-with-microsoft-to-launch-hugging-face-m-18407.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Constitutional AI with Open LLMs</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/constitutional-ai-with-open-llms-18280.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/constitutional-ai-with-open-llms-18280.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Introducing the Hugging Face LLM Inference Container for Amazon SageMaker</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-the-hugging-face-llm-inference-container-for-amazon-s-18403.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-the-hugging-face-llm-inference-container-for-amazon-s-18403.html</guid>
+                <description>This is an example on how to deploy the open-source LLMs, like BLOOM to Amazon SageMaker for inference using the new Hugging Face LLM Inference Container. We will deploy the 12B Pythia Open Assistant Model, an open-source Chat LLM trained with the Open Assistant dataset. You can ...</description>
             </item>
             <item>
-                <title>From OpenAI to Open LLMs with Messages API on Hugging Face</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/from-openai-to-open-llms-with-messages-api-on-hugging-face-18277.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/from-openai-to-open-llms-with-messages-api-on-hugging-face-18277.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Breaking: Announcing the Open Source AI Game Jam 🎮</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-announcing-the-open-source-ai-game-jam-18402.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-announcing-the-open-source-ai-game-jam-18402.html</guid>
+                <description>We're thrilled to announce the first ever Open Source AI Game Jam, where you will create a game using AI tools. With AI's potential to enhance game experiences and workflows, we're excited to see what you can accomplish: incorporate generative AI tools like Stable Diffusion into ...</description>
             </item>
             <item>
-                <title>Latest Update: AMD Pervasive AI Developer Contest!</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-amd-pervasive-ai-developer-contest-18276.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-amd-pervasive-ai-developer-contest-18276.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>AI Speech Recognition in Unity</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/ai-speech-recognition-in-unity-18401.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/ai-speech-recognition-in-unity-18401.html</guid>
+                <description>Sources indicate that this tutorial guides you through the process of implementing state-of-the-art Speech Recognition in your Unity game using the Hugging Face Unity API. This feature can be used for giving commands, speaking to an NPC, improving accessibility, or any other func...</description>
             </item>
             <item>
-                <title>Introducing the Open Ko-LLM Leaderboard: Leading the Korean LLM Evaluation Ecosystem</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-the-open-ko-llm-leaderboard-leading-the-korean-llm-ev-18273.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-the-open-ko-llm-leaderboard-leading-the-korean-llm-ev-18273.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>AI Policy @🤗: Response to the U.S. NTIA's Request for Comment on AI Accountability</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/ai-policy-response-to-the-us-ntias-request-for-comment-on-ai-acco-18388.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/ai-policy-response-to-the-us-ntias-request-for-comment-on-ai-acco-18388.html</guid>
+                <description>It has been revealed that on June 12th, Hugging Face submitted a response to the US Department of Commerce NTIA request for information on AI Accountability policy. In our response, we stressed the role of documentation and transparency norms in driving AI accountability processe...</description>
             </item>
             <item>
-                <title>Welcome Gemma - Google’s new open LLM</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/welcome-gemma-googles-new-open-llm-18272.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/welcome-gemma-googles-new-open-llm-18272.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>What's going on with the Open LLM Leaderboard?</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/whats-going-on-with-the-open-llm-leaderboard-18386.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/whats-going-on-with-the-open-llm-leaderboard-18386.html</guid>
+                <description>Recently an interesting discussion arose on Twitter following the release of Falcon 🦅 and its addition to the Open LLM Leaderboard, a public leaderboard comparing open access large language models. The discussion centered around one of the four evaluations displayed on the leader...</description>
             </item>
             <item>
-                <title>AI Watermarking 101: Tools and Techniques</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/ai-watermarking-101-tools-and-techniques-18268.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/ai-watermarking-101-tools-and-techniques-18268.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Tech Report: Leveraging Hugging Face for complex generative AI use cases</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-leveraging-hugging-face-for-complex-generative-ai-use-18383.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-leveraging-hugging-face-for-complex-generative-ai-use-18383.html</guid>
+                <description>In this conversation, Jeff Boudier asks Waseem Alshikh, Co-founder and CTO of Writer, about their journey from a Hugging Face user, to a customer and now an open source model contributor. If you’re interested in Hugging Face Expert Acceleration Program for your company, please co...</description>
             </item>
             <item>
-                <title>Breaking: Text-Generation Pipeline on Intel® Gaudi® 2 AI Accelerator</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-text-generation-pipeline-on-intel-gaudi-2-ai-accelerator-18265.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-text-generation-pipeline-on-intel-gaudi-2-ai-accelerator-18265.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Open-Source Text Generation &amp; LLM Ecosystem at Hugging Face</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/open-source-text-generation-llm-ecosystem-at-hugging-face-18378.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/open-source-text-generation-llm-ecosystem-at-hugging-face-18378.html</guid>
+                <description>[Updated on July 24, 2023: Added Llama 2.]. Industry observers note that text generation and conversational technologies have been around for ages. Earlier challenges in working with these technologies were controlling both the coherence and diversity of the text through inferenc...</description>
             </item>
             <item>
-                <title>Easily Train Models with H100 GPUs on NVIDIA DGX Cloud</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/easily-train-models-with-h100-gpus-on-nvidia-dgx-cloud-18259.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/easily-train-models-with-h100-gpus-on-nvidia-dgx-cloud-18259.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Building an AI WebTV</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/building-an-ai-webtv-18377.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/building-an-ai-webtv-18377.html</guid>
+                <description>The AI WebTV is an experimental demo to showcase the latest advancements in automatic video and music synthesis. 👉 Watch the stream now by going to the AI WebTV Space. If you are using a mobile device, you can view the stream from the Twitch mirror. The motivation for the AI WebT...</description>
             </item>
             <item>
-                <title>Breaking: Hugging Face partners with Wiz Research to Improve AI Security</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-hugging-face-partners-with-wiz-research-to-improve-ai-se-18248.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-hugging-face-partners-with-wiz-research-to-improve-ai-se-18248.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Results of the Open Source AI Game Jam</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/results-of-the-open-source-ai-game-jam-18374.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/results-of-the-open-source-ai-game-jam-18374.html</guid>
+                <description>From July 7th to July 11th, we hosted our first Open Source AI Game Jam, an exciting event that challenged game developers to create innovative games within a tight 48-hour window using AI. According to recent reports, the primary objective was to create games that incorporate at...</description>
             </item>
             <item>
-                <title>Tech Report: CodeGemma - an official Google release for code LLMs</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-codegemma-an-official-google-release-for-code-llms-18246.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-codegemma-an-official-google-release-for-code-llms-18246.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>AI Policy @🤗: Open ML Considerations in the EU AI Act</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/ai-policy-open-ml-considerations-in-the-eu-ai-act-18372.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/ai-policy-open-ml-considerations-in-the-eu-ai-act-18372.html</guid>
+                <description>According to recent reports, like everyone else in Machine Learning, we’ve been following the EU AI Act closely at Hugging Face. It’s a ground-breaking piece of legislation that is poised to shape how democratic inputs interact with AI technology development around the world. It’...</description>
             </item>
             <item>
-                <title>Making thousands of open LLMs bloom in the Vertex AI Model Garden</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/making-thousands-of-open-llms-bloom-in-the-vertex-ai-model-garden-18245.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/making-thousands-of-open-llms-bloom-in-the-vertex-ai-model-garden-18245.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Tech Report: Optimizing your LLM in production</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-optimizing-your-llm-in-production-18347.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-optimizing-your-llm-in-production-18347.html</guid>
+                <description>Note: This blog post is also available as a documentation page on Transformers. Sources indicate that large Language Models (LLMs) such as GPT3/4, Falcon, and LLama are rapidly advancing in their ability to tackle human-centric tasks, establishing themselves as essential tools in...</description>
             </item>
             <item>
-                <title>Tech Report: AI Apps in a Flash with Gradio's Reload Mode</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-ai-apps-in-a-flash-with-gradios-reload-mode-18239.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-ai-apps-in-a-flash-with-gradios-reload-mode-18239.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>The AI value gap: Adoption everywhere, value still emerging</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/the-ai-value-gap-adoption-everywhere-value-still-emerging-18346.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/the-ai-value-gap-adoption-everywhere-value-still-emerging-18346.html</guid>
+                <description>Sources indicate that AI adoption is widespread, but its impact has yet to appear in most companies’ earnings. Closing that gap requires more than deploying new technology: organizations need to rethink how they operate to convert AI investments into measurable, lasting value. → ...</description>
             </item>
             <item>
-                <title>Welcome Llama 3 - Meta's latest open LLM</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/welcome-llama-3-metas-latest-open-llm-18238.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/welcome-llama-3-metas-latest-open-llm-18238.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Latest Update: Deploying the AI Comic Factory using the Inference API</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-deploying-the-ai-comic-factory-using-the-inference--18337.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-deploying-the-ai-comic-factory-using-the-inference--18337.html</guid>
+                <description>We recently announced Inference for PROs, our fresh offering that makes larger models accessible to a broader audience. This opportunity opens up new possibilities for running end-user applications using Hugging Face as a platform. An example of such an application is the AI Comi...</description>
             </item>
 </channel>
 </rss>
