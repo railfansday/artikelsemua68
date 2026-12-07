@@ -4,8 +4,43 @@
     <title>Portal Berita - Gadgets</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for Gadgets.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 05:56:18 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:24:25 -0000</lastBuildDate>
     
+            <item>
+                <title>Blackout vs. Freeze: Analyzing Physical Failure Modes of VLAs under Camera Faults</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/blackout-vs-freeze-analyzing-physical-failure-modes-of-vlas-under-19129.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/blackout-vs-freeze-analyzing-physical-failure-modes-of-vlas-under-19129.html</guid>
+                <description>Sources indicate that arXiv:2609.39145v2 Announce Type: replace-cross 
+Abstract: Unreliable visual inputs can harm task performance and cause potential physical safety risks for vision-language-action (VLA) models. We analyze how $\pi 0.5$ and GR00T models act under input faults ...</description>
+            </item>
+            <item>
+                <title>Breaking: PhyMulti3D: Physics-Guided Multimodal 3D Reconstruction via Explicit Radar-Camera Geometric Association</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-phymulti3d-physics-guided-multimodal-3d-reconstruction-v-18849.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-phymulti3d-physics-guided-multimodal-3d-reconstruction-v-18849.html</guid>
+                <description>arXiv:2612.06674v1 Announce Type: cross 
+Abstract: Dense and reliable depth is essential for 3D scene understanding in intelligent vehicles and provides geometric conditioning for novel-view synthesis (NVS) from limited observations. However, recovering dense depth from a single ...</description>
+            </item>
+            <item>
+                <title>AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-18725.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-18725.html</guid>
+                <description>Last November, we introduced AnyLanguageModel on this blog:
+a drop-in replacement for Apple's Foundation Models framework
+that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
+but weren't always sure how to get...</description>
+            </item>
+            <item>
+                <title>Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--18702.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--18702.html</guid>
+                <description>Sources indicate that language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. Industry observers note that say a customer calls your support line. First, you want to know what they remarked (sp...</description>
+            </item>
+            <item>
+                <title>Apple maneuvers in wallet lawsuit</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/apple-maneuvers-in-wallet-lawsuit-18633.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/apple-maneuvers-in-wallet-lawsuit-18633.html</guid>
+                <description>The tech giant lost a bid to appeal a class action in a lawsuit over Apple Pay fees, but may ask a court to reconsider, given one judge’s dissent. The tech giant lost a bid to appeal a class action in a lawsuit over Apple Pay fees, but may ask a court to reconsider, given one jud...</description>
+            </item>
             <item>
                 <title>5 pharma policy fights to watch in the next Congress</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/5-pharma-policy-fights-to-watch-in-the-next-congress-18577.html</link>
@@ -35,21 +70,6 @@
                 <link>https://railfansday.github.io/artikelsemua68/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-17648.html</link>
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-17648.html</guid>
                 <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>Latest Update: AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-anylanguagemodel-10-one-year-of-local-models-on-app-17485.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-anylanguagemodel-10-one-year-of-local-models-on-app-17485.html</guid>
-                <description>Last November, we introduced AnyLanguageModel on this blog:
-a drop-in replacement for Apple's Foundation Models framework
-that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
-but weren't always sure how to get...</description>
-            </item>
-            <item>
-                <title>Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--17477.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--17477.html</guid>
-                <description>Industry observers note that language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. Say a customer calls your support line. First, you want to know what they stated (speech recognition). Then,...</description>
             </item>
 </channel>
 </rss>

@@ -4,8 +4,59 @@
     <title>Portal Berita - Business & Policy</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for Business & Policy.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 05:56:18 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:24:25 -0000</lastBuildDate>
     
+            <item>
+                <title>Breaking: FuzzInsight: Navigating Configuration Trade-offs in Coverage-Guided DNN Fuzzing</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-fuzzinsight-navigating-configuration-trade-offs-in-cover-19065.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-fuzzinsight-navigating-configuration-trade-offs-in-cover-19065.html</guid>
+                <description>arXiv:2610.23195v2 Announce Type: replace 
+Abstract: Collecting and labeling diverse test datasets to assess the reliability of Deep Neural Networks (DNNs) is time-consuming and expensive. Coverage-guided fuzzing addresses this challenge by generating defect-revealing corner case...</description>
+            </item>
+            <item>
+                <title>Investigating Multi-Agent Deliberation in Law</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/investigating-multi-agent-deliberation-in-law-19044.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/investigating-multi-agent-deliberation-in-law-19044.html</guid>
+                <description>arXiv:2606.30906v2 Announce Type: replace 
+Abstract: Artificial Intelligence is increasingly applied to the field of law, and has the potential to increase access to justice. One particular movement that is gaining traction is that of agentic AI, wherein AI agents, based on Large...</description>
+            </item>
+            <item>
+                <title>The Curse of Helpfulness: Inverse Scaling Law in Robustness to Distractor Instructions via DistractionIF</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/the-curse-of-helpfulness-inverse-scaling-law-in-robustness-to-dis-19038.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/the-curse-of-helpfulness-inverse-scaling-law-in-robustness-to-dis-19038.html</guid>
+                <description>According to recent reports, arXiv:2605.29491v4 Announce Type: replace 
+Abstract: Large Language Models (LLMs) are increasingly deployed in agentic and retrieval-augmented generation (RAG) systems, where they must execute user-specified tasks over externally provided reference te...</description>
+            </item>
+            <item>
+                <title>How to succeed in a shifting cementitious, concrete, and aggregates market</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/how-to-succeed-in-a-shifting-cementitious-concrete-and-aggregates-19003.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/how-to-succeed-in-a-shifting-cementitious-concrete-and-aggregates-19003.html</guid>
+                <description>After years of growth, the cement, concrete, and aggregates industry faces a shift away from clinker that could change where value is created, how portfolios are built, and how operations are run. → Read original article...</description>
+            </item>
+            <item>
+                <title>Ultragenyx’s founding CEO to depart, lead latest gene therapy startup</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/ultragenyxs-founding-ceo-to-depart-lead-latest-gene-therapy-start-18655.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/ultragenyxs-founding-ceo-to-depart-lead-latest-gene-therapy-start-18655.html</guid>
+                <description>Emil Kakkis, who led Ultragenyx’s rise from startup to a drugmaker with multiple marketed gene therapies, is stepping down after a particularly turbulent year for the firm. Emil Kakkis, who led Ultragenyx’s rise from startup to a drugmaker with multiple marketed gene therapies, i...</description>
+            </item>
+            <item>
+                <title>BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/botpsy-on-device-personal-assistant-with-a-sub-billion-parameter--18630.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/botpsy-on-device-personal-assistant-with-a-sub-billion-parameter--18630.html</guid>
+                <description>Sources indicate that frontier cloud LLMs carry high operational costs that can fluctuate unexpectedly, and relying on such third-party models introduces vulnerabilities, as providers can modify, deny, or deprecate access at any time. Furthermore, proprietary models offer limited...</description>
+            </item>
+            <item>
+                <title>Latest Update: SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Organization Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-sec-charges-co-founders-former-cfo-and-tennessee-ba-18619.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-sec-charges-co-founders-former-cfo-and-tennessee-ba-18619.html</guid>
+                <description>The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…. → Read original article...</description>
+            </item>
+            <item>
+                <title>Breaking: SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-sec-charges-recently-extradited-russian-national-in-40-m-18616.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-sec-charges-recently-extradited-russian-national-in-40-m-18616.html</guid>
+                <description>The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…. → Read original article...</description>
+            </item>
             <item>
                 <title>SEC Charges Meyer Global Management and Its CEO With Defrauding Retail Investors in Private Funds That Held Interests in SpaceX and Other Pre-IPO Securities</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/sec-charges-meyer-global-management-and-its-ceo-with-defrauding-r-18568.html</link>
@@ -47,54 +98,6 @@
                 <link>https://railfansday.github.io/artikelsemua68/artikel/sec-to-host-virtual-national-compliance-outreach-seminar-for-inve-18540.html</link>
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/sec-to-host-virtual-national-compliance-outreach-seminar-for-inve-18540.html</guid>
                 <description>Recent findings suggest that the Securities and Exchange Commission’s Compliance Outreach Program announced today that it will host a virtual national seminar for investment companies and investment advisers on November 19, 2026. The purpose of the event is to help chief complian...</description>
-            </item>
-            <item>
-                <title>SEC Seeks Final Judgment Against Former Western Asset Co-CIO Ken Leech in Cherry Picking Case</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/sec-seeks-final-judgment-against-former-western-asset-co-cio-ken--18532.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/sec-seeks-final-judgment-against-former-western-asset-co-cio-ken--18532.html</guid>
-                <description>The Securities and Exchange Commission today moved for entry of a final judgment by consent against Stephen Kenneth Leech II, the former co-chief investment officer of registered investment adviser Western Asset Management Manufacturer LLC, whom the SEC…. → Read original article...</description>
-            </item>
-            <item>
-                <title>Dollar Tree feels weight of tighter trucking market, fuel costs</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs-18525.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs-18525.html</guid>
-                <description>The retailer has found mitigating higher transport expenses a challenge given a dearth of drivers and shifting contract rates. The retailer has found mitigating higher transport expenses a challenge given a dearth of drivers and shifting contract rates. → Read original article...</description>
-            </item>
-            <item>
-                <title>Industry News: SEC Proposes Expanding Securities Eligible for Cross Trading by Registered Funds</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-sec-proposes-expanding-securities-eligible-for-cros-18519.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-sec-proposes-expanding-securities-eligible-for-cros-18519.html</guid>
-                <description>Industry observers note that the Securities and Exchange Commission today proposed amendments to the Investment Company Act “cross-trading rule,” which permits transactions in securities between a registered fund and its affiliates under certain conditions. The proposed amendment...</description>
-            </item>
-            <item>
-                <title>Latest Update: SEC Small Business Advisory Committee to Discuss IPO Modernization and Regulation Crowdfunding</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-sec-small-business-advisory-committee-to-discuss-ip-18511.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-sec-small-business-advisory-committee-to-discuss-ip-18511.html</guid>
-                <description>The Securities and Exchange Commission’s Small Business Capital Formation Advisory Committee announced that it will hold a meeting on Tuesday, October 27, 2026, at 10 a.m. to continue discussing IPO modernization and explore potential policy…. → Read original article...</description>
-            </item>
-            <item>
-                <title>SEC Confirms Roundtable on Machine-Understandable Data in the Age of Super Intelligence</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/sec-confirms-roundtable-on-machine-understandable-data-in-the-age-18505.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/sec-confirms-roundtable-on-machine-understandable-data-in-the-age-18505.html</guid>
-                <description>The Securities and Exchange Commission announced today that it will host a roundtable on November 9, 2026, to discuss the use of machine-understandable data and Super Intelligence (SI) and related risks and costs.“In the age of SI, high-quality…. → Read original article...</description>
-            </item>
-            <item>
-                <title>Breaking: Paper, plastic groups respond to newly introduced tariff proposal</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-paper-plastic-groups-respond-to-newly-introduced-tariff--18504.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-paper-plastic-groups-respond-to-newly-introduced-tariff--18504.html</guid>
-                <description>While applauding the administration’s approach, the Plastics Industry Association and American Forest &amp; Paper Association call for cautious trade measures. While applauding the administration’s approach, the Plastics Industry Association and American Forest &amp; Paper Association ca...</description>
-            </item>
-            <item>
-                <title>Breaking: SEC, FSA Hold Autumn Financial Regulatory Dialogue</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-sec-fsa-hold-autumn-financial-regulatory-dialogue-18499.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-sec-fsa-hold-autumn-financial-regulatory-dialogue-18499.html</guid>
-                <description>In a recent development, the U.S. Securities and Exchange Commission (SEC) and the Financial Services Agency of Japan (FSA) convened the Autumn SEC-FSA Financial Regulatory Dialogue in Tokyo on Oct. 19, 2026.The SEC–FSA Dialogue builds upon longstanding efforts between the two…. ...</description>
-            </item>
-            <item>
-                <title>SEC and AMF Announce Supervisory MOU To Enhance Cooperation for Investment Advisers and Investment Service Providers</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/sec-and-amf-announce-supervisory-mou-to-enhance-cooperation-for-i-18494.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/sec-and-amf-announce-supervisory-mou-to-enhance-cooperation-for-i-18494.html</guid>
-                <description>Recent findings suggest that the U.S. Securities and Exchange Commission (SEC) and the French Autorité des Marchés Financiers (AMF) unveiled that they have entered into a Memorandum of Understanding (MOU) designed to facilitate consultation and information-sharing in the…. → Read...</description>
             </item>
 </channel>
 </rss>

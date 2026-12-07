@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foundation first: an agentic approach to foundation model development</title>
+    <meta name="description" content="In this post, we share a way of thinking about foundation model (FM) development that starts with the system around the model, not the model itself. We cal">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua68/artikel/foundation-first-an-agentic-approach-to-foundation-model-developm-18707.html">
+    <meta property="og:title" content="Foundation first: an agentic approach to foundation model development">
+    <meta property="og:description" content="In this post, we share a way of thinking about foundation model (FM) development that starts with the system around the model, not the model itself. We cal">
+    <meta property="og:image" content="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/30/ML-21425-featured-image.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua68/artikel/foundation-first-an-agentic-approach-to-foundation-model-developm-18707.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Foundation first: an agentic approach to foundation model development", "image": ["https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/30/ML-21425-featured-image.png"], "datePublished": "2026-12-07T08:12:16-08:00", "dateModified": "2026-12-07T18:22:47.785601", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua68/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua68/artikel/foundation-first-an-agentic-approach-to-foundation-model-developm-18707.html"}}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Foundation first: an agentic approach to foundation model development</h1>
+        <div class="meta-line">🌐 Source: <strong>Amazon</strong> &bull; 📅 07 Dec 2026 &bull; ⏱️ 9 min read (1733 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>In this post, we share a way of thinking about foundation model (FM) development that starts with the system around the model, not the model itself.</li><li style='margin-bottom:6px;'>In a recent development, many enterprises and organizations are excited about developing foundation models with their proprietary data.</li><li style='margin-bottom:6px;'>Industry observers note that from our experience, training a model on large volumes of proprietary data is often a sub-optimal starting point.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-18707"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-18707"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-18707"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Foundation first: an agentic approach to foundation model development" loading="lazy" src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/30/ML-21425-featured-image.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-18707">In this post, we share a way of thinking about foundation model (FM) development that starts with the system around the model, not the model itself. We call this an agentic approach: you combine an existing model with your data, tools, and guardrails. You only train a model when that system shows you exactly what’s missing. We wrote this for leaders deciding how their organization should invest in FMs, and for the technical teams advising them.</p>
+<p>In a recent development, many enterprises and organizations are excited about developing foundation models with their proprietary data. However, because of a lack of expertise, bandwidth, or resources, some of these organizations don’t know where to begin. They may think that building an FM that is tailor-made to their use case is the first place to start.</p>
+<p>Industry observers note that from our experience, training a model on large volumes of proprietary data is often a sub-optimal starting point. Using your company’s data to train a model doesn’t guarantee the model can perform a task relevant to your business use case. The raw data may be irrelevant, inconsistent, outdated, or poorly aligned with the desired outcome. It also does not tell the model what actions to take or define what success looks like. Preparing suitable data can require significant effort. It must be high quality, sufficiently varied, and appropriate for both training and evaluation in the target domain.</p>
+<p>Industry observers note that an agentic approach is often a better starting point because it begins with the business problem. It combines an existing FM with relevant data, tools, clear instructions, guardrails, and human oversight. Teams can test business value promptly and identify specific capability gaps. Model training should be considered when those gaps cannot be addressed at the system level. If training is needed, teams can invest in targeted, high-quality data for a clearly defined purpose.</p>
+<p>Industry observers note that rather than hoping a single model will provide a universal solution, address each business problem with a system designed for the task. This creates a solution that is more straightforward to test, improve, govern, and scale.</p>
+<p>Industry observers note that models don’t live in a vacuum. They are part of systems that perform specific tasks (for example, customer service chatbots). You need to define what tasks and use cases a large language model (LLM) will perform in your organization. The range of opportunities with these models is vast, and it can be overwhelming to consider all the possibilities. Start by defining where agentic AI can create measurable business value. Agentic systems excel at tasks that follow a repeated process but require judgment at each step, such as automating responses to routine customer questions or processing claims. Think about existing problems that directly support business objectives, strategic priorities, or customer outcomes, and identify which problems are the highest-value with a measurable outcome.</p>
+<p>Sources indicate that once you know which problems you want to solve, the next question is what’s motivating you to customize a model, and where to begin. The right place to start depends on factors specific to your goals. Most organizations start from one of two places. They don’t have a system yet and need to get something up and running, or they already have an agentic system running but are limited by the data they have. To help you determine which starting point may be best for your organization, we have created the decision framework in the following figure. Wherever you start your model customization journey, you are likely to use a combination of approaches over time.</p>
+<p>Figure 1: Decision framework for choosing where to start customizing a model.</p>
+<p>Sources indicate that every path in the framework starts with an agentic system. Supervised Fine-Tuning (SFT) or Continued Pre-Training (CPT) comes in only when first-level strategies don’t close the gap: SFT when the gap is task behavior, such as speed, tool use, or tone, and CPT when it’s deep domain knowledge and you have large volumes of data.</p>
+<p>In a recent development, in the long run, you can combine all three approaches by swapping customized models in for the off-the-shelf models used in your initial agentic system. The rest of this post covers the steps that apply wherever you start: defining success criteria, setting up a baseline, and using what you learn to decide whether and how to customize.</p>
+<p>Industry observers note that once you have the problems defined, start thinking about identifying success criteria for these problems. To do so, define two layers of metrics. Technical metrics measure model behavior directly. Business metrics measure the outcome you were initially aiming to solve.</p>
+<p>In a recent development, take a ticket routing solution, where the model reasons about which team owns an incoming ticket. Classification accuracy, precision, and recall are your technical metrics whereas average time to resolution is your business metric. The same pattern holds elsewhere. For a customer service chatbot, technical metrics might be intent classification accuracy and answer faithfulness. The business metric is the share of cases resolved without escalation. Technical metrics can be evaluated offline against ground truth, before the system is in production. Business metrics usually require a live system and real consumers, so they arrive weeks or months later.</p>
+<p>According to recent reports, pick metrics that are reasonable proxies for the business outcome, then optimize against them with confidence. If your technical metrics are not a good proxy for your business metrics, your system will underperform when it is in production.</p>
+<p>Sources indicate that with clear success criteria, you can quantify how close you are to achieving your desired outcome. However, you also need a starting point to build from and measure against as you iterate on your solution. That’s where creating a baseline system is required.</p>
+<p>Once you have your success criteria defined, set up a baseline: the most basic agentic system that can do the task. That’s usually an off-the-shelf model, such as one available on Amazon Bedrock, connected to the data, APIs, and guardrails it needs. If you already have a system in production, that’s your baseline. The goal isn’t to build something upcoming. It’s to have a working starting point you can measure. If you expect to customize later, pick a model you can fine-tune, such as Amazon Nova on Amazon Bedrock.</p>
+<p>Recent findings suggest that in our ticket routing example, the baseline could be an off-the-shelf model with a prompt describing each team and what it owns. Run it against past tickets where you already know which team resolved them, and you have your first accuracy number.</p>
+<p>When you have your baseline system ready, run your evaluation set and capture your metrics of interest. Investigate any issues that arise:.</p>
+<p id="sec-mid-18707">Industry observers note that say the system routes most tickets correctly but keeps sending billing questions to the payments team. Looking at the failures highlights the model doesn’t know how your internal teams split responsibilities.</p>
+<p>If you are unsure how to build your evaluation set, consider the following guidelines:.</p>
+<p>You will use the results of your baseline system to determine what the next steps are for FM customization and further development. If your system meets your standards, then you already have the solution you need. If not, use the issues you identified to decide what to do next. In each scenario, start with the least expensive fix, and move to training only if that fix doesn’t close the gap:.</p>
+<p>Scenario 1: Responses are accurate, but LLM Time to First Token (TTFT) is too slow.</p>
+<p>According to recent reports, solution: Try a smaller off-the-shelf model or prompt caching first. Neither requires any training. If response quality drops too far with a smaller model, use your larger model to generate example responses, then fine-tune a smaller model on them. This technique, called distillation, can mimic the outputs of the larger model with a faster TTFT.</p>
+<p>Scenario 2: Model output is inaccurate because it’s calling the wrong tools/APIs.</p>
+<p>Industry observers note that solution: Improve the tool descriptions and system prompt first, so the model has clearer guidance on when to use each tool. If the model still picks the wrong tools, create a labeled training dataset of inputs paired with the correct tool calls, and use it to fine-tune the model to improve tool selection.</p>
+<p>Scenario 3: The model lacks deep domain knowledge for your particular area. As a result, it makes mistakes such as misunderstanding the meaning of certain words in your domain.</p>
+<p>It has been revealed that solution: Give the model the knowledge it’s missing at run time first, through retrieval from a knowledge base or a glossary of domain terms in the prompt. If gaps remain, use your organization’s data to continue pre-training a model. The result is a Large Industry Model (LIM): a model that carries your industry’s knowledge in its weights and can be reused across tasks.</p>
+<p>Scenario 4: The model provided an output which you would not want to be sent to a customer.</p>
+<p>In a recent development, solution: Add guardrails, such as Amazon Bedrock Guardrails, to block topics like financial or medical advice. If the issue is tone rather than content, collect pairs of preferred and rejected responses and use them for preference tuning, such as direct preference optimization (DPO).</p>
+<p>Industry observers note that in our ticket routing example, this means trying clearer team descriptions in the prompt before training anything. If accuracy still falls short, you have a narrow, well-defined case for fine-tuning, and your past tickets become your training data.</p>
+<p>Some key considerations once you’re in the realm of model customization:.</p>
+<p>For more information, refer to the following resources:.</p>
+<p>In this post, we’ve discussed some stepping stones to developing generative AI solutions that meaningfully address your organization’s specific challenges. Using the approach we describe, you can begin by identifying your key problems to resolve, formalizing these into tasks that an agentic system can perform. Then create evaluation sets, define metrics, and develop baseline systems.</p>
+<p>For more information, refer to the following resources:.</p>
+<p id="sec-end-18707">Sources indicate that if you’re ready to start, AWS Forward Deployed Engineering (FDE) puts the engineers who built AWS AI inside your team. Together, you take a priority business problem to production, starting from the outcome you want to measure, and your team keeps running and extending what’s built. When you do need a custom model, Amazon Nova Forge can help. Learn more about AWS FDE.</p>
+<p style="margin-top: 25px;">
+<a href="https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="guardrails-before-scale-key-to-speed-in-agentic-software-developm-18876.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #18876. ‘Guardrails before scale’ key to speed in agentic software development
+        </a>
+        
+        <a href="rulecast-translating-language-model-judgments-of-real-world-rules-18791.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #18791. RuleCast: Translating Language-Model Judgments of Real-World Rules into Time Series Foundation Models
+        </a>
+        
+        <a href="industry-news-urbanatlas-an-agentic-vision-language-model-for-spa-18788.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #18788. Industry News: UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing
+        </a>
+        
+        <a href="botpsy-on-device-personal-assistant-with-a-sub-billion-parameter--18630.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #18630. BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

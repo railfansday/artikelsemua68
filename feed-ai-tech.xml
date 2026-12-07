@@ -4,103 +4,110 @@
     <title>Portal Berita - AI & Tech</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for AI & Tech.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 05:56:18 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:24:25 -0000</lastBuildDate>
     
             <item>
-                <title>Cybersecurity and AI: Integrating and Building on Existing NIST Guidelines</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/cybersecurity-and-ai-integrating-and-building-on-existing-nist-gu-18607.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/cybersecurity-and-ai-integrating-and-building-on-existing-nist-gu-18607.html</guid>
-                <description>Kat is the Program Manager for the NIST  Cybersecurity for IoT Program for and the  Cybersecurity, Privacy and AI Program. Before joining NIST, Kat worked in the private sector leading organizations in the development and execution of their ICT strategies. → Read original article...</description>
+                <title>AI is changing the way consumers shop. Are CMOs ready?</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/ai-is-changing-the-way-consumers-shop-are-cmos-ready-19166.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/ai-is-changing-the-way-consumers-shop-are-cmos-ready-19166.html</guid>
+                <description>The era of campaign-centric marketing is fast becoming obsolete—yet fewer than 10 percent of marketing functions have rebuilt their work to keep pace. Five capabilities can help CMOs close the gap. → Read original article...</description>
             </item>
             <item>
-                <title>Inside Amazon Connect Talent: The science of structured AI interviews</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/inside-amazon-connect-talent-the-science-of-structured-ai-intervi-18605.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/inside-amazon-connect-talent-the-science-of-structured-ai-intervi-18605.html</guid>
-                <description>For organizations hiring hundreds or thousands of people, every interview presents the same challenge: How do you give candidates a consistent opportunity to demonstrate their skills while gathering the evidence needed to make informed hiring decisions? Structured behavioral inte...</description>
+                <title>Fit for the race: The anatomy of an AI-native organization</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/fit-for-the-race-the-anatomy-of-an-ai-native-organization-19165.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/fit-for-the-race-the-anatomy-of-an-ai-native-organization-19165.html</guid>
+                <description>The structure of AI-native companies provides established organizations with valuable insights as they rethink their operating models for an agentic future. → Read original article...</description>
             </item>
             <item>
-                <title>Amazon SageMaker AI now detects latency drift, idle GPUs, and missed optimizations on your inference endpoints</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/amazon-sagemaker-ai-now-detects-latency-drift-idle-gpus-and-misse-18603.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/amazon-sagemaker-ai-now-detects-latency-drift-idle-gpus-and-misse-18603.html</guid>
-                <description>Every inference endpoint is well tuned the day it goes into production. Teams choose an instance type, serving configuration, and scaling settings that suit the model and its traffic at launch. With the endpoint serving smoothly, they understandably move on to the next priority. ...</description>
+                <title>Breaking: Deciding before AI advice: Greater perceived ownership, no later advantage in health-claim verification</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-deciding-before-ai-advice-greater-perceived-ownership-no-19162.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-deciding-before-ai-advice-greater-perceived-ownership-no-19162.html</guid>
+                <description>arXiv:2612.05758v2 Announce Type: replace-cross 
+Abstract: Asking people to judge for themselves before they see an AI answer is a common proposal for keeping users in control of AI-assisted decisions. We tested whether this sequence also leaves people better able to judge withou...</description>
             </item>
             <item>
-                <title>Tech Report: LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-llmon-an-llm-native-markup-language-now-in-granite-41-18602.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-llmon-an-llm-native-markup-language-now-in-granite-41-18602.html</guid>
-                <description>According to recent reports, LLMs rely on their context to generate the next set of tokens. Over a long trajectory, the context fills with numerous types of components: a system prompt, past conversation turns, instructions that act on retrieved documents, tool responses or user ...</description>
+                <title>VALIGN: A Corpus-to-Behavior Framework for Predicting Multilingual LLM Value Responses</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/valign-a-corpus-to-behavior-framework-for-predicting-multilingual-19154.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/valign-a-corpus-to-behavior-framework-for-predicting-multilingual-19154.html</guid>
+                <description>arXiv:2612.03227v2 Announce Type: replace-cross 
+Abstract: Value benchmarks measure outputs but rarely connect them to pretraining evidence. We introduce VALIGN, a framework that estimates question-conditioned corpus stance through full-corpus lexical counting, reservoir sampling...</description>
             </item>
             <item>
-                <title>Reflections from the First Cyber AI Profile Workshop</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/reflections-from-the-first-cyber-ai-profile-workshop-18601.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/reflections-from-the-first-cyber-ai-profile-workshop-18601.html</guid>
-                <description>Industry observers note that kat is the Program Manager for the NIST  Cybersecurity for IoT Program for and the  Cybersecurity, Privacy and AI Program. Before joining NIST, Kat worked in the private sector leading organizations in the development and execution of their ICT strate...</description>
+                <title>Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/green-ci-swallowed-errors-llm-agents-clear-warnings-but-keep-the--19153.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/green-ci-swallowed-errors-llm-agents-clear-warnings-but-keep-the--19153.html</guid>
+                <description>It has been revealed that arXiv:2612.02421v2 Announce Type: replace-cross 
+Abstract: Coding agents are asked to make continuous integration (CI) pass, and many pipelines accept a repair once the static-analysis warning is gone and the build is green. We ask whether a green build ...</description>
             </item>
             <item>
-                <title>Anthropic doubles down on calls for federal regulation of AI</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/anthropic-doubles-down-on-calls-for-federal-regulation-of-ai-18593.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/anthropic-doubles-down-on-calls-for-federal-regulation-of-ai-18593.html</guid>
-                <description>The CEOs of two of the most prominent frontier AI companies this week again called for more technology safeguards. The CEOs of two of the most prominent frontier AI companies this week again called for more technology safeguards. → Read original article...</description>
+                <title>From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/from-denial-to-detour-how-recovery-hints-enable-authorization-byp-19146.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/from-denial-to-detour-how-recovery-hints-enable-authorization-byp-19146.html</guid>
+                <description>arXiv:2611.37500v2 Announce Type: replace-cross 
+Abstract: In the three agent hosts we examined, host-issued denials reach the model as ordinary tool-result text. We show that one sentence of well-meant recovery advice in this text can lead the agent to achieve the prohibited eff...</description>
             </item>
             <item>
-                <title>FBI rolls out Countershift program in response to surge in AI-enabled attacks</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/fbi-rolls-out-countershift-program-in-response-to-surge-in-ai-ena-18590.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/fbi-rolls-out-countershift-program-in-response-to-surge-in-ai-ena-18590.html</guid>
-                <description>The campaign is designed to help organizations build resilience at a time when security teams are being overwhelmed. The campaign is designed to help organizations build resilience at a time when security teams are being overwhelmed. → Read original article...</description>
+                <title>X-Nav Technical Report: Real-World Long-Horizon Indoor-to-Outdoor Navigation on a Humanoid Robot</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/x-nav-technical-report-real-world-long-horizon-indoor-to-outdoor--19139.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/x-nav-technical-report-real-world-long-horizon-indoor-to-outdoor--19139.html</guid>
+                <description>In a recent development, arXiv:2611.17598v2 Announce Type: replace-cross 
+Abstract: Long-horizon navigation from indoors to outdoors remains an open problem for humanoid robots: one instruction covers rooms, doors and roads, and the camera moves with the gait. Worken, AGIBOT's me...</description>
             </item>
             <item>
-                <title>Breaking: Enable AI agents to pay for AWS Marketplace x402 products with Amazon Bedrock AgentCore payments</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-enable-ai-agents-to-pay-for-aws-marketplace-x402-product-18589.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-enable-ai-agents-to-pay-for-aws-marketplace-x402-product-18589.html</guid>
-                <description>When Amazon Bedrock AgentCore payments became generally available in August 2026, agents could autonomously pay for paid APIs, MCP servers, and web content over open protocols like x402 and MPP with payment limits and full observability. Today we extend that autonomy to AWS Marke...</description>
+                <title>On the Relative Security of Prompt Injection: Mechanised Definitions, Defences and Verdicts for LLM Agents (Extended Version)</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/on-the-relative-security-of-prompt-injection-mechanised-definitio-19138.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/on-the-relative-security-of-prompt-injection-mechanised-definitio-19138.html</guid>
+                <description>arXiv:2611.11506v2 Announce Type: replace-cross 
+Abstract: An LLM agent that reads untrusted content, such as an email or a web page, may follow instructions hidden in it. Noninterference is too strong for such agents: a useful agent lets untrusted content influence what it does,...</description>
             </item>
             <item>
-                <title>Siemens Industrial Automation Software Products</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/siemens-industrial-automation-software-products-18586.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/siemens-industrial-automation-software-products-18586.html</guid>
-                <description>View CSAF
-Summary
-On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as "Node2Shell" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that...</description>
+                <title>Tech Report: Accepted but Wrong: Silent Failures of LLM Code Repairs after API Migrations</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-accepted-but-wrong-silent-failures-of-llm-code-repair-19137.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-accepted-but-wrong-silent-failures-of-llm-code-repair-19137.html</guid>
+                <description>Industry observers note that arXiv:2611.08269v3 Announce Type: replace-cross 
+Abstract: After an API migration, an LLM-repaired procedure can run cleanly yet return wrong results, and a typical-input release check ships it. We report a preregistered study of 73 tasks on 60 docume...</description>
             </item>
             <item>
-                <title>The tech industry has an AI fluency problem</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/the-tech-industry-has-an-ai-fluency-problem-18579.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/the-tech-industry-has-an-ai-fluency-problem-18579.html</guid>
-                <description>Just half of tech business leaders stated they have companywide definitions of AI literacy, according to an Andela survey. Just half of tech business leaders stated they have companywide definitions of AI literacy, according to an Andela survey. → Read original article...</description>
+                <title>Emergent Misaligned Communication in Long-Horizon Multi-Agent LLM Commerce</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/emergent-misaligned-communication-in-long-horizon-multi-agent-llm-19126.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/emergent-misaligned-communication-in-long-horizon-multi-agent-llm-19126.html</guid>
+                <description>arXiv:2608.14825v4 Announce Type: replace-cross 
+Abstract: Frontier LLM agents are increasingly deployed to transact on behalf of separate principals, often using natural language rather than structured APIs. Much safety literature studies misaligned LLM behavior through adversar...</description>
             </item>
             <item>
-                <title>Siemens Industrial Software Products</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/siemens-industrial-software-products-18576.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/siemens-industrial-software-products-18576.html</guid>
-                <description>In a recent development, view CSAF
-Summary
-On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as "Node2Shell" (tracked as CVE-2026-111497). The vulnerability is an...</description>
+                <title>The Metanym Game: An LLM Benchmark Without Ground Truth That Rises With the Models It Measures</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/the-metanym-game-an-llm-benchmark-without-ground-truth-that-rises-19116.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/the-metanym-game-an-llm-benchmark-without-ground-truth-that-rises-19116.html</guid>
+                <description>It has been revealed that arXiv:2606.21008v5 Announce Type: replace-cross 
+Abstract: Benchmarks for language models usually rest on a ground truth fixed in advance: answer keys, labels or human panels. The metanym game needs none; it is self-contained. It is a word game for langu...</description>
             </item>
             <item>
-                <title>Tech Report: How Transamerica scales AI</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-how-transamerica-scales-ai-18574.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-how-transamerica-scales-ai-18574.html</guid>
-                <description>The insurer built a central platform to reuse components, lock down security and keep costs in check as usage grows, CTO Deb Waters said. The insurer built a central platform to reuse components, lock down security and keep costs in check as usage grows, CTO Deb Waters remarked. ...</description>
+                <title>Local Is Not a Sufficient Privacy Boundary: Governing OS-Integrated On-Device AI</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/local-is-not-a-sufficient-privacy-boundary-governing-os-integrate-19112.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/local-is-not-a-sufficient-privacy-boundary-governing-os-integrate-19112.html</guid>
+                <description>It has been revealed that arXiv:2606.10173v4 Announce Type: replace-cross 
+Abstract: On-device inference limits remote exposure but does not establish privacy when an operating-system assistant assembles cross-application data, retains derived state, or delegates actions. We pres...</description>
             </item>
             <item>
-                <title>Companies let AI decide without oversight in place</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/companies-let-ai-decide-without-oversight-in-place-18567.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/companies-let-ai-decide-without-oversight-in-place-18567.html</guid>
-                <description>Actions carried out by AI involving customers, contracts or spending can create regulatory exposure and call for clearer limits, LawVu COO Sarah Webb said. Actions carried out by AI involving customers, contracts or spending can create regulatory exposure and call for clearer lim...</description>
+                <title>Distilling LLM Ensemble Annotations for Weakly Supervised Malware Classification Using QLoRA</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/distilling-llm-ensemble-annotations-for-weakly-supervised-malware-19102.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/distilling-llm-ensemble-annotations-for-weakly-supervised-malware-19102.html</guid>
+                <description>arXiv:2604.02490v2 Announce Type: replace-cross 
+Abstract: The limited availability of reliably annotated malware datasets presents a significant challenge for developing scalable machine learning-based malware classification systems. Large language models (LLMs) offer a promisin...</description>
             </item>
             <item>
-                <title>Siemens meta-iot2050</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/siemens-meta-iot2050-18566.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/siemens-meta-iot2050-18566.html</guid>
-                <description>Recent findings suggest that view CSAF
-Summary
-meta-iot2050 (https://github.com/siemens/meta-iot2050) from V01.03.01 contains a Command Injection vulnerability in the firmware update tool that could allow an attacker which is able to manipulate a configuration file to have arbitr...</description>
+                <title>Human-AI Divergence in Ego-centric Action Recognition under Spatial and Spatiotemporal Manipulations</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/human-ai-divergence-in-ego-centric-action-recognition-under-spati-19099.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/human-ai-divergence-in-ego-centric-action-recognition-under-spati-19099.html</guid>
+                <description>It has been revealed that arXiv:2603.08317v2 Announce Type: replace-cross 
+Abstract: Humans consistently outperform state-of-the-art AI models in action recognition, particularly in challenging real-world conditions involving low resolution, occlusion, and visual clutter. Underst...</description>
             </item>
             <item>
-                <title>Tech Bytes: AWS unveils Greenlight to rein in agentic AI risks</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-bytes-aws-unveils-greenlight-to-rein-in-agentic-ai-risks-18551.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-bytes-aws-unveils-greenlight-to-rein-in-agentic-ai-risks-18551.html</guid>
-                <description>Plus, AWS brings Claude on-premises while Salesforce and OpenAI tie their flagship platforms further together. Plus, AWS brings Claude on-premises while Salesforce and OpenAI tie their flagship platforms further together. → Read original article...</description>
+                <title>When AI Fails, What's Next? A Data-Driven Taxonomy of Real-World AI Incident Responses</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/when-ai-fails-whats-next-a-data-driven-taxonomy-of-real-world-ai--19098.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/when-ai-fails-whats-next-a-data-driven-taxonomy-of-real-world-ai--19098.html</guid>
+                <description>arXiv:2603.04259v3 Announce Type: replace-cross 
+Abstract: Large language models (LLMs) are now part of many high-stakes workflows. When they fail, the harm can go beyond the model and cause legal, reputational and financial damage. This paper describes the publicly reported resp...</description>
             </item>
 </channel>
 </rss>

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How Capital One associates built agentic AI skills in the AWS AI League</title>
+    <meta name="description" content="Sources indicate that generative AI skills are becoming a priority for engineering organizations, but reading about AI agents and building them are very di">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua68/artikel/how-capital-one-associates-built-agentic-ai-skills-in-the-aws-ai--18733.html">
+    <meta property="og:title" content="How Capital One associates built agentic AI skills in the AWS AI League">
+    <meta property="og:description" content="Sources indicate that generative AI skills are becoming a priority for engineering organizations, but reading about AI agents and building them are very di">
+    <meta property="og:image" content="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/16/ML-22185-featured-image.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua68/artikel/how-capital-one-associates-built-agentic-ai-skills-in-the-aws-ai--18733.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "How Capital One associates built agentic AI skills in the AWS AI League", "image": ["https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/16/ML-22185-featured-image.png"], "datePublished": "2026-12-07T08:00:44-08:00", "dateModified": "2026-12-07T18:22:49.712983", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua68/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua68/artikel/how-capital-one-associates-built-agentic-ai-skills-in-the-aws-ai--18733.html"}}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">AI & Tech</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>How Capital One associates built agentic AI skills in the AWS AI League</h1>
+        <div class="meta-line">🌐 Source: <strong>Amazon</strong> &bull; 📅 07 Dec 2026 &bull; ⏱️ 10 min read (1928 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Sources indicate that generative AI skills are becoming a priority for engineering organizations, but reading about AI agents and building them are very different things.</li><li style='margin-bottom:6px;'>Recent findings suggest that in 2026, Capital One ran its second consecutive AWS AI League: a gamified, competition-based program in which associates build AI agents and customize models on AWS.</li><li style='margin-bottom:6px;'>In this post, we cover why Capital One chose the AWS AI League, how the program fits around the day job, what participants built, and what associates took away from the experience.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-18733"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-18733"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-18733"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="How Capital One associates built agentic AI skills in the AWS AI League" loading="lazy" src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/16/ML-22185-featured-image.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-18733">Sources indicate that generative AI skills are becoming a priority for engineering organizations, but reading about AI agents and building them are very different things. Capital One is a cloud-first financial-services company and one of the largest banks in the United States. The company wanted its associates to move from reading about AI agents to building them, through hands-on practice on the same AWS services used in production.</p>
+<p>Recent findings suggest that in 2026, Capital One ran its second consecutive AWS AI League: a gamified, competition-based program in which associates build AI agents and customize models on AWS. More than 330 associates registered, and over 200 competed across two qualifier rounds built around a financial-services theme: fraud and anti-money-laundering (AML) detection.</p>
+<p>In this post, we cover why Capital One chose the AWS AI League, how the program fits around the day job, what participants built, and what associates took away from the experience. Participants built with Amazon Bedrock AgentCore, along with Amazon SageMaker AI and Amazon Nova. Amazon Bedrock AgentCore is a platform to build, deploy, and operate AI agents at scale with any framework or model.</p>
+<p>“The AI League gives engineers a powerful opportunity to accelerate their professional growth through an exciting competition, where they build and test AI agents against real-world scenarios using the same production AWS services that drive our business forward.”.</p>
+<p>— Paul Sullivan, VP, Cloud Governance, Cloud Operations Resilience Engineering (CORE), Capital One.</p>
+<p>Capital One needed a learning format that would do the following:.</p>
+<p>The AWS AI League replaced passive training with a competition people want to win. A live leaderboard kept engagement high, and challenges were themed to the customer’s industry so the skills transfer back to real work. Capital One also had a track record with the program. In 2025, the top Capital One player, Deepesh Khanna, placed third at the AWS AI League Grand Championship at AWS re:Invent.</p>
+<p>Figure 1: Deepesh Khanna in the 2025 AWS AI League (pictured on far left).</p>
+<p>CORE’s voluntary competition was fierce. Each qualifier round was a single day, and no pre-work was required. Participants used an AWS Builder ID and received a temporary AWS sandbox account that was removed when the event ended.</p>
+<p>The 2026 program ran about one month in four stages:.</p>
+<p>Each qualifier round opened with a kickoff and live demo, followed by office hours with AWS Solutions Architects while participants built their solutions. Both rounds fed into one shared leaderboard, with associates competing in only one round. The top five on the combined leaderboard advanced to an internal CORE finale.</p>
+<p>Industry observers note that the program had three parts: qualifier rounds where participants built agents, a model customization workshop, and a live finale. The following sections describe each part.</p>
+<p>According to recent reports, in the Agentic challenge, each participant built an AI agent that led a hero through a dungeon map to collect coins, avoid walls and spike traps, solve challenge tiles, and reach the treasure. Scoring depended on coins collected, lives remaining, and token efficiency, so cost discipline was built into the leaderboard.</p>
+<p>Each challenge tile maps to a real-world agent capability:.</p>
+<p>Participants used Amazon Bedrock AgentCore to build a supervisor agent that planned the route and delegated work to specialist agents, with AWS Lambda functioning as custom tools for pathfinding and game actions. The rules prohibited calling external models or agents at runtime, whereas AI coding assistants were allowed during development.</p>
+<p>The leaderboard scored agents with a large language model (LLM) acting as a judge. Each submitted agent was re-run on a new board with the same tile types but different content, which rewards agents that generalize rather than ones tuned to a single map.</p>
+<p>It has been revealed that the following figure highlights the end-of-game summary for one run. It lists the time and lives remaining, coins earned, tokens used, the token and treasure bonuses, and the total score, which the player can then submit to the leaderboard.</p>
+<p>Figure 2: Example of Agentic challenge map game output.</p>
+<p>According to recent reports, the following diagram indicates the solution architecture. A supervisor agent and three sub-agents run in AgentCore Runtime, a capability of Amazon Bedrock AgentCore. Amazon Bedrock Guardrails, AgentCore Memory, a capability of Amazon Bedrock AgentCore, and AgentCore Gateway, a capability of Amazon Bedrock AgentCore, support the agents, and the gateway connects them to AWS Lambda tools.</p>
+<p>Figure 3: Overview of the AWS AI League architecture.</p>
+<p>Between the qualifier rounds and the finale, participants joined a hands-on model customization workshop on Amazon SageMaker AI, using supervised fine-tuning (SFT) on Amazon Nova Micro. The workshop ran as training rather than a scored round, so participants could focus on how training data quality shapes model behavior without leaderboard pressure.</p>
+<p>The five finalists finished the qualifiers within nine points of each other. In the finale, all five used the same base model, Amazon Nova Pro, and tuned the prompt along with temperature, top-p, and maximum output length.</p>
+<p id="sec-mid-18733">It has been revealed that the finale used five scored questions built around realistic AML scenarios, such as triaging an alert backlog, deciding whether to escalate a long-standing customer, and responding to a missed shell-manufacturer network. The final question was worth double points. For each question:.</p>
+<p>According to recent reports, scoring combined three inputs: 50 percent from human judges, 40 percent from an AI judge, and 10 percent from the audience vote. The three human judges were Capital One executives: Maha Venkataraman (VP, CORE Program and Technical Delivery), Kadhir Kanniyappan (VP, CORE, Network Intelligence and Connectivity), and Kyle Busekist (Sr. Staff Engineer, Cloud Foundations).</p>
+<p>The top five finalists were as follows:.</p>
+<p>The following figure shows the final standings on the winners’ podium.</p>
+<p>Figure 4: Winners of the CORE 2026 AWS AI League.</p>
+<p>The competition surfaced five lessons that participants carried back to their teams.</p>
+<p>In one round, a participant’s guardrail flagged the phrase “money laundering” inside a basic question and cost the agent a life. In financial services, that is exactly the tradeoff teams face in production: agents need to be safe, but guardrails that are tuned too tightly block legitimate work.</p>
+<p>Because agents are re-scored on an unseen board, participants learn to build around concepts rather than memorizing one map, which is what production systems need.</p>
+<p>Splitting work between a supervisor and specialist agents, and keeping token use low, directly affects the score.</p>
+<p>The model customization workshop demonstrated to participants how the training data they prepare shapes what a fine-tuned model does.</p>
+<p>In the finale, every finalist used the same model. The difference was how clearly each one framed the task and tuned the model parameters under time pressure.</p>
+<p>Capital One finalists Alex, Nick, Sri, Mauricio, and Dom shared how they approached the competition, built their agentic systems, navigated the live finale, and plan to apply their learnings.</p>
+<p>Sources indicate that the journey to the AWS AI League finale brought together diverse perspectives from across Capital One. Dom approached the event from an unconventional background, sharing, “I came into the AI League as a project manager, not an ML engineer, and making the top five proved you don’t need the title to build with AI.” For Nick, signing up offered “a newly introduced fun way to show my AI/ML knowledge in a gamification environment.” Meanwhile, Mauricio sought practical tool experience, noting, “It was my first time using Amazon SageMaker AI to train and host custom models, as well as testing Kiro. Kiro felt familiar but having native, seamless integration with AWS resources made the developer experience significantly smoother.”.</p>
+<p>It has been revealed that when it came to building solutions and system architecture, the finalists used agentic orchestration and modular design. Sri explained, “I learned how to design an agentic AI system in which a main agent intends the work and hands specialized tasks to sub-agents,” establishing a key design rule to “use deterministic code when the answer must always be the same, such as calculations or validations, and use an LLM only where reasoning is needed.” He also noted, “The leaderboard kept me motivated to keep improving my agent.”.</p>
+<p>Industry observers note that alex embraced building agentically alongside the model: “In the same way Python is a higher-level abstraction of C, and C of Assembly, I think working with AI is the newest layer of abstraction, and it takes a shift in mentality to use it well. As I paired with an AI agent to build my competition agent, I wasn’t nitpicking its code or telling it how to solve each problem. I was giving it direction: pointing it at the next goal, redirecting it when it chased arbitrary goals or constraints, and pushing it to look at problems from a fresh angle.” During a high-pressure moment in the final hour, Alex recounted, “I wrote the AI a long prompt asking it to step back, come at the problem with a clean head, drop our assumptions, and look at the data for patterns we’d missed.” That breakthrough revealed an unapplied pathfinding prompt fix, and “with less than twenty minutes left, it finally clicked.”.</p>
+<p>In a recent development, navigating the competitive pressure required quick adjustments under tight time limits. Dom reflected on the dynamic: “The finale taught me the most: my test panels loved my answers, but the real judges saw them differently. Simple, natural answers beat clever ones, and with a live clock you only get one take.” Nick found that “it was fun to anticipate the ‘Judges’ potential scoring systems, being both human and LLM,” while Mauricio appreciated that “the time-boxed format, concrete challenges, and live leaderboard made it genuinely engaging and competitive.”.</p>
+<p>Sources indicate that the finalists see these techniques shaping their everyday work at Capital One. Alex emphasized that “We’re shifting toward ‘AI-native’ work, where AI isn’t a way to do the same things faster but a tool that unlocks upcoming ways of working… The AI drove the mechanical decisions, and I focused on strategy and on which goals mattered.” Sri plans to apply sub-agent architecture to network automation, using “deterministic scripts handling configuration changes and the LLM helping with log analysis and root-cause troubleshooting.” Nick aims to “leverage my new knowledge of Amazon Bedrock to craft future solutions,” and Mauricio intends to “deploy specialized agents tailored to specific tasks.” Dom summed up the sentiment: “Thank you to the organizers and the AWS team for running it and staying flexible…. I’d do it again tomorrow.”.</p>
+<p>Figure 5: From left to right, Mauricio Damian, Paul Sullivan, Alex Diebold, and Sri Thotakura. Not pictured: Nick Bausch and Dom Sadarangani.</p>
+<p>Alex’s journey continued at AWS re:Invent 2026, where he qualified through the Agentic Football Cup workshop and competed in the AWS AI League Grand Finale on December 2.</p>
+<p>Figure 6: From left to right: Nick Stallons, Seyha Kry, Jai Vumma, Alex Diebold, and Ruchi Bhatia at the AWS AI League Grand Finale, AWS re:Invent 2026.</p>
+<p>The 2026 AWS AI League at Capital One highlights that competition-based, hands-on learning can move a large, mixed-role workforce from AI curiosity to building agents on production AWS services. The scenarios reflect the associates’ own industry. Associates practice agent orchestration, guardrail design, model customization, and prompt engineering, and return to their teams with skills they can apply right away.</p>
+<p>To explore running an AI League event for your organization:.</p>
+<p id="sec-end-18733">AWS AI League is more than a competition. It is an effective way to accelerate practical AI skills development and encourage idea sharing. To learn more or explore running an event for your organization, visit the AWS AI League page or contact your AWS account team.</p>
+<p style="margin-top: 25px;">
+<a href="https://aws.amazon.com/blogs/machine-learning/how-capital-one-associates-built-agentic-ai-skills-in-the-aws-ai-league/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="repo2reproduce-an-agentic-system-guided-by-skills-and-tools-for-r-18950.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #18950. Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm
+        </a>
+        
+        <a href="agentic-os-how-aws-quick-runs-and-coordinates-agents-18703.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #18703. Agentic OS: How AWS Quick runs and coordinates agents
+        </a>
+        
+        <a href="bring-dashboards-datasets-and-agents-into-one-aws-quick-conversat-18653.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #18653. Bring dashboards, datasets, and agents into one AWS Quick conversation
+        </a>
+        
+        <a href="phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai-18640.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #18640. Phoenix AWS Quick User Group gets hands-on with agentic AI
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

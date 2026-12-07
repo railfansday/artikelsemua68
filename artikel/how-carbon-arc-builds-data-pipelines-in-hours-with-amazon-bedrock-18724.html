@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore</title>
+    <meta name="description" content="This post is co-written with Connor Moore and Shashank Ramachandran from Carbon Arc. Carbon Arc builds data infrastructure for the AI economy. We take in t">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua68/artikel/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-18724.html">
+    <meta property="og:title" content="How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore">
+    <meta property="og:description" content="This post is co-written with Connor Moore and Shashank Ramachandran from Carbon Arc. Carbon Arc builds data infrastructure for the AI economy. We take in t">
+    <meta property="og:image" content="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/02/ML-22368-featured-image.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua68/artikel/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-18724.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore", "image": ["https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/02/ML-22368-featured-image.png"], "datePublished": "2026-12-07T08:03:32-08:00", "dateModified": "2026-12-07T18:22:49.042104", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua68/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua68/artikel/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-18724.html"}}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore</h1>
+        <div class="meta-line">🌐 Source: <strong>Amazon</strong> &bull; 📅 07 Dec 2026 &bull; ⏱️ 6 min read (1295 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>This post is co-written with Connor Moore and Shashank Ramachandran from Carbon Arc.</li><li style='margin-bottom:6px;'>Carbon Arc builds data infrastructure for the AI economy.</li><li style='margin-bottom:6px;'>Today, those agents write and test the pipeline code in about two and a half hours, for roughly $23 in model costs, and our engineers review and approve the results.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-18724"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-18724"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-18724"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore" loading="lazy" src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/02/ML-22368-featured-image.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-18724">This post is co-written with Connor Moore and Shashank Ramachandran from Carbon Arc.</p>
+<p>Carbon Arc builds data infrastructure for the AI economy. We take in third-party data assets, such as transactions, app usage, clickstream, and regulatory filings. We map every record to a proprietary ontology of brands, companies, people in public roles (such as organization executives and recording artists), and locations. Each data asset reaches customers only after it clears our legal and compliance diligence and is built into a tested pipeline that cleans, maps, and publishes it. The speed of that build sets the pace of our business. Until 2026, engineers built every pipeline by hand, and a new data asset took a median of 59 days to reach clients. To speed that up, we built our agents on Amazon Bedrock AgentCore, a platform to build, connect, and optimize agents at scale, with any framework or model.</p>
+<p>Today, those agents write and test the pipeline code in about two and a half hours, for roughly $23 in model costs, and our engineers review and approve the results. With a review process built for that pace, we have delivered a upcoming data asset to clients in as little as four days. On our two most recent data assets, people wrote under 2 percent of the merged code.</p>
+<p>In this post, we share the challenge we faced, how we use Amazon Bedrock AgentCore, the results so far, and lessons you can apply to your own agent workloads.</p>
+<p>Recent findings suggest that our planning goal was two to three fresh data assets per week. Building each pipeline by hand, we delivered 1–3 per quarter through Q1 2026, which limited how quickly new data reached our customers. Across 19 data assets, our engineers hand-wrote a median of about 2,050 lines of Apache Spark code each.</p>
+<p>It has been revealed that the build was hard to speed up because it depends on judgment. Each data asset moves through several stages, from raw vendor files to tables published for clients, and although every stage follows rules, no two data assets are identical. An engineer decides which record wins when a vendor sends one twice, which column is the business key, and which date field sets the reporting period. Experienced engineers answer from memory of earlier data assets, and newer engineers need to guess. Several engineers had also built their own agents for parts of the work, but those agents shared no infrastructure to deploy, observe, or govern them, and each run started from nothing.</p>
+<p>We built one agent platform, called MACARON, that our relevant workflows run through. A Slack message, a scheduled Apache Airflow task, a command-line call, or a GitHub workflow all start the same entry point on AgentCore runtime, a capability of Amazon Bedrock AgentCore. That entry point loads a skill, a configuration that declares what an agent can do, which tools it can use, how much it can spend, and the result it must return. Our agents use the Claude Agent SDK with Anthropic Claude models in Amazon Bedrock. AgentCore works with popular agent frameworks, so you can apply the same pattern with frameworks such as Strands Agents, LangGraph, or CrewAI.</p>
+<p>We chose AgentCore for the parts of an agent platform we didn’t want to build or operate:.</p>
+<p>In a recent development, the following diagram reveals the architecture. Entry points invoke the platform on AgentCore runtime. Skills call Claude in Amazon Bedrock, tools that reach our data on Amazon Simple Storage Service (Amazon S3) and Amazon EMR, and AgentCore Gateway for GitHub and Linear.</p>
+<p>Figure 1: MACARON architecture on Amazon Bedrock AgentCore.</p>
+<p>Sources indicate that our main workload is the extract, transform, and load (ETL) factory. Its input is a data specification, a short document from an analyst that describes each table, how duplicates are resolved, and what ships to clients. Its output is the pipeline code, delivered as pull requests for a person to review. Code, not an agent, controls the order of work and every write to GitHub, and agents handle the judgment calls inside each step. The factory does not merge code or write production data, so a person reviews and merges every pull request.</p>
+<p>According to recent reports, every pull request passes automated checks, an AI review, and a test on a sample of real data before a person sees it. A failure goes back to a repair agent. From September 4 to October 8, 2026, these checks caught 1,006 concerns before human review, most of them errors in agent-generated code that the repair agent fixed. Before the factory handles a latest vendor, we test it by rebuilding existing production data assets from their specifications alone and comparing the results with the known-good pipelines.</p>
+<p id="sec-mid-18724">It has been revealed that every correction a person makes is also recorded in a long-term memory graph, so the next run starts with the lessons from earlier data assets instead of starting from nothing. We blueprint to move short-term conversational context for our Slack and data exploration workflows into AgentCore memory, a capability of Amazon Bedrock AgentCore.</p>
+<p>Our agent platform went live on August 21, 2026. The following table compares the hand-built process with pipelines built by the platform. These metrics reflect our implementation and our data, and the platform is young, so your results might vary.</p>
+<p>It has been revealed that faster code generation moved the constraint to human review, which is why delivery still takes a median of 36 days end to end. When we prioritized review for a 2,240-column securities filings data asset, it reached clients four days after its data specification was finalized. Figure 2 shows where the time went.</p>
+<p>Figure 2: End-to-end time to first client delivery, and where the time went for the securities filings data asset.</p>
+<p>“Strategically, it’s important to align business and engineering objectives in a tight loop. By using this system, we allow analysts and engineers to make decisions on tradeoffs instead of implementation.”.</p>
+<p>— Connor Moore, Head of Platform Engineering at Carbon Arc.</p>
+<p>Our engineers now spend their time on the data specification, on reviewing pull requests, and on the work the platform freed them for, such as new data partnerships.</p>
+<p>AgentCore itself is a small part of the cost, about $117 a month in AgentCore charges in September 2026. AgentCore runtime bills per second, so a session waiting on an Apache Spark job costs little, and prompt caching keeps a multi-hour run in the tens of dollars of model spend.</p>
+<p>The following lessons apply to most teams putting agents into production.</p>
+<p>It has been revealed that carbon Arc used AgentCore to turn pipeline onboarding from weeks of hand-written code into a single automated run of about two and a half hours, for roughly $23 in model costs. This process allows us to deliver new data to clients in as little as four days. Code generation is no longer what limits us, and shortening review cycles is our next step toward our goal of 2–3 new data assets per week. AgentCore gave us the platform pieces we didn’t want to build or operate, including an isolated, long-running runtime, governed tool access, a credential vault, and telemetry in Amazon CloudWatch, for about $117 a month.</p>
+<p>To build your own agentic workflows, start with the Amazon Bedrock AgentCore Developer Guide and the Amazon Bedrock AgentCore samples GitHub repo, and read Building an Agentic AI Platform on Amazon Bedrock AgentCore.</p>
+<p id="sec-end-18724">It has been revealed that nothing in this article is a guarantee of any result or outcome. Carbon Arc has no obligation to use any specific methodology referenced in the future. The content and opinions in this post are those of the third-party author and AWS is not responsible for the content or accuracy of this post.</p>
+<p style="margin-top: 25px;">
+<a href="https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-ag-18696.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #18696. Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore
+        </a>
+        
+        <a href="breaking-cross-agent-semantic-memory-with-amazon-bedrock-agentcor-18730.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #18730. Breaking: Cross-agent semantic memory with Amazon Bedrock AgentCore
+        </a>
+        
+        <a href="how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore-18720.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #18720. How Telia scales team-owned AI agents on Amazon Bedrock AgentCore
+        </a>
+        
+        <a href="tech-report-enforce-content-safety-with-guardrails-with-policy-in-18672.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #18672. Tech Report: Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

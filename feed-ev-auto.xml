@@ -4,21 +4,35 @@
     <title>Portal Berita - EV & Auto</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for EV & Auto.</description>
-    <lastBuildDate>Sat, 05 Dec 2026 15:15:13 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:24:25 -0000</lastBuildDate>
     
             <item>
-                <title>Industry News: UniCORN: Unified Vision-Centric 4D Occupancy Forecasting and ReasoNing for Autonomous Driving</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-unicorn-unified-vision-centric-4d-occupancy-forecas-16456.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-unicorn-unified-vision-centric-4d-occupancy-forecas-16456.html</guid>
-                <description>Recent findings suggest that arXiv:2612.05416v1 Announce Type: cross 
-Abstract: Understanding and reasoning about 3D environmental dynamics of diverse traffic scenes are both critical for safe navigation in autonomous driving. Existing priors can solely understand spatio temporal...</description>
+                <title>Latest Update: When does an agentic aggregator add value? Evidence from electric bus depot charging and V2G pricing</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-when-does-an-agentic-aggregator-add-value-evidence--19042.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-when-does-an-agentic-aggregator-add-value-evidence--19042.html</guid>
+                <description>According to recent reports, arXiv:2606.26400v2 Announce Type: replace 
+Abstract: Electric bus charging and vehicle-to-grid coordination require timely responses to operational disruptions and electricity market conditions. Evidence remains limited on when agentic supervision imp...</description>
             </item>
             <item>
-                <title>Causally aware reinforcement learning agents for autonomous cyber defence</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/causally-aware-reinforcement-learning-agents-for-autonomous-cyber-16365.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/causally-aware-reinforcement-learning-agents-for-autonomous-cyber-16365.html</guid>
-                <description>arXiv:2612.04458v1 Announce Type: cross 
-Abstract: Artificial Intelligence (AI) is seen as a disruptive solution to the ever increasing security threats on network infrastructures. To automate the process of defending networked environments from such threats, approaches such as R...</description>
+                <title>Verifiable Task Lifecycles for Autonomous Economic Agents Using Distributed Ledgers</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/verifiable-task-lifecycles-for-autonomous-economic-agents-using-d-18996.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/verifiable-task-lifecycles-for-autonomous-economic-agents-using-d-18996.html</guid>
+                <description>Recent findings suggest that arXiv:2612.07806v1 Announce Type: cross 
+Abstract: Autonomous agents select services and perform economic actions within delegated tasks. Existing protocols support individual payments and service calls, but do not by themselves ensure that purchases ...</description>
+            </item>
+            <item>
+                <title>Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/minimalist-recursive-self-improvement-autonomous-strategy-evoluti-18977.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/minimalist-recursive-self-improvement-autonomous-strategy-evoluti-18977.html</guid>
+                <description>According to recent reports, arXiv:2612.07676v1 Announce Type: cross 
+Abstract: Does sustained reasoning improvement require greater complexity in training design, training compute, and inference compute? We study Qwen2.5-Math-1.5B on a fixed, predominantly K12 mathematics corpus...</description>
+            </item>
+            <item>
+                <title>CarlAnomaly: A Large-Scale Multimodal Anomaly Detection Benchmark for Autonomous Driving</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/carlanomaly-a-large-scale-multimodal-anomaly-detection-benchmark--18837.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/carlanomaly-a-large-scale-multimodal-anomaly-detection-benchmark--18837.html</guid>
+                <description>arXiv:2612.06583v1 Announce Type: cross 
+Abstract: Anomaly detection is essential for safe autonomous driving, yet existing benchmarks provide limited support for evaluating rare, diverse, and temporally evolving edge cases. We introduce CarlAnomaly, a large-scale synthetic bench...</description>
             </item>
 </channel>
 </rss>

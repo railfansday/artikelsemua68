@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to use prompt caching for LLMs on Amazon SageMaker AI</title>
+    <meta name="description" content="Industry observers note that with prompt caching, an inference engine keeps the intermediate key/value (KV) state it computed for a prompt prefix and reuse">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua68/artikel/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai-18690.html">
+    <meta property="og:title" content="How to use prompt caching for LLMs on Amazon SageMaker AI">
+    <meta property="og:description" content="Industry observers note that with prompt caching, an inference engine keeps the intermediate key/value (KV) state it computed for a prompt prefix and reuse">
+    <meta property="og:image" content="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/23/ML-21433-featured-image.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua68/artikel/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai-18690.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "How to use prompt caching for LLMs on Amazon SageMaker AI", "image": ["https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/23/ML-21433-featured-image.png"], "datePublished": "2026-12-07T08:19:03-08:00", "dateModified": "2026-12-07T18:22:46.372038", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua68/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua68/artikel/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai-18690.html"}}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">AI & Tech</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>How to use prompt caching for LLMs on Amazon SageMaker AI</h1>
+        <div class="meta-line">🌐 Source: <strong>Amazon</strong> &bull; 📅 07 Dec 2026 &bull; ⏱️ 10 min read (2044 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Industry observers note that with prompt caching, an inference engine keeps the intermediate key/value (KV) state it computed for a prompt prefix and reuses it on later requests that begin the same way.</li><li style='margin-bottom:6px;'>Prompt caching is often assumed to be a feature of managed model APIs only.</li><li style='margin-bottom:6px;'>In this post we show how to use prefix caching with large language models (LLMs) on Amazon SageMaker AI, using the AWS SGLang Deep Learning Container (DLC) and SGLang’s RadixAttention.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-18690"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-18690"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-18690"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="How to use prompt caching for LLMs on Amazon SageMaker AI" loading="lazy" src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/23/ML-21433-featured-image.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-18690">Industry observers note that with prompt caching, an inference engine keeps the intermediate key/value (KV) state it computed for a prompt prefix and reuses it on later requests that begin the same way. A cache hit skips the prefill work for the shared prefix, which lowers time-to-first-token (TTFT) and frees GPU capacity for more requests.</p>
+<p>Prompt caching is often assumed to be a feature of managed model APIs only. It isn’t: it is a property of the inference engine. If your prompts share a long system instruction, tool schema, or few-shot block, an engine without prefix caching re-runs prefill over the same thousands of tokens on every request, and you pay GPU time for work it did moments earlier.</p>
+<p>In this post we show how to use prefix caching with large language models (LLMs) on Amazon SageMaker AI, using the AWS SGLang Deep Learning Container (DLC) and SGLang’s RadixAttention. We deployed DeepSeek-R1-Distill-Qwen-1.5B and DeepSeek-R1-Distill-Qwen-7B to SageMaker AI real-time endpoints on a single-GPU ml.g5.xlarge instance (24 GB GPU memory) and measured, with the cache on and off:.</p>
+<p>By the end of this post, you can:.</p>
+<p>Time: about 60 minutes, including about 10 minutes for endpoint deployment.</p>
+<p>Cost: each endpoint is one ml.g5.xlarge (one GPU, 24 GB GPU memory) at $1.408 per hour (SageMaker AI real-time inference, us-east-1, on-demand, at the time of writing. See Amazon SageMaker AI pricing). Our full run used four endpoints for about 50 minutes, about $5 in total. Delete the endpoints when you’re done (see Clean up).</p>
+<p>Prompt caching, as offered by managed services, has three parts:.</p>
+<p>Sources indicate that the first part belongs to the inference engine, such as SGLang or vLLM. When you self-host, you control the first two, and billing is your instance-hours. In this post, prompt caching means the end-to-end capability and prefix caching means the engine-level KV reuse.</p>
+<p>Industry observers note that in agentic systems the prompt is usually system instructions, tool schemas, and few-shot examples followed by the user turn. Everything except the user turn is the same across requests, and is typically 2,000 to 20,000 tokens. Prefix caching computes that shared prefix once and, on later requests, prefills only the upcoming tokens. It doesn’t change decode: generated tokens cost the same with or without a cache hit.</p>
+<p>Both major open-source engines reuse KV state for a shared prefix, but they do it differently, so hit behavior on the same workload can differ:.</p>
+<p>This post measures SGLang only. The best practices later in this post apply to both engines, but measure your own hit rate if you use vLLM.</p>
+<p>AWS publishes an SGLang Deep Learning Container with a SageMaker AI variant (sglang:server-sagemaker-cuda). It serves SGLang’s OpenAI-compatible chat completions API on the SageMaker /invocations route, and converts each SM_SGLANG_* environment variable into an SGLang server flag. For example, SM_SGLANG_MEM_FRACTION_STATIC=0.85 becomes --mem-fraction-static 0.85. RadixAttention is on by default, so caching needs no configuration. We set only these variables:.</p>
+<p>Industry observers note that the DLC image we used (v1.4.1) packages SGLang 0.5.19. The server arguments logged at startup confirm radix_eviction_policy='lru', page_size=1, and disable_radix_cache=False on the cache-on endpoints, and True on the control endpoints.</p>
+<p>Industry observers note that we tested two reasoning distillations of DeepSeek-R1 into the Qwen2.5 architecture: DeepSeek-R1-Distill-Qwen-1.5B and DeepSeek-R1-Distill-Qwen-7B. Both fit on the ml.g5.xlarge GPU (24 GB) in bf16. For each model we deployed two identical ml.g5.xlarge endpoints, one with the cache on and one with SM_SGLANG_DISABLE_RADIX_CACHE=true as a negative control. The benchmark client ran in a SageMaker Processing job in the same Region (us-east-1) and called the endpoints through InvokeEndpointWithResponseStream. Every number therefore includes the SageMaker AI request path, as your application would see it.</p>
+<p>The following design choices make the test closer to a real agentic workload than repeating an identical prompt:.</p>
+<p>We ran three experiments and report each in turn: a prefix-length latency sweep, a throughput load test, and a KV-cache eviction test.</p>
+<p>Table 1 reports medians for the cache-on endpoints: TTFT and end-to-end latency for cold requests (5 per length) and warm requests (20 per length, each with a newly introduced query).</p>
+<p>According to recent reports, table 1: Cold compared to warm latency on ml.g5.xlarge, concurrency 1, 32 output tokens. E2E is end-to-end latency.</p>
+<p>Figure 1: TTFT (solid) and end-to-end (dashed) latency reduction on a cache hit compared to shared-prefix length.</p>
+<p>It has been revealed that figure 1 shows that TTFT reduction rises steeply and then levels off, from 41.7% (1.5B) and 61.5% (7B) at 512 tokens to 91.6% and 96.4% at 8,192 tokens. End-to-end reduction is almost the same for both models, about 30% at 2,048 tokens and 65% at 8,192 tokens. Prefill and decode both scale with model size, so their ratio stays about the same.</p>
+<p>Figure 2: Median TTFT, cold compared to warm, for each prefix length.</p>
+<p>Recent findings suggest that in absolute terms the larger model gains more. At an 8,192-token prefix a hit saves 2,017 ms of TTFT on the 7B model, compared with 546 ms on the 1.5B model.</p>
+<p>It has been revealed that A SageMaker AI real-time endpoint is billed per instance-hour, whether it serves one request or a hundred. Latency at concurrency 1 doesn’t tell you how many requests an instance can serve, so we ran a closed-loop load test: clients send requests back-to-back, each request picks one of four 2,048-token system prompts at random and adds a new user query, and each generates 128 tokens. The cache-on endpoints had a hit rate of 97.9–98.3% of prompt tokens.</p>
+<p id="sec-mid-18690">Table 2: Sustained throughput and latency on one ml.g5.xlarge, 2,048-token shared prefix, 128 output tokens.</p>
+<p>Figure 3: Throughput (left) and TTFT p95 (right, log scale) compared to concurrency, cache on and off.</p>
+<p>Figure 3 and Table 2 show where the cost benefit comes from:.</p>
+<p>In a recent development, we calculate cost from measured throughput, not from modelled GPU-seconds per request: cost per request = instance price per hour ÷ sustained requests per hour. Table 3 uses $1.408 per hour and assumes the instance stays busy at the given concurrency. At lower utilization, divide by your utilization. For example, an instance that is busy 25% of the time costs four times as much per request.</p>
+<p>According to recent reports, table 3: Cost per million requests from measured throughput on ml.g5.xlarge at $1.408/hour. 2,048-token shared prefix, about 45-token query, 128 output tokens.</p>
+<p>Read Table 3 with three caveats in mind:.</p>
+<p>In a recent development, SGLang logs the size of its KV pool at startup (the KV Cache is allocated ... #tokens line, also max_total_num_tokens). The notebook reads it from Amazon CloudWatch Logs. With --mem-fraction-static 0.85 on the 24 GB ml.g5.xlarge GPU:.</p>
+<p>Table 4: KV pool size reported by SGLang on ml.g5.xlarge.</p>
+<p>The 7B model’s weights leave room for only 77,314 tokens of KV. The pool holds both cached prefixes and the KV of in-flight requests, so it fills quickly. To see what happens then, we sent requests round-robin across N distinct 8,192-token prefixes for three passes and measured the hit rate on passes 2 and 3.</p>
+<p>Figure 4: Prefix-cache hit rate compared to working set (distinct prefixes × 8,192 tokens).</p>
+<p>Recent findings suggest that for the 7B model, the hit rate was 99.4% with up to 8 prefixes (65,536 tokens). At 10 prefixes (81,920 tokens, slightly over the pool) it fell to 24.9%, and at 12 or more it was 0%, with TTFT back at cold levels (about 2,097 ms). Round-robin is the worst case for least-recently-used (LRU) eviction: each prefix is evicted just before it comes round again. The 1.5B model’s much larger pool kept 99.5% up to 24 prefixes. If you have many distinct long prefixes or high concurrency, size for KV memory, not only for model weights. Options include an instance with more GPU memory (for example, ml.g6e.xlarge with 48 GB), an FP8 KV cache (SM_SGLANG_KV_CACHE_DTYPE, check output quality), or SGLang HiCache, which spills KV to host memory.</p>
+<p>In a recent development, the approach in this post fits workloads with three characteristics. First, you want to serve a specific model, such as DeepSeek-R1-Distill-Qwen, with an inference engine whose version, flags, and cache policy you control. Second, your prompts share long prefixes (system instructions, tool schemas, few-shot examples, or retrieved context), so a high hit rate is realistic. Third, your traffic is steady enough to keep an instance busy: a real-time endpoint is billed per instance-hour, and Table 3 highlights that the saving comes from serving more requests per instance, so idle capacity dilutes it. If you also need eviction policies, an FP8 KV cache, or tiered KV storage (see Best practices), self-hosting gives you those controls directly. Amazon Bedrock also offers prompt caching as a managed feature for the models listed in its documentation, with per-token billing and a discounted rate for cached tokens. It is well suited to teams that want to call one of those models through an API with nothing to operate.</p>
+<p>In a recent development, the accompanying repository contains one notebook, sagemaker_sglang_prompt_caching.ipynb, and the script it calls, run_benchmark.py. Open the notebook in SageMaker Studio JupyterLab with a CPU kernel, in the same Region as the endpoints, and run the cells in order.</p>
+<p>It has been revealed that rb.deploy(size, cache, role, suffix) creates the model, endpoint configuration, and endpoint shown earlier. With SIZES = ['1.5b', '7b'] and RUN_CONTROL = True it creates four endpoints, tagged project=prompt-cache-blog. Deployment takes about 8–10 minutes. The first request after an endpoint becomes InService took about 9 seconds because of one-time kernel compilation, so the benchmark sends three warm-up requests first.</p>
+<p>rb.kv_pool(endpoint) parses the SGLang startup log from the CloudWatch log group /aws/sagemaker/Endpoints/. It returns weights_gb, kv_tokens, the eviction policy, and the page size (Table 4).</p>
+<p>rb.build_system_prompt(2048, nonce) returns a system prompt that, once rendered with the chat template, makes exactly 2,048 shared tokens. The notebook sends it four times with different queries to both endpoints:.</p>
+<p>On the cache-on endpoint the first request reports cached_tokens close to 0, and the later ones report 2,048 of about 2,094 prompt tokens. On the cache-off endpoint every request reports 0.</p>
+<p>Industry observers note that rb.bench(endpoint, size, label, ['sweep']), then ['load'] and ['evict'], run the three experiments and write a CSV row for each request to results/. If your notebook isn’t in the endpoint’s Region, use python run_benchmark.py remote, which runs the same client in a small SageMaker Processing job in the Region, so network latency doesn’t inflate TTFT.</p>
+<p>rb.analyze() writes table_sweep.csv (Table 1, Figures 1–2), table_load.csv and table_cost.csv (Tables 2–3, Figure 3), and table_evict.csv (Figure 4). Edit INSTANCE_PRICE_PER_HOUR in run_benchmark.py to match your Region and current prices.</p>
+<p>It has been revealed that endpoints are billed per hour until you delete them. The last notebook cell, rb.cleanup(), deletes every endpoint, endpoint configuration, and model whose name starts with pc- and that carries the tag project=prompt-cache-blog. It doesn’t touch other resources in your account. Afterward, confirm in the SageMaker AI console that no pc-* endpoints remain.</p>
+<p>Prefix caching comes with the open-source engine. You don’t need a managed API to get it. On SageMaker AI with the AWS SGLang DLC it is on by default. For DeepSeek-R1-Distill-Qwen-7B on one ml.g5.xlarge, a cache hit on a 2,048-token shared prefix cut TTFT by 86.3% and end-to-end latency by 29.8%, while the user query changed on every request. Under load, the same instance served 4.0x more requests, which is where the instance-hour saving comes from. Your results will depend on how much of each prompt is shared, how busy the endpoint is, how much KV memory the model leaves free, and whether requests that share a prefix reach the same instance.</p>
+<p>This approach fits best when you need a specific model or full control over the engine and cache policy, and when your traffic is steady enough to keep an instance busy. Start with the notebook in the accompanying repository, run the benchmark with your own prefix length, output length, and traffic pattern, and size KV memory for the prefixes you expect to keep hot.</p>
+<p>The accompanying GitHub repository contains the notebook (sagemaker_sglang_prompt_caching.ipynb), the benchmark script (run_benchmark.py), a command-line deployment guide (DEPLOYMENT.md), and the raw per-request data and figures from this post under results/.</p>
+<p id="sec-end-18690">Recent findings suggest that environment: Amazon SageMaker AI real-time endpoints, ml.g5.xlarge (one GPU, 24 GB GPU memory), us-east-1. Image: sglang:server-sagemaker-cuda-v1.4.1 (SGLang 0.5.19). Models: DeepSeek-R1-Distill-Qwen-1.5B and DeepSeek-R1-Distill-Qwen-7B, bf16.</p>
+<p style="margin-top: 25px;">
+<a href="https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="amazon-sagemaker-ai-now-detects-latency-drift-idle-gpus-and-misse-18603.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #18603. Amazon SageMaker AI now detects latency drift, idle GPUs, and missed optimizations on your inference endpoints
+        </a>
+        
+        <a href="tech-report-use-kimi-code-cli-with-models-on-amazon-bedrock-18580.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #18580. Tech Report: Use Kimi Code CLI with models on Amazon Bedrock
+        </a>
+        
+        <a href="amazon-sagemaker-inference-2026-rolls-out-in-review-part-2-18569.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #18569. Amazon SageMaker Inference: 2026 rolls out in review, part 2
+        </a>
+        
+        <a href="introducing-enhanced-infrastructure-observability-in-amazon-sagem-18558.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #18558. Introducing enhanced infrastructure observability in Amazon SageMaker HyperPod
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>
