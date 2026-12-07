@@ -4,97 +4,103 @@
     <title>Portal Berita - AI & Tech</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for AI & Tech.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 23:52:36 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:56:18 -0000</lastBuildDate>
     
             <item>
-                <title>Announcing the 🤗 AI Research Residency Program</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/announcing-the-ai-research-residency-program-18424.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/announcing-the-ai-research-residency-program-18424.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Cybersecurity and AI: Integrating and Building on Existing NIST Guidelines</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/cybersecurity-and-ai-integrating-and-building-on-existing-nist-gu-18607.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/cybersecurity-and-ai-integrating-and-building-on-existing-nist-gu-18607.html</guid>
+                <description>Kat is the Program Manager for the NIST  Cybersecurity for IoT Program for and the  Cybersecurity, Privacy and AI Program. Before joining NIST, Kat worked in the private sector leading organizations in the development and execution of their ICT strategies. → Read original article...</description>
             </item>
             <item>
-                <title>Hugging Face Collaborates with Microsoft to launch Hugging Face Model Catalog on Azure</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/hugging-face-collaborates-with-microsoft-to-launch-hugging-face-m-18407.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/hugging-face-collaborates-with-microsoft-to-launch-hugging-face-m-18407.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Inside Amazon Connect Talent: The science of structured AI interviews</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/inside-amazon-connect-talent-the-science-of-structured-ai-intervi-18605.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/inside-amazon-connect-talent-the-science-of-structured-ai-intervi-18605.html</guid>
+                <description>For organizations hiring hundreds or thousands of people, every interview presents the same challenge: How do you give candidates a consistent opportunity to demonstrate their skills while gathering the evidence needed to make informed hiring decisions? Structured behavioral inte...</description>
             </item>
             <item>
-                <title>Introducing the Hugging Face LLM Inference Container for Amazon SageMaker</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-the-hugging-face-llm-inference-container-for-amazon-s-18403.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-the-hugging-face-llm-inference-container-for-amazon-s-18403.html</guid>
-                <description>This is an example on how to deploy the open-source LLMs, like BLOOM to Amazon SageMaker for inference using the new Hugging Face LLM Inference Container. We will deploy the 12B Pythia Open Assistant Model, an open-source Chat LLM trained with the Open Assistant dataset. You can ...</description>
+                <title>Amazon SageMaker AI now detects latency drift, idle GPUs, and missed optimizations on your inference endpoints</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/amazon-sagemaker-ai-now-detects-latency-drift-idle-gpus-and-misse-18603.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/amazon-sagemaker-ai-now-detects-latency-drift-idle-gpus-and-misse-18603.html</guid>
+                <description>Every inference endpoint is well tuned the day it goes into production. Teams choose an instance type, serving configuration, and scaling settings that suit the model and its traffic at launch. With the endpoint serving smoothly, they understandably move on to the next priority. ...</description>
             </item>
             <item>
-                <title>Breaking: Announcing the Open Source AI Game Jam 🎮</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-announcing-the-open-source-ai-game-jam-18402.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-announcing-the-open-source-ai-game-jam-18402.html</guid>
-                <description>We're thrilled to announce the first ever Open Source AI Game Jam, where you will create a game using AI tools. With AI's potential to enhance game experiences and workflows, we're excited to see what you can accomplish: incorporate generative AI tools like Stable Diffusion into ...</description>
+                <title>Tech Report: LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-llmon-an-llm-native-markup-language-now-in-granite-41-18602.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-llmon-an-llm-native-markup-language-now-in-granite-41-18602.html</guid>
+                <description>According to recent reports, LLMs rely on their context to generate the next set of tokens. Over a long trajectory, the context fills with numerous types of components: a system prompt, past conversation turns, instructions that act on retrieved documents, tool responses or user ...</description>
             </item>
             <item>
-                <title>AI Speech Recognition in Unity</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/ai-speech-recognition-in-unity-18401.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/ai-speech-recognition-in-unity-18401.html</guid>
-                <description>Sources indicate that this tutorial guides you through the process of implementing state-of-the-art Speech Recognition in your Unity game using the Hugging Face Unity API. This feature can be used for giving commands, speaking to an NPC, improving accessibility, or any other func...</description>
+                <title>Reflections from the First Cyber AI Profile Workshop</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/reflections-from-the-first-cyber-ai-profile-workshop-18601.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/reflections-from-the-first-cyber-ai-profile-workshop-18601.html</guid>
+                <description>Industry observers note that kat is the Program Manager for the NIST  Cybersecurity for IoT Program for and the  Cybersecurity, Privacy and AI Program. Before joining NIST, Kat worked in the private sector leading organizations in the development and execution of their ICT strate...</description>
             </item>
             <item>
-                <title>AI Policy @🤗: Response to the U.S. NTIA's Request for Comment on AI Accountability</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/ai-policy-response-to-the-us-ntias-request-for-comment-on-ai-acco-18388.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/ai-policy-response-to-the-us-ntias-request-for-comment-on-ai-acco-18388.html</guid>
-                <description>It has been revealed that on June 12th, Hugging Face submitted a response to the US Department of Commerce NTIA request for information on AI Accountability policy. In our response, we stressed the role of documentation and transparency norms in driving AI accountability processe...</description>
+                <title>Anthropic doubles down on calls for federal regulation of AI</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/anthropic-doubles-down-on-calls-for-federal-regulation-of-ai-18593.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/anthropic-doubles-down-on-calls-for-federal-regulation-of-ai-18593.html</guid>
+                <description>The CEOs of two of the most prominent frontier AI companies this week again called for more technology safeguards. The CEOs of two of the most prominent frontier AI companies this week again called for more technology safeguards. → Read original article...</description>
             </item>
             <item>
-                <title>What's going on with the Open LLM Leaderboard?</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/whats-going-on-with-the-open-llm-leaderboard-18386.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/whats-going-on-with-the-open-llm-leaderboard-18386.html</guid>
-                <description>Recently an interesting discussion arose on Twitter following the release of Falcon 🦅 and its addition to the Open LLM Leaderboard, a public leaderboard comparing open access large language models. The discussion centered around one of the four evaluations displayed on the leader...</description>
+                <title>FBI rolls out Countershift program in response to surge in AI-enabled attacks</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/fbi-rolls-out-countershift-program-in-response-to-surge-in-ai-ena-18590.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/fbi-rolls-out-countershift-program-in-response-to-surge-in-ai-ena-18590.html</guid>
+                <description>The campaign is designed to help organizations build resilience at a time when security teams are being overwhelmed. The campaign is designed to help organizations build resilience at a time when security teams are being overwhelmed. → Read original article...</description>
             </item>
             <item>
-                <title>Tech Report: Leveraging Hugging Face for complex generative AI use cases</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-leveraging-hugging-face-for-complex-generative-ai-use-18383.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-leveraging-hugging-face-for-complex-generative-ai-use-18383.html</guid>
-                <description>In this conversation, Jeff Boudier asks Waseem Alshikh, Co-founder and CTO of Writer, about their journey from a Hugging Face user, to a customer and now an open source model contributor. If you’re interested in Hugging Face Expert Acceleration Program for your company, please co...</description>
+                <title>Breaking: Enable AI agents to pay for AWS Marketplace x402 products with Amazon Bedrock AgentCore payments</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-enable-ai-agents-to-pay-for-aws-marketplace-x402-product-18589.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-enable-ai-agents-to-pay-for-aws-marketplace-x402-product-18589.html</guid>
+                <description>When Amazon Bedrock AgentCore payments became generally available in August 2026, agents could autonomously pay for paid APIs, MCP servers, and web content over open protocols like x402 and MPP with payment limits and full observability. Today we extend that autonomy to AWS Marke...</description>
             </item>
             <item>
-                <title>Open-Source Text Generation &amp; LLM Ecosystem at Hugging Face</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/open-source-text-generation-llm-ecosystem-at-hugging-face-18378.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/open-source-text-generation-llm-ecosystem-at-hugging-face-18378.html</guid>
-                <description>[Updated on July 24, 2023: Added Llama 2.]. Industry observers note that text generation and conversational technologies have been around for ages. Earlier challenges in working with these technologies were controlling both the coherence and diversity of the text through inferenc...</description>
+                <title>Siemens Industrial Automation Software Products</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/siemens-industrial-automation-software-products-18586.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/siemens-industrial-automation-software-products-18586.html</guid>
+                <description>View CSAF
+Summary
+On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as "Node2Shell" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that...</description>
             </item>
             <item>
-                <title>Building an AI WebTV</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/building-an-ai-webtv-18377.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/building-an-ai-webtv-18377.html</guid>
-                <description>The AI WebTV is an experimental demo to showcase the latest advancements in automatic video and music synthesis. 👉 Watch the stream now by going to the AI WebTV Space. If you are using a mobile device, you can view the stream from the Twitch mirror. The motivation for the AI WebT...</description>
+                <title>The tech industry has an AI fluency problem</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/the-tech-industry-has-an-ai-fluency-problem-18579.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/the-tech-industry-has-an-ai-fluency-problem-18579.html</guid>
+                <description>Just half of tech business leaders stated they have companywide definitions of AI literacy, according to an Andela survey. Just half of tech business leaders stated they have companywide definitions of AI literacy, according to an Andela survey. → Read original article...</description>
             </item>
             <item>
-                <title>Results of the Open Source AI Game Jam</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/results-of-the-open-source-ai-game-jam-18374.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/results-of-the-open-source-ai-game-jam-18374.html</guid>
-                <description>From July 7th to July 11th, we hosted our first Open Source AI Game Jam, an exciting event that challenged game developers to create innovative games within a tight 48-hour window using AI. According to recent reports, the primary objective was to create games that incorporate at...</description>
+                <title>Siemens Industrial Software Products</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/siemens-industrial-software-products-18576.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/siemens-industrial-software-products-18576.html</guid>
+                <description>In a recent development, view CSAF
+Summary
+On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as "Node2Shell" (tracked as CVE-2026-111497). The vulnerability is an...</description>
             </item>
             <item>
-                <title>AI Policy @🤗: Open ML Considerations in the EU AI Act</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/ai-policy-open-ml-considerations-in-the-eu-ai-act-18372.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/ai-policy-open-ml-considerations-in-the-eu-ai-act-18372.html</guid>
-                <description>According to recent reports, like everyone else in Machine Learning, we’ve been following the EU AI Act closely at Hugging Face. It’s a ground-breaking piece of legislation that is poised to shape how democratic inputs interact with AI technology development around the world. It’...</description>
+                <title>Tech Report: How Transamerica scales AI</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-how-transamerica-scales-ai-18574.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-how-transamerica-scales-ai-18574.html</guid>
+                <description>The insurer built a central platform to reuse components, lock down security and keep costs in check as usage grows, CTO Deb Waters said. The insurer built a central platform to reuse components, lock down security and keep costs in check as usage grows, CTO Deb Waters remarked. ...</description>
             </item>
             <item>
-                <title>Tech Report: Optimizing your LLM in production</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-optimizing-your-llm-in-production-18347.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-optimizing-your-llm-in-production-18347.html</guid>
-                <description>Note: This blog post is also available as a documentation page on Transformers. Sources indicate that large Language Models (LLMs) such as GPT3/4, Falcon, and LLama are rapidly advancing in their ability to tackle human-centric tasks, establishing themselves as essential tools in...</description>
+                <title>Companies let AI decide without oversight in place</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/companies-let-ai-decide-without-oversight-in-place-18567.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/companies-let-ai-decide-without-oversight-in-place-18567.html</guid>
+                <description>Actions carried out by AI involving customers, contracts or spending can create regulatory exposure and call for clearer limits, LawVu COO Sarah Webb said. Actions carried out by AI involving customers, contracts or spending can create regulatory exposure and call for clearer lim...</description>
             </item>
             <item>
-                <title>The AI value gap: Adoption everywhere, value still emerging</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/the-ai-value-gap-adoption-everywhere-value-still-emerging-18346.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/the-ai-value-gap-adoption-everywhere-value-still-emerging-18346.html</guid>
-                <description>Sources indicate that AI adoption is widespread, but its impact has yet to appear in most companies’ earnings. Closing that gap requires more than deploying new technology: organizations need to rethink how they operate to convert AI investments into measurable, lasting value. → ...</description>
+                <title>Siemens meta-iot2050</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/siemens-meta-iot2050-18566.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/siemens-meta-iot2050-18566.html</guid>
+                <description>Recent findings suggest that view CSAF
+Summary
+meta-iot2050 (https://github.com/siemens/meta-iot2050) from V01.03.01 contains a Command Injection vulnerability in the firmware update tool that could allow an attacker which is able to manipulate a configuration file to have arbitr...</description>
             </item>
             <item>
-                <title>Latest Update: Deploying the AI Comic Factory using the Inference API</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-deploying-the-ai-comic-factory-using-the-inference--18337.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-deploying-the-ai-comic-factory-using-the-inference--18337.html</guid>
-                <description>We recently announced Inference for PROs, our fresh offering that makes larger models accessible to a broader audience. This opportunity opens up new possibilities for running end-user applications using Hugging Face as a platform. An example of such an application is the AI Comi...</description>
+                <title>Tech Bytes: AWS unveils Greenlight to rein in agentic AI risks</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-bytes-aws-unveils-greenlight-to-rein-in-agentic-ai-risks-18551.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-bytes-aws-unveils-greenlight-to-rein-in-agentic-ai-risks-18551.html</guid>
+                <description>Plus, AWS brings Claude on-premises while Salesforce and OpenAI tie their flagship platforms further together. Plus, AWS brings Claude on-premises while Salesforce and OpenAI tie their flagship platforms further together. → Read original article...</description>
             </item>
 </channel>
 </rss>

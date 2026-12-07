@@ -4,8 +4,14 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 23:52:36 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:56:18 -0000</lastBuildDate>
     
+            <item>
+                <title>Latest Update: Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-introducing-the-llamacpp-benchmark-dashboard-for-am-18530.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-introducing-the-llamacpp-benchmark-dashboard-for-am-18530.html</guid>
+                <description>Industry observers note that the llama.cpp × AMD Benchmark dashboard is available on Hugging Face. It lets you track prompt processing and text generation performance across llama.cpp builds, models, and quantizations, so you can explore how local inference performs on AMD Ryzen ...</description>
+            </item>
             <item>
                 <title>Tech Report: Scaling up BERT-like model Inference on modern CPU  - Part 2</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-scaling-up-bert-like-model-inference-on-modern-cpu-pa-18447.html</link>
@@ -89,12 +95,6 @@
                 <link>https://railfansday.github.io/artikelsemua68/artikel/faster-assisted-generation-support-for-intel-gaudi-18212.html</link>
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/faster-assisted-generation-support-for-intel-gaudi-18212.html</guid>
                 <description>According to recent reports, as model sizes grow, Generative AI implementations require significant inference resources. This not only increases the cost per generation, but also increases the power consumption used to serve such requests. According to recent reports, inference o...</description>
-            </item>
-            <item>
-                <title>Accelerating Protein Language Model ProtST on Intel Gaudi 2</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/accelerating-protein-language-model-protst-on-intel-gaudi-2-18196.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/accelerating-protein-language-model-protst-on-intel-gaudi-2-18196.html</guid>
-                <description>Protein Language Models (PLMs) have emerged as potent tools for predicting and designing protein structure and function. At the International Conference on Machine Learning 2023 (ICML), MILA and Intel Labs released ProtST, a pioneering multi-modal language model for protein desig...</description>
             </item>
 </channel>
 </rss>
