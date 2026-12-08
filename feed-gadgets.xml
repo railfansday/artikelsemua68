@@ -4,8 +4,32 @@
     <title>Portal Berita - Gadgets</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for Gadgets.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 09:45:01 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 23:01:29 -0000</lastBuildDate>
     
+            <item>
+                <title>Tech Report: Faster Stable Diffusion with Core ML on iPhone, iPad, and Mac</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-faster-stable-diffusion-with-core-ml-on-iphone-ipad-a-20142.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-faster-stable-diffusion-with-core-ml-on-iphone-ipad-a-20142.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Releasing Swift Transformers: Run On-Device LLMs in Apple Devices</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-20116.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-20116.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--19931.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--19931.html</guid>
+                <description>Language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. According to recent reports, say a customer calls your support line. First, you want to know what they remarked (speech recognition). The...</description>
+            </item>
+            <item>
+                <title>Apple maneuvers in wallet lawsuit</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/apple-maneuvers-in-wallet-lawsuit-19782.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/apple-maneuvers-in-wallet-lawsuit-19782.html</guid>
+                <description>The tech giant lost a bid to appeal a class action in a lawsuit over Apple Pay fees, but may ask a court to reconsider, given one judge’s dissent. The tech giant lost a bid to appeal a class action in a lawsuit over Apple Pay fees, but may ask a court to reconsider, given one jud...</description>
+            </item>
             <item>
                 <title>Using Stable Diffusion with Core ML on Apple Silicon</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-19568.html</link>
@@ -40,36 +64,6 @@ Abstract: Dense and reliable depth is essential for 3D scene understanding in in
 a drop-in replacement for Apple's Foundation Models framework
 that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
 but weren't always sure how to get...</description>
-            </item>
-            <item>
-                <title>Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--18702.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--18702.html</guid>
-                <description>Sources indicate that language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. Industry observers note that say a customer calls your support line. First, you want to know what they remarked (sp...</description>
-            </item>
-            <item>
-                <title>Apple maneuvers in wallet lawsuit</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/apple-maneuvers-in-wallet-lawsuit-18633.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/apple-maneuvers-in-wallet-lawsuit-18633.html</guid>
-                <description>The tech giant lost a bid to appeal a class action in a lawsuit over Apple Pay fees, but may ask a court to reconsider, given one judge’s dissent. The tech giant lost a bid to appeal a class action in a lawsuit over Apple Pay fees, but may ask a court to reconsider, given one jud...</description>
-            </item>
-            <item>
-                <title>5 pharma policy fights to watch in the next Congress</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/5-pharma-policy-fights-to-watch-in-the-next-congress-18577.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/5-pharma-policy-fights-to-watch-in-the-next-congress-18577.html</guid>
-                <description>Recent findings suggest that drug price negotiations could get bigger, China scrutiny could get tighter and AI regulation may finally come into play. Here’s what’s ahead for the fresh majority’s legislative efforts. Recent findings suggest that drug price negotiations could get b...</description>
-            </item>
-            <item>
-                <title>Faster Stable Diffusion with Core ML on iPhone, iPad, and Mac</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-18391.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-18391.html</guid>
-                <description>According to recent reports, WWDC’23 (Apple Worldwide Developers Conference) was held last week. A lot of the news focused on the Vision Pro announcement during the keynote, but there’s much more to it. Like every year, WWDC week is packed with more than 200 technical sessions th...</description>
-            </item>
-            <item>
-                <title>Releasing Swift Transformers: Run On-Device LLMs in Apple Devices</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-18365.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-18365.html</guid>
-                <description>Sources indicate that I have a lot of respect for iOS/Mac developers. I started writing apps for iPhones in 2007, when not even APIs or documentation existed. The new devices adopted some unfamiliar decisions in the constraint space, with a combination of power, screen real estat...</description>
             </item>
 </channel>
 </rss>

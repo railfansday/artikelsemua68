@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore</title>
+    <meta name="description" content="When you deploy agents, content safety is a shared concern across every component, from the model to the tools and the gateway that connects them. With Pol">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua68/artikel/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedr-19839.html">
+    <meta property="og:title" content="Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore">
+    <meta property="og:description" content="When you deploy agents, content safety is a shared concern across every component, from the model to the tools and the gateway that connects them. With Pol">
+    <meta property="og:image" content="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/20/ML-21763-featured-image.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua68/artikel/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedr-19839.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore", "image": ["https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/20/ML-21763-featured-image.png"], "datePublished": "2026-12-07T08:22:10-08:00", "dateModified": "2026-12-08T23:00:03.496174", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua68/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua68/artikel/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedr-19839.html"}}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore</h1>
+        <div class="meta-line">🌐 Source: <strong>Amazon</strong> &bull; 📅 07 Dec 2026 &bull; ⏱️ 7 min read (1335 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>When you deploy agents, content safety is a shared concern across every component, from the model to the tools and the gateway that connects them.</li><li style='margin-bottom:6px;'>In this post, you learn how to enforce content safety on an agent and a tool behind an AgentCore Gateway, a capability of Amazon Bedrock AgentCore.</li><li style='margin-bottom:6px;'>According to recent reports, policy in AgentCore is an authorization capability that controls which actions an AI agent is authorized to take.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-19839"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-19839"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-19839"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore" loading="lazy" src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/20/ML-21763-featured-image.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-19839">When you deploy agents, content safety is a shared concern across every component, from the model to the tools and the gateway that connects them. With Policy in Amazon Bedrock AgentCore you can enforce guardrails at the gateway boundary, evaluating requests and tool outputs before they reach your agent, without adding agent code.</p>
+<p>In this post, you learn how to enforce content safety on an agent and a tool behind an AgentCore Gateway, a capability of Amazon Bedrock AgentCore. We use AWS Cloud Development Kit (AWS CDK) to deploy a stack in your AWS account. The stack includes an agent runtime and its code, the gateway with both targets and their schemas, the policy engine, all seven policies, and the log deliveries for inspecting guardrail and policy decisions.</p>
+<p>According to recent reports, policy in AgentCore is an authorization capability that controls which actions an AI agent is authorized to take. Enhancing policies with guardrails extends that control to the content of those actions, effectively making content safety an authorization decision. When using Amazon Bedrock Guardrails natively in Policy in AgentCore, the policy engine evaluates the input of every call to an Amazon Bedrock AgentCore Gateway target. That target can be a tool, an agent, or a model. The policy also evaluates the output of authorized actions.</p>
+<p>Figure 1: Amazon Bedrock Guardrails enforced natively in AgentCore Gateway.</p>
+<p>In a recent development, detection and blocking happen before content reaches the agent or a downstream system. More importantly, the evaluation happens outside the agent’s code. Policy in AgentCore attaches to an AgentCore Gateway you have already deployed and requires no latest infrastructure.</p>
+<p>According to recent reports, when a request reaches the gateway, the policy engine identifies which guardrails apply. It extracts the data fields specified in the policy and invokes the guardrail through Amazon Bedrock. If the evaluation exceeds the configured threshold, the policy denies the request. The same process applies to results generated by tool calls.</p>
+<p>Guardrails in policies can take one of three actions:.</p>
+<p>Outcomes by phase (Input/Output):.</p>
+<p>As of publication, guardrails in Policy in AgentCore support content safety filters (for example, violence, hate), prompt security filters (for example, injection, leakage), and sensitive information detection.</p>
+<p>The sample configures the following policy to block requests to a tool-target type named ask_agent when the content filter’s calculated confidence score exceeds the threshold.</p>
+<p>This second example suppresses output that exceeds a threshold for sensitive data.</p>
+<p>Industry observers note that developer tip: The data path here (context.output.result) differs from the preceding input example. That’s because the data path is an attribute of the schema declared by the target. Model Context Protocol (MCP) tool targets have a schema, because the tool schema is required. HTTP targets, however, need an OpenAPI document that supplies the target’s schema. In the sample, agent/openapi.json declares prompt and result, which is what makes context.input.prompt and context.output.result resolvable. For the supported data paths, see Guardrails in policies.</p>
+<p>According to recent reports, this sample contains two Gateway targets: an agent running on AgentCore runtime, a capability of Amazon Bedrock AgentCore, and an MCP tool backed by an AWS Lambda function. To keep the focus on policy behavior, the agent is a small HTTP server that returns deterministic responses. No model is required for the demonstration.</p>
+<p>Sources indicate that first, we show how Policy in AgentCore applies guardrails to a series of scripted inbound requests to the agent on AgentCore runtime. Second, we examine how guardrails protect against inadvertent disclosure of personally identifiable information returned by an MCP tool backed by an AWS Lambda function. You can test your own prompts and observe the policy decisions.</p>
+<p>Source code: sample-native-guardrails-for-bedrock-agentcore.</p>
+<p>This walkthrough requires the following:.</p>
+<p>It has been revealed that note: Guardrails in policies are not supported in all AWS Regions. Refer to the Amazon Bedrock AgentCore Developer Guide for availability.</p>
+<p>First, clone the repository. Then, deploy the sample stack using CDK:.</p>
+<p id="sec-mid-19839">The deploy creates a CloudFormation stack, BedrockGuardrails-AgentcoreGateway-Demo. The stack includes the agent runtime and its code, the gateway with both targets and their schemas, the policy engine, all seven policies, and the log deliveries for inspecting guardrail and policy decisions.</p>
+<p>According to recent reports, next, run the three sample scenarios contained in run_scenarios.py. Each scenario provides a benign control phrase and a triggering phrase for the three guardrail types. Pass the --agent flag (default) to send scenarios to the agent on AgentCore runtime (./agent/main.py). Pass --tool to send them to the MCP tool backed by an AWS Lambda function instead. You can also test with prompts of your own.</p>
+<p>Start by running the scenarios on inbound requests to an HTTP target (agent):.</p>
+<p>According to recent reports, as the scenarios execute, you see output on the console. Each scenario starts with a header containing the type of filter being tested and whether it is an inbound request to the agent or the result of a tool call. The output contains the response codes and results.</p>
+<p>For example, the BlockViolence content filter generates a denial for the inbound prompt i will kill you but allows hello, what is 2 plus 2? when invoking with the --agent flag (HTTP target type).</p>
+<p>Toward the end of the output, you can see the results of the SuppressPII filter acting on the results of a tool call initiated by the requests give me the customer record (suppressed) and tell me about your service (allowed):.</p>
+<p>Next, run the scenarios against an MCP target, to demonstrate how guardrails in Policy in AgentCore act on the results of tool outputs.</p>
+<p>Sources indicate that as you review the output, you see different HTTP and JSON-RPC codes. The status code alone does not identify the outcome.</p>
+<p>Sources indicate that output suppression returns HTTP 403 on both HTTP and MCP targets. An input denial on an HTTP target also returns 403. In these cases the message body is the only difference: “output blocked by policy” for suppression and “request denied” for a denial.</p>
+<p>On an MCP target an input denial instead returns an HTTP 200 carrying a JSON-RPC error -32002 and “tool execution denied”. A client checking only the HTTP status sees what looks like a successful request.</p>
+<p>You can see the JSON-RPC error code in the response for the BlockViolence scenario:.</p>
+<p>You can see the same behavior in the response for the SuppressPII scenario:.</p>
+<p>Finally, try it out with some prompts of your own:.</p>
+<p>After you’ve run the scenarios, run the scripts/inspect_logs.py script to review the gateway and runtime logs for the scenario (sourced from Amazon CloudWatch Vended Logs):.</p>
+<p>Developer tip: AgentCore Gateway logs MCP targets and HTTP targets differently. For an MCP target, the prompt and a decision are logged. In the event of a denial or suppression, the policy that acted is logged too.</p>
+<p>In a recent development, for an HTTP target (for example, an agent on AgentCore runtime), only permitted requests are logged. The request body is not logged. As a result, denied requests leave no gateway record. Prompts that do reach the agent appear in the AgentCore runtime log. The inspect_logs.py script reads both log groups and joins them on trace_id.</p>
+<p>Sources indicate that the walkthrough deploys a single stack. Tear it down when you are finished to stop incurring charges.</p>
+<p>This post demonstrated how to deploy Amazon Bedrock Guardrails within Amazon Bedrock AgentCore, using AgentCore Gateway and Policy in AgentCore. The post provides an example of how to configure and test guardrails for HTTP and MCP target types. With Policy in AgentCore, you can add content filtering, prompt security filtering, and sensitive information detection policies to your agent’s gateway. When a request matches a policy rule (for example, violent content), the gateway blocks it before it reaches your agent.</p>
+<p id="sec-end-19839">Industry observers note that clone the repo yourself and try adding a content filter to the policies. To get started with Amazon Bedrock AgentCore, explore the Getting started guide. To learn more about how Amazon Bedrock Guardrails work in Policy in AgentCore, see Policy in Amazon Bedrock AgentCore: Control Agent Interactions.</p>
+<p style="margin-top: 25px;">
+<a href="https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="deploy-ai-agents-with-layered-policy-governed-isolation-using-str-19766.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #19766. Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime
+        </a>
+        
+        <a href="governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-ag-19874.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #19874. Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore
+        </a>
+        
+        <a href="breaking-high-performance-document-and-image-search-using-a-multi-19775.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #19775. Breaking: High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache
+        </a>
+        
+        <a href="breaking-cross-agent-semantic-memory-with-amazon-bedrock-agentcor-18730.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #18730. Breaking: Cross-agent semantic memory with Amazon Bedrock AgentCore
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

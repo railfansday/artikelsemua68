@@ -4,8 +4,16 @@
     <title>Portal Berita - EV & Auto</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for EV & Auto.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 09:45:01 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 23:01:29 -0000</lastBuildDate>
     
+            <item>
+                <title>Schneider Electric Oracle Java SE and OpenJDK</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-oracle-java-se-and-openjdk-19749.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-oracle-java-se-and-openjdk-19749.html</guid>
+                <description>View CSAF
+Summary
+Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across diff...</description>
+            </item>
             <item>
                 <title>Latest Update: When does an agentic aggregator add value? Evidence from electric bus depot charging and V2G pricing</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-when-does-an-agentic-aggregator-add-value-evidence--19042.html</link>
