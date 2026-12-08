@@ -4,8 +4,56 @@
     <title>Portal Berita - Business & Policy</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for Business & Policy.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 18:24:25 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:45:01 -0000</lastBuildDate>
     
+            <item>
+                <title>Breaking: Geopolitics and the geometry of global trade: December 2026 revision</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-geopolitics-and-the-geometry-of-global-trade-december-20-19684.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-geopolitics-and-the-geometry-of-global-trade-december-20-19684.html</guid>
+                <description>→ Read original article...</description>
+            </item>
+            <item>
+                <title>1 Billion Classifications</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/1-billion-classifications-19449.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/1-billion-classifications-19449.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Tech Report: Journey to 1 Million Gradio Users!</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-journey-to-1-million-gradio-users-19420.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-journey-to-1-million-gradio-users-19420.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Industry News: Ulysses Sequence Parallelism: Training with Million-Token Contexts</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-ulysses-sequence-parallelism-training-with-million--19279.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-ulysses-sequence-parallelism-training-with-million--19279.html</guid>
+                <description>Sources indicate that training large language models on long sequences has become essential for building capable AI systems. As models are increasingly used for tasks like document analysis, code understanding, complex reasoning, and RAG workloads, the need to process sequences o...</description>
+            </item>
+            <item>
+                <title>Latest Update: DeepSeek-V4: a million-token context that agents can actually use</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-deepseek-v4-a-million-token-context-that-agents-can-19254.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-deepseek-v4-a-million-token-context-that-agents-can-19254.html</guid>
+                <description>Industry observers note that deepSeek released V4 today. Two MoE checkpoints are on the Hub: DeepSeek-V4-Pro at 1.6T total parameters with 49B active, and DeepSeek-V4-Flash at 284B total with 13B active. Both have a 1M-token context window. The benchmark numbers are competitive, ...</description>
+            </item>
+            <item>
+                <title>Industry News: Trade groups to drop Fed stress-test lawsuit</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-trade-groups-to-drop-fed-stress-test-lawsuit-19180.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-trade-groups-to-drop-fed-stress-test-lawsuit-19180.html</guid>
+                <description>Increased transparency and public input the central bank has instilled in the stress-test process should boost “accuracy and allow more thoughtful capital planning at covered banks,” the groups said. Increased transparency and public input the central bank has instilled in the st...</description>
+            </item>
+            <item>
+                <title>Tech Report: SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-sec-charges-freedom-holding-corp-and-ceo-timur-turlov-19172.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-sec-charges-freedom-holding-corp-and-ceo-timur-turlov-19172.html</guid>
+                <description>It has been revealed that the Securities and Exchange Commission today unveiled fraud charges against Freedom Holding Corp., a U.S. public manufacturer, and its CEO Timur Turlov for misleading investors about the company’s overseas brokerage business and financial condition and t...</description>
+            </item>
+            <item>
+                <title>SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/sec-charges-nasdaq-for-failure-to-comply-with-listing-rule-in-its-19169.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/sec-charges-nasdaq-for-failure-to-comply-with-listing-rule-in-its-19169.html</guid>
+                <description>The Securities and Exchange Commission today declared that The Nasdaq Stock Market LLC, a national securities exchange, will pay an $8 million civil penalty to settle the SEC’s charge that it failed to comply with a Nasdaq listing rule when reviewing…. → Read original article...</description>
+            </item>
             <item>
                 <title>Breaking: FuzzInsight: Navigating Configuration Trade-offs in Coverage-Guided DNN Fuzzing</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-fuzzinsight-navigating-configuration-trade-offs-in-cover-19065.html</link>
@@ -50,54 +98,6 @@ Abstract: Large Language Models (LLMs) are increasingly deployed in agentic and 
                 <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-sec-charges-co-founders-former-cfo-and-tennessee-ba-18619.html</link>
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-sec-charges-co-founders-former-cfo-and-tennessee-ba-18619.html</guid>
                 <description>The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…. → Read original article...</description>
-            </item>
-            <item>
-                <title>Breaking: SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-sec-charges-recently-extradited-russian-national-in-40-m-18616.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-sec-charges-recently-extradited-russian-national-in-40-m-18616.html</guid>
-                <description>The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…. → Read original article...</description>
-            </item>
-            <item>
-                <title>SEC Charges Meyer Global Management and Its CEO With Defrauding Retail Investors in Private Funds That Held Interests in SpaceX and Other Pre-IPO Securities</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/sec-charges-meyer-global-management-and-its-ceo-with-defrauding-r-18568.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/sec-charges-meyer-global-management-and-its-ceo-with-defrauding-r-18568.html</guid>
-                <description>In a recent development, the Securities and Exchange Commission today charged private fund adviser Meyer Global Management LLC (MGM) and its CEO, Owen E.H. Meyer, with defrauding investors and MGM-managed funds in connection with investments in SpaceX and other pre-IPO…. → Read o...</description>
-            </item>
-            <item>
-                <title>SEC’s Division of Examinations Unveils New Exam Handbook</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/secs-division-of-examinations-unveils-new-exam-handbook-18564.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/secs-division-of-examinations-unveils-new-exam-handbook-18564.html</guid>
-                <description>The Securities and Exchange Commission’s Division of Examinations today published its new handbook, “The SEC Exam Handbook: A Practical Guide on Process and Engagement,” which replaces and expands upon the previous examination brochure by providing…. → Read original article...</description>
-            </item>
-            <item>
-                <title>Tech Report: Trade groups to set standards</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-trade-groups-to-set-standards-18561.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-trade-groups-to-set-standards-18561.html</guid>
-                <description>Several payments industry groups are convening fintech firms and banks to simplify the process of vetting and accessing third parties. Several payments industry groups are convening fintech firms and banks to simplify the process of vetting and accessing third parties. → Read ori...</description>
-            </item>
-            <item>
-                <title>SEC Proposal Would Address How Investment Advisers and Funds Can Custody Crypto Assets Under the Federal Securities Laws</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/sec-proposal-would-address-how-investment-advisers-and-funds-can--18559.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/sec-proposal-would-address-how-investment-advisers-and-funds-can--18559.html</guid>
-                <description>The Securities and Exchange Commission today proposed newly introduced rules and amendments to provide a tailored framework for the custody of crypto assets for registered investment advisers and regulated funds, i.e. registered investment companies and business…. → Read original...</description>
-            </item>
-            <item>
-                <title>Breaking: SEC Coordinates with Global Financial Regulators to Raise Fraud Awareness During World Investor Week</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-sec-coordinates-with-global-financial-regulators-to-rais-18554.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-sec-coordinates-with-global-financial-regulators-to-rais-18554.html</guid>
-                <description>According to recent reports, the Securities and Exchange Commission, in coordination with other U.S. and global financial regulators, today issued a joint investor bulletin as part of World Investor Week (WIW). The bulletin encourages investors to be resilient in changing…. → Rea...</description>
-            </item>
-            <item>
-                <title>Latest Update: Trump, Democrats target credit cards</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-trump-democrats-target-credit-cards-18552.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-trump-democrats-target-credit-cards-18552.html</guid>
-                <description>The president and Congress could agree on measures that affect interest rates and swipe fees, but which legislation has a chance of passage? The president and Congress could agree on measures that affect interest rates and swipe fees, but which legislation has a chance of passage...</description>
-            </item>
-            <item>
-                <title>SEC to Host Virtual National Compliance Outreach Seminar for Investment Companies and Investment Advisers</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/sec-to-host-virtual-national-compliance-outreach-seminar-for-inve-18540.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/sec-to-host-virtual-national-compliance-outreach-seminar-for-inve-18540.html</guid>
-                <description>Recent findings suggest that the Securities and Exchange Commission’s Compliance Outreach Program announced today that it will host a virtual national seminar for investment companies and investment advisers on November 19, 2026. The purpose of the event is to help chief complian...</description>
             </item>
 </channel>
 </rss>

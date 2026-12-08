@@ -4,8 +4,20 @@
     <title>Portal Berita - Gadgets</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for Gadgets.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 18:24:25 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:45:01 -0000</lastBuildDate>
     
+            <item>
+                <title>Using Stable Diffusion with Core ML on Apple Silicon</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-19568.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-19568.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Introducing AnyLanguageModel: One API for Local and Remote LLMs on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-19327.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-19327.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
             <item>
                 <title>Blackout vs. Freeze: Analyzing Physical Failure Modes of VLAs under Camera Faults</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/blackout-vs-freeze-analyzing-physical-failure-modes-of-vlas-under-19129.html</link>
@@ -58,18 +70,6 @@ but weren't always sure how to get...</description>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-18365.html</link>
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-18365.html</guid>
                 <description>Sources indicate that I have a lot of respect for iOS/Mac developers. I started writing apps for iPhones in 2007, when not even APIs or documentation existed. The new devices adopted some unfamiliar decisions in the constraint space, with a combination of power, screen real estat...</description>
-            </item>
-            <item>
-                <title>Latest Update: Introducing AnyLanguageModel: One API for Local and Remote LLMs on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-introducing-anylanguagemodel-one-api-for-local-and--17954.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-introducing-anylanguagemodel-one-api-for-local-and--17954.html</guid>
-                <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>Using Stable Diffusion with Core ML on Apple Silicon</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-17648.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-17648.html</guid>
-                <description>Content not available. → Read original article...</description>
             </item>
 </channel>
 </rss>

@@ -4,99 +4,96 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 18:24:25 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:45:01 -0000</lastBuildDate>
     
             <item>
-                <title>FastKernels: Benchmarking GPU Kernel Generation in Production</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/fastkernels-benchmarking-gpu-kernel-generation-in-production-19107.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/fastkernels-benchmarking-gpu-kernel-generation-in-production-19107.html</guid>
-                <description>Sources indicate that arXiv:2605.23215v3 Announce Type: replace-cross 
-Abstract: LLM-based agents for GPU kernel generation are advancing rapidly, but the benchmarks they optimize against evaluate kernels in isolation, with synthetic inputs and weak baselines, rewarding sandbox s...</description>
-            </item>
-            <item>
-                <title>KernelClaw: A Multi-Agent Framework for GPU Kernel Optimization with Dual-Memory Mechanisms</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/kernelclaw-a-multi-agent-framework-for-gpu-kernel-optimization-wi-19100.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/kernelclaw-a-multi-agent-framework-for-gpu-kernel-optimization-wi-19100.html</guid>
-                <description>arXiv:2603.10085v3 Announce Type: replace-cross 
-Abstract: Improving GPU kernel efficiency is crucial for efficient AI systems. Recent work has explored leveraging large language models (LLMs) for GPU kernel generation and optimization. However, existing LLM-based kernel optimiza...</description>
-            </item>
-            <item>
-                <title>Tech Report: Fine-tuning 20B LLMs with RLHF on a 24GB consumer GPU</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-fine-tuning-20b-llms-with-rlhf-on-a-24gb-consumer-gpu-19054.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-fine-tuning-20b-llms-with-rlhf-on-a-24gb-consumer-gpu-19054.html</guid>
+                <title>Scaling-up BERT Inference on CPU (Part 1)</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/scaling-up-bert-inference-on-cpu-part-1-19660.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/scaling-up-bert-inference-on-cpu-part-1-19660.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Accelerating Stable Diffusion Inference on Intel CPUs</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/accelerating-stable-diffusion-inference-on-intel-cpus-19043.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/accelerating-stable-diffusion-inference-on-intel-cpus-19043.html</guid>
+                <title>Tech Report: Intel and Hugging Face Partner to Democratize Machine Learning Hardware Acceleration</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-intel-and-hugging-face-partner-to-democratize-machine-19631.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-intel-and-hugging-face-partner-to-democratize-machine-19631.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Breaking: Introducing AutoRound: Intel’s Advanced Quantization for LLMs and VLMs</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-introducing-autoround-intels-advanced-quantization-for-l-18965.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-introducing-autoround-intels-advanced-quantization-for-l-18965.html</guid>
+                <title>Latest Update: Accelerate your models with 🤗 Optimum Intel and OpenVINO</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-accelerate-your-models-with-optimum-intel-and-openv-19583.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-accelerate-your-models-with-optimum-intel-and-openv-19583.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/repo2reproduce-an-agentic-system-guided-by-skills-and-tools-for-r-18950.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/repo2reproduce-an-agentic-system-guided-by-skills-and-tools-for-r-18950.html</guid>
-                <description>arXiv:2612.07445v1 Announce Type: cross 
-Abstract: Reproducing a published machine-learning result requires reconstructing a scientific protocol from evidence scattered across a paper, its appendices and associated code repository, then keeping that protocol intact while adapting...</description>
-            </item>
-            <item>
-                <title>Latest Update: No GPU left behind: Unlocking Efficiency with Co-located vLLM in TRL</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-no-gpu-left-behind-unlocking-efficiency-with-co-loc-18913.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-no-gpu-left-behind-unlocking-efficiency-with-co-loc-18913.html</guid>
-                <description>TRL supports training LLMs using GRPO, an online learning algorithm recently introduced in the DeepSeekMath paper. In GRPO, the model learns from its own outputs: it generates responses during training, receives feedback, and uses that feedback to improve itself over time. This m...</description>
-            </item>
-            <item>
-                <title>Introducing Training Cluster as a Service - a new collaboration with NVIDIA</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-training-cluster-as-a-service-a-new-collaboration-wit-18894.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-training-cluster-as-a-service-a-new-collaboration-wit-18894.html</guid>
-                <description>Today at GTC Paris, we are excited to announce Training Cluster as a Service in collaboration with NVIDIA, to make large GPU clusters more easily accessible for research organizations all over the world, so they can train the foundational models of tomorrow in every domain. Accor...</description>
-            </item>
-            <item>
-                <title>NVIDIA Cosmos-H-Dreams: Bringing Real-Time Generative Simulation to Surgical Robotics</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/nvidia-cosmos-h-dreams-bringing-real-time-generative-simulation-t-18870.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/nvidia-cosmos-h-dreams-bringing-real-time-generative-simulation-t-18870.html</guid>
-                <description>Surgical robotics is moving quickly from teleoperation toward increasingly capable vision-language-action policies. But evaluating and training these systems remains difficult. Physical robotic platforms are expensive to operate, experiments are slow to reproduce, and failures ca...</description>
-            </item>
-            <item>
-                <title>GPU Management: Why Idle GPUs Are the New Grounded Aircraft</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/gpu-management-why-idle-gpus-are-the-new-grounded-aircraft-18867.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/gpu-management-why-idle-gpus-are-the-new-grounded-aircraft-18867.html</guid>
-                <description>Industry observers note that aviation learned this the hard way. For most of the industry's history, the number that best predicted whether an airline would survive was how much of the day each aircraft spent on the ground. The reason is structural. An aircraft's costs accrue by ...</description>
-            </item>
-            <item>
-                <title>Build Low-Latency Multilingual Voice Agents: Open Weights &amp; Full Deployment Control with NVIDIA Magpie TTS</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/build-low-latency-multilingual-voice-agents-open-weights-full-dep-18856.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/build-low-latency-multilingual-voice-agents-open-weights-full-dep-18856.html</guid>
-                <description>Every voice interaction has a latency budget. By the time a user hears your application respond, you've already spent precious milliseconds capturing audio, transcribing speech, running an LLM, retrieving context, and generating a response. Text-to-speech (TTS) is the final step ...</description>
-            </item>
-            <item>
-                <title>Latest Update: Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-introducing-the-llamacpp-benchmark-dashboard-for-am-18530.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-introducing-the-llamacpp-benchmark-dashboard-for-am-18530.html</guid>
-                <description>Industry observers note that the llama.cpp × AMD Benchmark dashboard is available on Hugging Face. It lets you track prompt processing and text generation performance across llama.cpp builds, models, and quantizations, so you can explore how local inference performs on AMD Ryzen ...</description>
-            </item>
-            <item>
-                <title>Tech Report: Scaling up BERT-like model Inference on modern CPU  - Part 2</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-scaling-up-bert-like-model-inference-on-modern-cpu-pa-18447.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-scaling-up-bert-like-model-inference-on-modern-cpu-pa-18447.html</guid>
+                <title>Faster Training and Inference: Habana Gaudi®2 vs Nvidia A100 80GB</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/faster-training-and-inference-habana-gaudi2-vs-nvidia-a100-80gb-19564.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/faster-training-and-inference-habana-gaudi2-vs-nvidia-a100-80gb-19564.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Accelerating PyTorch distributed fine-tuning with Intel technologies</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/accelerating-pytorch-distributed-fine-tuning-with-intel-technolog-18445.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/accelerating-pytorch-distributed-fine-tuning-with-intel-technolog-18445.html</guid>
+                <title>Accelerating PyTorch Transformers with Intel Sapphire Rapids - part 1</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/accelerating-pytorch-transformers-with-intel-sapphire-rapids-part-19559.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/accelerating-pytorch-transformers-with-intel-sapphire-rapids-part-19559.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Tech Report: Optimizing Stable Diffusion for Intel CPUs with NNCF and 🤗 Optimum</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-optimizing-stable-diffusion-for-intel-cpus-with-nncf--18405.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-optimizing-stable-diffusion-for-intel-cpus-with-nncf--18405.html</guid>
+                <title>Accelerating PyTorch Transformers with Intel Sapphire Rapids - part 2</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/accelerating-pytorch-transformers-with-intel-sapphire-rapids-part-19545.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/accelerating-pytorch-transformers-with-intel-sapphire-rapids-part-19545.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Optimize and deploy with Optimum-Intel and OpenVINO GenAI</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/optimize-and-deploy-with-optimum-intel-and-openvino-genai-19529.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/optimize-and-deploy-with-optimum-intel-and-openvino-genai-19529.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Introducing the AMD 5th Gen EPYC™ CPU</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-the-amd-5th-gen-epyc-cpu-19516.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-the-amd-5th-gen-epyc-cpu-19516.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Controlling Language Model Generation with NVIDIA's LogitsProcessorZoo</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/controlling-language-model-generation-with-nvidias-logitsprocesso-19477.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/controlling-language-model-generation-with-nvidias-logitsprocesso-19477.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Visualize and understand GPU memory in PyTorch</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/visualize-and-understand-gpu-memory-in-pytorch-19476.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/visualize-and-understand-gpu-memory-in-pytorch-19476.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Welcome the NVIDIA Llama Nemotron Nano VLM to Hugging Face Hub</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/welcome-the-nvidia-llama-nemotron-nano-vlm-to-hugging-face-hub-19414.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/welcome-the-nvidia-llama-nemotron-nano-vlm-to-hugging-face-hub-19414.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Industry News: Creating custom kernels for the AMD MI300</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-creating-custom-kernels-for-the-amd-mi300-19407.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-creating-custom-kernels-for-the-amd-mi300-19407.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Accelerate a World of LLMs on Hugging Face with NVIDIA NIM</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/accelerate-a-world-of-llms-on-hugging-face-with-nvidia-nim-19395.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/accelerate-a-world-of-llms-on-hugging-face-with-nvidia-nim-19395.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Latest Update: Accelerate ND-Parallel: A guide to Efficient Multi-GPU Training</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-accelerate-nd-parallel-a-guide-to-efficient-multi-g-19384.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-accelerate-nd-parallel-a-guide-to-efficient-multi-g-19384.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>From Zero to GPU: A Guide to Building and Scaling Production-Ready CUDA Kernels</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/from-zero-to-gpu-a-guide-to-building-and-scaling-production-ready-19376.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/from-zero-to-gpu-a-guide-to-building-and-scaling-production-ready-19376.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
 </channel>
