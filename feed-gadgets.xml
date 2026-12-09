@@ -4,8 +4,31 @@
     <title>Portal Berita - Gadgets</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for Gadgets.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 23:01:29 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:20:45 -0000</lastBuildDate>
     
+            <item>
+                <title>Revisiting JiT: Denoising Correction and Late-Stage Pixel Refinement</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/revisiting-jit-denoising-correction-and-late-stage-pixel-refineme-20444.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/revisiting-jit-denoising-correction-and-late-stage-pixel-refineme-20444.html</guid>
+                <description>arXiv:2611.13120v2 Announce Type: replace-cross 
+Abstract: Recent work on latent-free diffusion transformers has demonstrated the feasibility of training high-resolution image generators without a latent VAE. This avoids compression artifacts from the VAE and simplifies the train...</description>
+            </item>
+            <item>
+                <title>Breaking: FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-fireant-frugal-inference-and-resource-efficient-agent-fo-20334.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-fireant-frugal-inference-and-resource-efficient-agent-fo-20334.html</guid>
+                <description>arXiv:2612.06285v2 Announce Type: replace 
+Abstract: Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through s...</description>
+            </item>
+            <item>
+                <title>Tech Report: AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-anylanguagemodel-10-one-year-of-local-models-on-apple-20232.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-anylanguagemodel-10-one-year-of-local-models-on-apple-20232.html</guid>
+                <description>It has been revealed that last November, we introduced AnyLanguageModel on this blog:
+a drop-in replacement for Apple's Foundation Models framework
+that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
+but were...</description>
+            </item>
             <item>
                 <title>Tech Report: Faster Stable Diffusion with Core ML on iPhone, iPad, and Mac</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-faster-stable-diffusion-with-core-ml-on-iphone-ipad-a-20142.html</link>
@@ -41,29 +64,6 @@
                 <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-19327.html</link>
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-19327.html</guid>
                 <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>Blackout vs. Freeze: Analyzing Physical Failure Modes of VLAs under Camera Faults</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/blackout-vs-freeze-analyzing-physical-failure-modes-of-vlas-under-19129.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/blackout-vs-freeze-analyzing-physical-failure-modes-of-vlas-under-19129.html</guid>
-                <description>Sources indicate that arXiv:2609.39145v2 Announce Type: replace-cross 
-Abstract: Unreliable visual inputs can harm task performance and cause potential physical safety risks for vision-language-action (VLA) models. We analyze how $\pi 0.5$ and GR00T models act under input faults ...</description>
-            </item>
-            <item>
-                <title>Breaking: PhyMulti3D: Physics-Guided Multimodal 3D Reconstruction via Explicit Radar-Camera Geometric Association</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-phymulti3d-physics-guided-multimodal-3d-reconstruction-v-18849.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-phymulti3d-physics-guided-multimodal-3d-reconstruction-v-18849.html</guid>
-                <description>arXiv:2612.06674v1 Announce Type: cross 
-Abstract: Dense and reliable depth is essential for 3D scene understanding in intelligent vehicles and provides geometric conditioning for novel-view synthesis (NVS) from limited observations. However, recovering dense depth from a single ...</description>
-            </item>
-            <item>
-                <title>AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-18725.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-18725.html</guid>
-                <description>Last November, we introduced AnyLanguageModel on this blog:
-a drop-in replacement for Apple's Foundation Models framework
-that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
-but weren't always sure how to get...</description>
             </item>
 </channel>
 </rss>

@@ -4,8 +4,43 @@
     <title>Portal Berita - EV & Auto</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for EV & Auto.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 23:01:29 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:20:45 -0000</lastBuildDate>
     
+            <item>
+                <title>BrainWAM: Action-Space Coordination of Semantic Priors and Predictive Dynamics for Autonomous Driving</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/brainwam-action-space-coordination-of-semantic-priors-and-predict-20417.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/brainwam-action-space-coordination-of-semantic-priors-and-predict-20417.html</guid>
+                <description>arXiv:2608.12854v3 Announce Type: replace-cross 
+Abstract: Autonomous driving requires planning under both semantic constraints and predictive dynamics. Existing end-to-end driving approaches, however, typically emphasize only one side of this requirement: Vision-Language-Action ...</description>
+            </item>
+            <item>
+                <title>VeriLoop: Deterministic Evidence Gates and Path-Isolated Cross-Model Auditing for Autonomous Research</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/veriloop-deterministic-evidence-gates-and-path-isolated-cross-mod-20328.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/veriloop-deterministic-evidence-gates-and-path-isolated-cross-mod-20328.html</guid>
+                <description>Recent findings suggest that arXiv:2611.38363v2 Announce Type: replace 
+Abstract: Autonomous LLM research agents now write code, run experiments, and draft reports end to end, yet post-hoc audits reveal widespread numerical and methodological defects missed by standard AI review....</description>
+            </item>
+            <item>
+                <title>Breaking: Deferred Exposure of Future Trajectories for Verifiable Reasoning in Autonomous Driving VLMs</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-deferred-exposure-of-future-trajectories-for-verifiable--20301.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-deferred-exposure-of-future-trajectories-for-verifiable--20301.html</guid>
+                <description>arXiv:2608.01755v3 Announce Type: replace 
+Abstract: Recent Vision-Language-Action (VLA) models for autonomous driving (AD) increasingly utilize chain-of-thought (CoT) supervision to enhance the reasoning capabilities of their Vision-Language Model (VLM) components, yet existing ...</description>
+            </item>
+            <item>
+                <title>WebOperator: Action-Aware Tree Search for Autonomous Agents in Web Environment</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/weboperator-action-aware-tree-search-for-autonomous-agents-in-web-20289.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/weboperator-action-aware-tree-search-for-autonomous-agents-in-web-20289.html</guid>
+                <description>arXiv:2512.12692v2 Announce Type: replace 
+Abstract: LLM-based agents often operate in a greedy, step-by-step manner, selecting actions solely based on the current observation without considering long-term consequences or alternative paths. This lack of foresight is particularly ...</description>
+            </item>
+            <item>
+                <title>Tech Report: Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-governed-autonomous-nanoindentation-on-a-commercial-i-20261.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-governed-autonomous-nanoindentation-on-a-commercial-i-20261.html</guid>
+                <description>In a recent development, arXiv:2612.11787v1 Announce Type: cross 
+Abstract: Self-driving laboratories are transforming chemistry and materials synthesis, yet mechanical testing, which tells whether a candidate material is worth pursuing, still waits for a person at the instrument...</description>
+            </item>
             <item>
                 <title>Schneider Electric Oracle Java SE and OpenJDK</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-oracle-java-se-and-openjdk-19749.html</link>
@@ -13,34 +48,6 @@
                 <description>View CSAF
 Summary
 Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across diff...</description>
-            </item>
-            <item>
-                <title>Latest Update: When does an agentic aggregator add value? Evidence from electric bus depot charging and V2G pricing</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-when-does-an-agentic-aggregator-add-value-evidence--19042.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-when-does-an-agentic-aggregator-add-value-evidence--19042.html</guid>
-                <description>According to recent reports, arXiv:2606.26400v2 Announce Type: replace 
-Abstract: Electric bus charging and vehicle-to-grid coordination require timely responses to operational disruptions and electricity market conditions. Evidence remains limited on when agentic supervision imp...</description>
-            </item>
-            <item>
-                <title>Verifiable Task Lifecycles for Autonomous Economic Agents Using Distributed Ledgers</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/verifiable-task-lifecycles-for-autonomous-economic-agents-using-d-18996.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/verifiable-task-lifecycles-for-autonomous-economic-agents-using-d-18996.html</guid>
-                <description>Recent findings suggest that arXiv:2612.07806v1 Announce Type: cross 
-Abstract: Autonomous agents select services and perform economic actions within delegated tasks. Existing protocols support individual payments and service calls, but do not by themselves ensure that purchases ...</description>
-            </item>
-            <item>
-                <title>Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/minimalist-recursive-self-improvement-autonomous-strategy-evoluti-18977.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/minimalist-recursive-self-improvement-autonomous-strategy-evoluti-18977.html</guid>
-                <description>According to recent reports, arXiv:2612.07676v1 Announce Type: cross 
-Abstract: Does sustained reasoning improvement require greater complexity in training design, training compute, and inference compute? We study Qwen2.5-Math-1.5B on a fixed, predominantly K12 mathematics corpus...</description>
-            </item>
-            <item>
-                <title>CarlAnomaly: A Large-Scale Multimodal Anomaly Detection Benchmark for Autonomous Driving</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/carlanomaly-a-large-scale-multimodal-anomaly-detection-benchmark--18837.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/carlanomaly-a-large-scale-multimodal-anomaly-detection-benchmark--18837.html</guid>
-                <description>arXiv:2612.06583v1 Announce Type: cross 
-Abstract: Anomaly detection is essential for safe autonomous driving, yet existing benchmarks provide limited support for evaluating rare, diverse, and temporally evolving edge cases. We introduce CarlAnomaly, a large-scale synthetic bench...</description>
             </item>
 </channel>
 </rss>
