@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay</title>
+    <meta name="description" content="Last week at AWS re:Invent, we expanded AgentCore payments, a capability of Amazon Bedrock AgentCore, to support agentic commerce. AgentCore payments has b">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua68/artikel/agentcore-payments-now-supports-agentic-commerce-with-stripe-payp-20595.html">
+    <meta property="og:title" content="AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay">
+    <meta property="og:description" content="Last week at AWS re:Invent, we expanded AgentCore payments, a capability of Amazon Bedrock AgentCore, to support agentic commerce. AgentCore payments has b">
+    <meta property="og:image" content="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-22512-featured-image-1121x630.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua68/artikel/agentcore-payments-now-supports-agentic-commerce-with-stripe-payp-20595.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay", "image": ["https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-22512-featured-image-1121x630.png"], "datePublished": "2026-12-09T09:59:36-08:00", "dateModified": "2026-12-10T02:16:39.470092", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua68/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua68/artikel/agentcore-payments-now-supports-agentic-commerce-with-stripe-payp-20595.html"}}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay</h1>
+        <div class="meta-line">🌐 Source: <strong>Amazon</strong> &bull; 📅 09 Dec 2026 &bull; ⏱️ 8 min read (1626 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Last week at AWS re:Invent, we expanded AgentCore payments, a capability of Amazon Bedrock AgentCore, to support agentic commerce.</li><li style='margin-bottom:6px;'>Online shopping is becoming a conversation.</li><li style='margin-bottom:6px;'>But most shopping agents today aren’t able to close the sales after recommending the right products.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-20595"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-20595"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-20595"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay" loading="lazy" src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-22512-featured-image-1121x630.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-20595">Last week at AWS re:Invent, we expanded AgentCore payments, a capability of Amazon Bedrock AgentCore, to support agentic commerce. AgentCore payments has been generally available since August for agents that pay for APIs, Model Context Protocol (MCP) servers and content. Now merchants, software companies and their partners can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal and Amazon Pay at launch. The buyer approves every charge, and AgentCore payments makes sure the agent can’t change it.</p>
+<p>Online shopping is becoming a conversation. Instead of searching through the websites, shoppers now describe what they want, such as “a floor lamp under $80” or “two movie tickets for Friday night”, and an agent comes back with the right product or service. Retailers are launching shopping assistants on their own sites and apps, ticketing platforms are letting fans pick seats by chat or voice, and software providers are adding agents to the storefronts they power. Forrester expects one in three commerce service providers to launch agentic commerce platforms in 2027.</p>
+<p>But most shopping agents today aren’t able to close the sales after recommending the right products. When the buyer is ready to pay, the agent sends them to a separate payment window. The buyer leaves the conversation, re-enters their details, and the experience that felt like talking to a great salesperson turns back into a web form. That handoff happens at the worst possible time. Checkout is already where online stores lose the most sales. About 70 percent of online carts are abandoned before purchase (Baymard Institute), and every extra step at checkout gives buyers another reason to leave.</p>
+<p>There’s a good reason shopping agents haven’t closed the sale themselves. Letting an agent take payment raises the hardest questions in commerce. How do you know the buyer, not the agent, agreed to the charge? How do you keep payment credentials out of the agent’s reach? How do you stop an agent from spending more than it should? And how do you do all of that across every payment provider your merchants already use, when each integration takes months? Answering them takes payment infrastructure built for agents, where the agent completes the purchase while the buyer stays in control.</p>
+<p>Recent findings suggest that with fresh capabilities in AgentCore payments, the conversation continues through a successful checkout. The merchant’s agent helps the shopper find the product and builds the cart. The shopper reviews that exact cart, approves it, and pays through Stripe, PayPal or Amazon Pay without leaving the conversation. Shoppers get flexible ways to pay, from cards and digital wallets to options like PayPal Pay Later, so merchants can bring the checkout choices their customers already use into the conversation. The agent confirms the order in the same thread.</p>
+<p>Figure 1: What AgentCore payments handles for agentic commerce, and the AgentCore capabilities it works with.</p>
+<p>Recent findings suggest that the sale also doesn’t need to happen all at once. Merchants choose when to charge, and AgentCore payments makes sure the total never exceeds what the shopper approved:.</p>
+<p>Figure 2: Agentic checkout with AgentCore payments, from request to confirmed order, without leaving the conversation.</p>
+<p>It has been revealed that developers building shopping agents can integrate AgentCore payments into their agent’s workflow on any surface, with the agent and checkout running in their own environment or on AWS. They connect the payment providers they want to support with their own credentials, using the AgentCore Python SDK, CLI, or console. When the shopper is ready to buy, the agent calls a checkout tool that internally creates a payment intent, one record that tracks the purchase from cart to capture. The shopper approves the cart in a hosted approval step, then pays in the payment provider’s own secure form, so card details never touch the agent or the merchant’s systems. You can choose how each payment is captured: immediately, at fulfillment for pre-orders, or by saving the buyer’s payment method for a later charge. Developers use the same AgentCore payments APIs for each supported provider, so adding a provider builds on the integration they already have. With AgentCore policy, merchants can add rules that check each call the agent makes to its tools through AgentCore gateway, a capability of Amazon Bedrock AgentCore, such as blocking checkout for carts above a set amount.</p>
+<p>Amazon Bedrock AgentCore is the platform to build, connect and optimize agents at scale, with security enforced at the infrastructure layer that agents can’t bypass. AgentCore payments is native to that platform. Every purchase is governed by the same identity, policy and observability controls that govern everything else the agent does. Builders integrate once, and every charge is approved by the shopper, kept within the limits they set, and backed by a signed record of what was agreed.</p>
+<p>That gives builders trust at every layer of a transaction:.</p>
+<p>Figure 3: Every purchase is governed by agent identity, spending limits, observability, and a signed record of the buyer’s approval.</p>
+<p>Recent findings suggest that we built AgentCore payments in close partnership with the leading payment providers that buyers already trust, starting with Stripe, PayPal and Amazon Pay. Each has been investing in agentic commerce. Stripe developed the Link Wallet for Agents to bring agentic commerce to the 300 million users and more than 1 million businesses on Link, and its optimizations in agentic checkout led to a 42 percent reduction in token consumption. PayPal introduced PayPal Agentic Commerce Services to help AI agents, merchants and consumers interact confidently. Amazon Pay brings a checkout experience millions of shoppers already rely on. Together, we’re working toward one vision: agents that shoppers can trust with their purchases.</p>
+<p id="sec-mid-20595">According to recent reports, “Shopping agents become much more useful when they can actually complete the purchase on your behalf. With Stripe and Amazon Bedrock AgentCore, developers now have a straightforward way to build in-chat checkout that both buyers and merchants can trust.”.</p>
+<p>— Kevin Miller, Head of Payments and Risk, Stripe.</p>
+<p>“Trust is essential to make payments a natural part of what AI agents can do. With PayPal in AgentCore payments, consumers can pay in a way they know and trust with clear authorization and control over every purchase – helping turn AI conversation into completed sales.”.</p>
+<p>— Mike Edmonds, VP of Agentic Commerce, PayPal.</p>
+<p>Industry observers note that “Merchants building shopping agents with AgentCore Payments can now offer Amazon Pay at checkout. Customers get a familiar way to pay, backed by the trust and security of Amazon Pay.”.</p>
+<p>— Sandeep Gupta, VP, Amazon Pay.</p>
+<p>It has been revealed that for builders, this partnership replaces months of work with one integration. Shoppers pay the way they already do. Merchants keep their existing payment relationships and merchant of record arrangements and keep their current fraud, refund and dispute processes, adding the signed buyer approval from AgentCore payments as evidence.</p>
+<p>An agent that can close a sale needs a lot of infrastructure behind it: provider integrations, secure credential storage, buyer approval, signed records, spending controls and audit trails. Few merchants have the teams to build that alone. AgentCore payments takes care of it, so commerce software companies, commerce platforms and consulting partners can bring agentic checkout to every brand they serve, from global retailers to small and mid-size brands. Forrester expects one in three commerce service providers to launch agentic commerce platforms in 2027, and AgentCore payments gives them the payment foundation to do it.</p>
+<p>It has been revealed that “Our collaboration with Quantiphi and AWS on AgentCore payments marks an exciting step toward transforming how we deliver intelligent, AI-powered commerce experiences. With Quantiphi as our trusted implementation partner, we are leveraging this innovation to simplify payment orchestration through 1 unified API, 3 payment strategies, and 6 standardized lifecycle stages. The combination of secure credential delegation, automated transaction management, and built-in idempotency brings greater security, reliability, and operational efficiency to our payment workflows. We see the potential to reduce payment integration and operational effort by 30–40 percent, while creating a scalable foundation for autonomous commerce. We look forward to exploring the possibilities this innovation unlocks for Elevate and our customers.”.</p>
+<p>“We built LoanPro so lenders can manage loans with clear rules and a full record of every action. That turns out to be exactly what an AI agent needs to act safely. AgentCore payments added secure payments on top. Now our agent can go from explaining a borrower’s options to acting on them in the same conversation. The borrower approves every payment, card details never reach the agent, and our developers had it running in less than a day. That lets us focus on helping borrowers stay ahead.”.</p>
+<p>— Colin Terry, Chief Product Officer, LoanPro.</p>
+<p>Earlier this year, we gave agents the ability to pay for the tools, data and content they use. Today, agents can sell on behalf of the brands they represent. Next, we’re expanding to more payment providers and regions, and continuing to invest in AgentCore identity, policy and payments capabilities so AgentCore can be the trusted foundation for agents that transact on their own.</p>
+<p>According to recent reports, shopping is becoming a conversation. With AgentCore payments, the agent that finds the deal can now close the sale, and every brand can end that conversation with a purchase the shopper trusts and the merchant can prove.</p>
+<p id="sec-end-20595">In a recent development, agentCore payments for agentic commerce is available today in US East (N. Virginia), US East (Ohio), US West (Oregon), Europe (Ireland) and Europe (Paris). To get started, open the AgentCore console, read the documentation, and see the technical deep dive blog or a step-by-step build of a shopping agent that completes purchases. To connect your payment provider, follow the getting started guide for Stripe, PayPal or Amazon Pay.</p>
+<p style="margin-top: 25px;">
+<a href="https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="enable-safe-agentic-payments-through-your-agent-with-agentcore-pa-20590.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #20590. Enable safe agentic payments through your agent with AgentCore payments
+        </a>
+        
+        <a href="governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-ag-19874.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #19874. Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore
+        </a>
+        
+        <a href="enforce-content-safety-with-guardrails-with-policy-in-amazon-bedr-19839.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #19839. Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore
+        </a>
+        
+        <a href="breaking-high-performance-document-and-image-search-using-a-multi-19775.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #19775. Breaking: High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>
