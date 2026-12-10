@@ -4,8 +4,79 @@
     <title>Portal Berita - EV & Auto</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for EV & Auto.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 02:18:15 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:00:05 -0000</lastBuildDate>
     
+            <item>
+                <title>Latest Update: Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-minimalist-recursive-self-improvement-autonomous-st-21673.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-minimalist-recursive-self-improvement-autonomous-st-21673.html</guid>
+                <description>arXiv:2612.07676v2 Announce Type: replace-cross 
+Abstract: Does sustained reasoning improvement require greater complexity in training design, training compute, and inference compute? We study Qwen2.5-Math-1.5B on a fixed, predominantly K12 mathematics corpus. Scaffolded supervis...</description>
+            </item>
+            <item>
+                <title>BoschDreams-7V: Controllable Surround-View Video World Model for Long-Horizon Autonomous Driving</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/boschdreams-7v-controllable-surround-view-video-world-model-for-l-21662.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/boschdreams-7v-controllable-surround-view-video-world-model-for-l-21662.html</guid>
+                <description>arXiv:2611.36334v2 Announce Type: replace-cross 
+Abstract: Closed-loop validation of autonomous driving requires surround-camera video streams that preserve 3D geometric coherence across overlapping views, remain visually stable over multi-minute rollouts, respond faithfully to c...</description>
+            </item>
+            <item>
+                <title>C-Vis: Targeted Self-Evolution of Vision-Language Models via Autonomous Curriculum Synthesis</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/c-vis-targeted-self-evolution-of-vision-language-models-via-auton-21487.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/c-vis-targeted-self-evolution-of-vision-language-models-via-auton-21487.html</guid>
+                <description>Sources indicate that arXiv:2612.15338v1 Announce Type: cross 
+Abstract: Self-evolution has become an effective post-training scheme for vision-language models (VLMs) due to its requirement of minimal external supervision. Current self-evolving frameworks typically rely on Propos...</description>
+            </item>
+            <item>
+                <title>DeFormer: Deformation Transformers with Contact-Aware Local Corrections for Full-Vehicle Crash Simulation</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/deformer-deformation-transformers-with-contact-aware-local-correc-21323.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/deformer-deformation-transformers-with-contact-aware-local-correc-21323.html</guid>
+                <description>arXiv:2612.13879v1 Announce Type: cross 
+Abstract: Crashworthiness analysis relies on repeated finite-element impact simulations to evaluate how vehicle designs protect occupants, making fast AI surrogates valuable for design exploration. We study time-conditional prediction, whi...</description>
+            </item>
+            <item>
+                <title>Tech Report: On the science of autonomous research and discovery I</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-on-the-science-of-autonomous-research-and-discovery-i-21309.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-on-the-science-of-autonomous-research-and-discovery-i-21309.html</guid>
+                <description>Industry observers note that arXiv:2612.15488v1 Announce Type: newly introduced 
+Abstract: We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the pe...</description>
+            </item>
+            <item>
+                <title>cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/cognition-neurosymbolic-foundation-for-trustworthy-autonomous-age-21301.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/cognition-neurosymbolic-foundation-for-trustworthy-autonomous-age-21301.html</guid>
+                <description>According to recent reports, arXiv:2612.15388v1 Announce Type: fresh 
+Abstract: Large language models (LLMs) have enabled agents to handle complex, real-world interaction, yet they remain unreliable on tasks that require multi-step reasoning under strict rules: accuracy degrades ...</description>
+            </item>
+            <item>
+                <title>Breaking: See Together, Understand Better, Drive Smarter: A Vision-Language Reasoning and Planning Benchmark for Cooperative Autonomous Driving</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-see-together-understand-better-drive-smarter-a-vision-la-21229.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-see-together-understand-better-drive-smarter-a-vision-la-21229.html</guid>
+                <description>Recent findings suggest that arXiv:2612.14725v1 Announce Type: latest 
+Abstract: Multimodal Large Language Models (MLLMs) have opened a new frontier for individual-vehicle intelligence, yet their potential in vehicle-infrastructure cooperation remains conspicuously untapped. At t...</description>
+            </item>
+            <item>
+                <title>Find the Structure, Solve the PDE: Autonomous Reasoning in High Dimensions</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/find-the-structure-solve-the-pde-autonomous-reasoning-in-high-dim-21201.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/find-the-structure-solve-the-pde-autonomous-reasoning-in-high-dim-21201.html</guid>
+                <description>According to recent reports, arXiv:2612.14471v1 Announce Type: upcoming 
+Abstract: High-dimensional problems often become tractable once the right representation is found, such as a separable product, a cancelling substitution, or an ansatz that collapses a nonlocal term. We deve...</description>
+            </item>
+            <item>
+                <title>Tech Report: Locking and Unlocking Modules: Contextual Inference From Motor Learning for Adaptive Agents</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-locking-and-unlocking-modules-contextual-inference-fr-21101.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-locking-and-unlocking-modules-contextual-inference-fr-21101.html</guid>
+                <description>Recent findings suggest that arXiv:2612.14069v1 Announce Type: latest 
+Abstract: Agents combining modules such as perception, dynamics and control must adapt without overwriting accurate ones, even when shared errors mix their effects. Motor learning credits errors to their sourc...</description>
+            </item>
+            <item>
+                <title>Industry News: Schneider Electric Oracle Java SE and OpenJDK</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-schneider-electric-oracle-java-se-and-openjdk-21084.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-schneider-electric-oracle-java-se-and-openjdk-21084.html</guid>
+                <description>View CSAF
+Summary
+Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across diff...</description>
+            </item>
             <item>
                 <title>BrainWAM: Action-Space Coordination of Semantic Priors and Predictive Dynamics for Autonomous Driving</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/brainwam-action-space-coordination-of-semantic-priors-and-predict-20417.html</link>
@@ -40,14 +111,6 @@ Abstract: LLM-based agents often operate in a greedy, step-by-step manner, selec
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-governed-autonomous-nanoindentation-on-a-commercial-i-20261.html</guid>
                 <description>In a recent development, arXiv:2612.11787v1 Announce Type: cross 
 Abstract: Self-driving laboratories are transforming chemistry and materials synthesis, yet mechanical testing, which tells whether a candidate material is worth pursuing, still waits for a person at the instrument...</description>
-            </item>
-            <item>
-                <title>Schneider Electric Oracle Java SE and OpenJDK</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-oracle-java-se-and-openjdk-19749.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-oracle-java-se-and-openjdk-19749.html</guid>
-                <description>View CSAF
-Summary
-Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across diff...</description>
             </item>
 </channel>
 </rss>
