@@ -4,8 +4,42 @@
     <title>Portal Berita - Gadgets</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for Gadgets.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 22:00:05 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:29:28 -0000</lastBuildDate>
     
+            <item>
+                <title>Faster Stable Diffusion with Core ML on iPhone, iPad, and Mac</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-22690.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-22690.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Releasing Swift Transformers: Run On-Device LLMs in Apple Devices</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-22664.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-22664.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Introducing AnyLanguageModel: One API for Local and Remote LLMs on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-22408.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-22408.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Industry News: Self-Supervised Camera-Controllable World Models with Latent Transform Attention</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-self-supervised-camera-controllable-world-models-wi-22041.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-self-supervised-camera-controllable-world-models-wi-22041.html</guid>
+                <description>arXiv:2612.15909v1 Announce Type: cross 
+Abstract: Latent actions learned from unlabeled video are a promising alternative to action labels for training controllable video world models. However, a latent action only relates a pair of views, so a set of latent actions can be local...</description>
+            </item>
+            <item>
+                <title>Latest Update: AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-anylanguagemodel-10-one-year-of-local-models-on-app-21890.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-anylanguagemodel-10-one-year-of-local-models-on-app-21890.html</guid>
+                <description>Last November, we introduced AnyLanguageModel on this blog:
+a drop-in replacement for Apple's Foundation Models framework
+that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
+but weren't always sure how to get...</description>
+            </item>
             <item>
                 <title>MotionMontage: Towards Controllable Cinematic Human-Camera Motion Generation</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/motionmontage-towards-controllable-cinematic-human-camera-motion--21688.html</link>
@@ -30,47 +64,6 @@ Abstract: Cinematic 3D performances require tightly coupling human motion with c
                 <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-using-stable-diffusion-with-core-ml-on-apple-silicon-21000.html</link>
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-using-stable-diffusion-with-core-ml-on-apple-silicon-21000.html</guid>
                 <description>Thanks to Apple engineers, you can now run Stable Diffusion on Apple Silicon using Core ML! It has been revealed that this Apple repo provides conversion scripts and inference code based on 🧨 Diffusers, and we love it! To make it as easy as possible for you, we converted the weig...</description>
-            </item>
-            <item>
-                <title>Industry News: Introducing AnyLanguageModel: One API for Local and Remote LLMs on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-introducing-anylanguagemodel-one-api-for-local-and--20756.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-introducing-anylanguagemodel-one-api-for-local-and--20756.html</guid>
-                <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>Revisiting JiT: Denoising Correction and Late-Stage Pixel Refinement</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/revisiting-jit-denoising-correction-and-late-stage-pixel-refineme-20444.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/revisiting-jit-denoising-correction-and-late-stage-pixel-refineme-20444.html</guid>
-                <description>arXiv:2611.13120v2 Announce Type: replace-cross 
-Abstract: Recent work on latent-free diffusion transformers has demonstrated the feasibility of training high-resolution image generators without a latent VAE. This avoids compression artifacts from the VAE and simplifies the train...</description>
-            </item>
-            <item>
-                <title>Breaking: FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-fireant-frugal-inference-and-resource-efficient-agent-fo-20334.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-fireant-frugal-inference-and-resource-efficient-agent-fo-20334.html</guid>
-                <description>arXiv:2612.06285v2 Announce Type: replace 
-Abstract: Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through s...</description>
-            </item>
-            <item>
-                <title>Tech Report: AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-anylanguagemodel-10-one-year-of-local-models-on-apple-20232.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-anylanguagemodel-10-one-year-of-local-models-on-apple-20232.html</guid>
-                <description>It has been revealed that last November, we introduced AnyLanguageModel on this blog:
-a drop-in replacement for Apple's Foundation Models framework
-that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
-but were...</description>
-            </item>
-            <item>
-                <title>Tech Report: Faster Stable Diffusion with Core ML on iPhone, iPad, and Mac</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-faster-stable-diffusion-with-core-ml-on-iphone-ipad-a-20142.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-faster-stable-diffusion-with-core-ml-on-iphone-ipad-a-20142.html</guid>
-                <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>Releasing Swift Transformers: Run On-Device LLMs in Apple Devices</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-20116.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-20116.html</guid>
-                <description>Content not available. → Read original article...</description>
             </item>
 </channel>
 </rss>

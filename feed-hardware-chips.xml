@@ -4,98 +4,96 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 22:00:05 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:29:28 -0000</lastBuildDate>
     
             <item>
-                <title>Scaling-up BERT Inference on CPU (Part 1)</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/scaling-up-bert-inference-on-cpu-part-1-21784.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/scaling-up-bert-inference-on-cpu-part-1-21784.html</guid>
+                <title>Scaling up BERT-like model Inference on modern CPU  - Part 2</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/scaling-up-bert-like-model-inference-on-modern-cpu-part-2-22783.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/scaling-up-bert-like-model-inference-on-modern-cpu-part-2-22783.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Intel and Hugging Face Partner to Democratize Machine Learning Hardware Acceleration</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/intel-and-hugging-face-partner-to-democratize-machine-learning-ha-21755.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/intel-and-hugging-face-partner-to-democratize-machine-learning-ha-21755.html</guid>
+                <title>Accelerating PyTorch distributed fine-tuning with Intel technologies</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/accelerating-pytorch-distributed-fine-tuning-with-intel-technolog-22781.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/accelerating-pytorch-distributed-fine-tuning-with-intel-technolog-22781.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Bringing serverless GPU inference to Hugging Face customers</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/bringing-serverless-gpu-inference-to-hugging-face-customers-21707.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/bringing-serverless-gpu-inference-to-hugging-face-customers-21707.html</guid>
-                <description>Sources indicate that today, we are thrilled to announce the launch of Deploy on Cloudflare Workers AI, a new integration on the Hugging Face Hub. Deploy on Cloudflare Workers AI makes using open models as a serverless API easy, powered by state-of-the-art GPUs deployed in Cloudf...</description>
+                <title>Fine-tuning 20B LLMs with RLHF on a 24GB consumer GPU</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/fine-tuning-20b-llms-with-rlhf-on-a-24gb-consumer-gpu-22737.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/fine-tuning-20b-llms-with-rlhf-on-a-24gb-consumer-gpu-22737.html</guid>
+                <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Breaking: Blazing Fast SetFit Inference with 🤗 Optimum Intel on Xeon</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-blazing-fast-setfit-inference-with-optimum-intel-on-xeon-21706.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-blazing-fast-setfit-inference-with-optimum-intel-on-xeon-21706.html</guid>
-                <description>SetFit is a promising solution for a common modeling problem: how to deal with lack of labeled data for training. Developed with Hugging Face’s research partners at Intel Labs and the UKP Lab, SetFit is an efficient framework for few-shot fine-tuning of Sentence Transformers mode...</description>
+                <title>Accelerating Stable Diffusion Inference on Intel CPUs</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/accelerating-stable-diffusion-inference-on-intel-cpus-22732.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/accelerating-stable-diffusion-inference-on-intel-cpus-22732.html</guid>
+                <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Building Cost-Efficient Enterprise RAG applications with Intel Gaudi 2 and Intel Xeon</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/building-cost-efficient-enterprise-rag-applications-with-intel-ga-21661.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/building-cost-efficient-enterprise-rag-applications-with-intel-ga-21661.html</guid>
-                <description>Recent findings suggest that retrieval-augmented generation (RAG) enhances text generation with a large language model by incorporating fresh domain knowledge stored in an external datastore. Separating your organization data from the knowledge learned by language models during t...</description>
+                <title>Latest Update: Optimizing Stable Diffusion for Intel CPUs with NNCF and 🤗 Optimum</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-optimizing-stable-diffusion-for-intel-cpus-with-nnc-22703.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-optimizing-stable-diffusion-for-intel-cpus-with-nnc-22703.html</guid>
+                <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Hugging Face on AMD Instinct MI300 GPU</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/hugging-face-on-amd-instinct-mi300-gpu-21622.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/hugging-face-on-amd-instinct-mi300-gpu-21622.html</guid>
-                <description>Join the next Hugging Cast on June 6th to ask questions to the post authors, watch a live demo deploying Llama 3 on MI300X on Azure, plus a bonus demo deploying models locally on Ryzen AI PC! Register at https://streamyard.com/watch/iMZUvJnmz8BV. Industry observers note that at H...</description>
+                <title>Hugging Face and AMD partner on accelerating state-of-the-art models for CPU and GPU platforms</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/hugging-face-and-amd-partner-on-accelerating-state-of-the-art-mod-22693.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/hugging-face-and-amd-partner-on-accelerating-state-of-the-art-mod-22693.html</guid>
+                <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Tech Report: Faster assisted generation support for Intel Gaudi</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-faster-assisted-generation-support-for-intel-gaudi-21582.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-faster-assisted-generation-support-for-intel-gaudi-21582.html</guid>
-                <description>As model sizes grow, Generative AI implementations require significant inference resources. This not only increases the cost per generation, but also increases the power consumption used to serve such requests. Sources indicate that inference optimizations for text generation are...</description>
+                <title>Fine-tuning Stable Diffusion models on Intel CPUs</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/fine-tuning-stable-diffusion-models-on-intel-cpus-22678.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/fine-tuning-stable-diffusion-models-on-intel-cpus-22678.html</guid>
+                <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Accelerating Protein Language Model ProtST on Intel Gaudi 2</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/accelerating-protein-language-model-protst-on-intel-gaudi-2-21503.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/accelerating-protein-language-model-protst-on-intel-gaudi-2-21503.html</guid>
-                <description>Protein Language Models (PLMs) have emerged as potent tools for predicting and designing protein structure and function. At the International Conference on Machine Learning 2023 (ICML), MILA and Intel Labs released ProtST, a pioneering multi-modal language model for protein desig...</description>
+                <title>AMD + 🤗: Large Language Models Out-of-the-Box Acceleration with AMD GPU</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/amd-large-language-models-out-of-the-box-acceleration-with-amd-gp-22619.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/amd-large-language-models-out-of-the-box-acceleration-with-amd-gp-22619.html</guid>
+                <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Industry News: Serverless Inference with Hugging Face and NVIDIA NIM</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-serverless-inference-with-hugging-face-and-nvidia-n-21426.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-serverless-inference-with-hugging-face-and-nvidia-n-21426.html</guid>
-                <description>Industry observers note that upgrade: This service is deprecated and no longer available as of April 10th, 2025. For an alternative, you should consider Inference Providers. According to recent reports, today, we are thrilled to announce the launch of Hugging Face NVIDIA NIM API ...</description>
+                <title>Accelerate StarCoder with 🤗 Optimum Intel on Xeon: Q8/Q4 and Speculative Decoding</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/accelerate-starcoder-with-optimum-intel-on-xeon-q8q4-and-speculat-22599.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/accelerate-starcoder-with-optimum-intel-on-xeon-q8q4-and-speculat-22599.html</guid>
+                <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>HeteroGS : Heterogeneous GPU-DLA Acceleration for Real-Time 3D Gaussian Splatting on Edge Devices</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/heterogs-heterogeneous-gpu-dla-acceleration-for-real-time-3d-gaus-21205.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/heterogs-heterogeneous-gpu-dla-acceleration-for-real-time-3d-gaus-21205.html</guid>
-                <description>According to recent reports, arXiv:2612.14477v1 Announce Type: new 
-Abstract: 3D Gaussian Splatting (3DGS) represents 3D scenes using millions of explicit Gaussian primitives, enabling high-quality real-time novel view synthesis with superior efficiency compared to NeRF-based app...</description>
+                <title>CPU Optimized Embeddings with 🤗 Optimum Intel and fastRAG</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/cpu-optimized-embeddings-with-optimum-intel-and-fastrag-22576.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/cpu-optimized-embeddings-with-optimum-intel-and-fastrag-22576.html</guid>
+                <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-the-llamacpp-benchmark-dashboard-for-amd-ryzen-and-ra-21196.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-the-llamacpp-benchmark-dashboard-for-amd-ryzen-and-ra-21196.html</guid>
-                <description>In a recent development, the llama.cpp × AMD Benchmark dashboard is available on Hugging Face. It lets you track prompt processing and text generation performance across llama.cpp builds, models, and quantizations, so you can explore how local inference performs on AMD Ryzen and ...</description>
+                <title>A Chatbot on your Laptop: Phi-2 on Intel Meteor Lake</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/a-chatbot-on-your-laptop-phi-2-on-intel-meteor-lake-22571.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/a-chatbot-on-your-laptop-phi-2-on-intel-meteor-lake-22571.html</guid>
+                <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Industry News: QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-qvac-transcribepsy2-more-accurate-multilingual-spee-21049.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-qvac-transcribepsy2-more-accurate-multilingual-spee-21049.html</guid>
-                <description>Recent findings suggest that today, Tether AI Research is releasing TranscribePsy2, the second generation of our open speech recognition family. It comes in two sizes: TranscribePsy2-0.6B, which covers 25 European languages and is more accurate than NVIDIA's Parakeet-TDT-0.6B-v3 ...</description>
+                <title>Breaking: Introducing AutoRound: Intel’s Advanced Quantization for LLMs and VLMs</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-introducing-autoround-intels-advanced-quantization-for-l-22556.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-introducing-autoround-intels-advanced-quantization-for-l-22556.html</guid>
+                <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Breaking: Accelerate your models with 🤗 Optimum Intel and OpenVINO</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-accelerate-your-models-with-optimum-intel-and-openvino-21014.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-accelerate-your-models-with-optimum-intel-and-openvino-21014.html</guid>
-                <description>Recent findings suggest that last July, we confirmed that Intel and Hugging Face would collaborate on building state-of-the-art yet simple hardware acceleration tools for Transformer models. ​
-Today, we are very happy to announce that we added Intel OpenVINO to Optimum Intel. You...</description>
+                <title>No GPU left behind: Unlocking Efficiency with Co-located vLLM in TRL</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/no-gpu-left-behind-unlocking-efficiency-with-co-located-vllm-in-t-22537.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/no-gpu-left-behind-unlocking-efficiency-with-co-located-vllm-in-t-22537.html</guid>
+                <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Faster Training and Inference: Habana Gaudi®2 vs Nvidia A100 80GB</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/faster-training-and-inference-habana-gaudi2-vs-nvidia-a100-80gb-20995.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/faster-training-and-inference-habana-gaudi2-vs-nvidia-a100-80gb-20995.html</guid>
-                <description>It has been revealed that in this article, you will learn how to use Habana® Gaudi®2 to accelerate model training and inference, and train bigger models with 🤗 Optimum Habana. Then, we present several benchmarks including BERT pre-training, Stable Diffusion inference and T5-3B fi...</description>
+                <title>Introducing Training Cluster as a Service - a latest collaboration with NVIDIA</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-training-cluster-as-a-service-a-latest-collaboration--22531.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-training-cluster-as-a-service-a-latest-collaboration--22531.html</guid>
+                <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Accelerating PyTorch Transformers with Intel Sapphire Rapids - part 1</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/accelerating-pytorch-transformers-with-intel-sapphire-rapids-part-20990.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/accelerating-pytorch-transformers-with-intel-sapphire-rapids-part-20990.html</guid>
+                <title>Accelerate a World of LLMs on Hugging Face with NVIDIA NIM</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/accelerate-a-world-of-llms-on-hugging-face-with-nvidia-nim-22518.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/accelerate-a-world-of-llms-on-hugging-face-with-nvidia-nim-22518.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
 </channel>
