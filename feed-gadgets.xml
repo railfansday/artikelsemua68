@@ -4,8 +4,20 @@
     <title>Portal Berita - Gadgets</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for Gadgets.</description>
-    <lastBuildDate>Fri, 11 Dec 2026 13:29:28 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:10:15 -0000</lastBuildDate>
     
+            <item>
+                <title>Using Stable Diffusion with Core ML on Apple Silicon</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-23251.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-23251.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Tech Report: Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-introducing-anyspeechrecognizer-and-anydecisionmodel--22990.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-introducing-anyspeechrecognizer-and-anydecisionmodel--22990.html</guid>
+                <description>Language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. Recent findings suggest that say a customer calls your support line. First, you want to know what they stated (speech recognition). Then,...</description>
+            </item>
             <item>
                 <title>Faster Stable Diffusion with Core ML on iPhone, iPad, and Mac</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-22690.html</link>
@@ -39,31 +51,6 @@ Abstract: Latent actions learned from unlabeled video are a promising alternativ
 a drop-in replacement for Apple's Foundation Models framework
 that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
 but weren't always sure how to get...</description>
-            </item>
-            <item>
-                <title>MotionMontage: Towards Controllable Cinematic Human-Camera Motion Generation</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/motionmontage-towards-controllable-cinematic-human-camera-motion--21688.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/motionmontage-towards-controllable-cinematic-human-camera-motion--21688.html</guid>
-                <description>In a recent development, arXiv:2612.13372v2 Announce Type: replace-cross 
-Abstract: Cinematic 3D performances require tightly coupling human motion with camera movement, part-level close-ups, and mid-action shot cuts. However, existing text-driven methods mostly generate human mo...</description>
-            </item>
-            <item>
-                <title>Tech Report: Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-introducing-anyspeechrecognizer-and-anydecisionmodel--21342.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-introducing-anyspeechrecognizer-and-anydecisionmodel--21342.html</guid>
-                <description>Language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. According to recent reports, say a customer calls your support line. First, you want to know what they said (speech recognition). Then, y...</description>
-            </item>
-            <item>
-                <title>Apple maneuvers in wallet lawsuit</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/apple-maneuvers-in-wallet-lawsuit-21165.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/apple-maneuvers-in-wallet-lawsuit-21165.html</guid>
-                <description>The tech giant lost a bid to appeal a class action in a lawsuit over Apple Pay fees, but may ask a court to reconsider, given one judge’s dissent. The tech giant lost a bid to appeal a class action in a lawsuit over Apple Pay fees, but may ask a court to reconsider, given one jud...</description>
-            </item>
-            <item>
-                <title>Tech Report: Using Stable Diffusion with Core ML on Apple Silicon</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-using-stable-diffusion-with-core-ml-on-apple-silicon-21000.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-using-stable-diffusion-with-core-ml-on-apple-silicon-21000.html</guid>
-                <description>Thanks to Apple engineers, you can now run Stable Diffusion on Apple Silicon using Core ML! It has been revealed that this Apple repo provides conversion scripts and inference code based on 🧨 Diffusers, and we love it! To make it as easy as possible for you, we converted the weig...</description>
             </item>
 </channel>
 </rss>

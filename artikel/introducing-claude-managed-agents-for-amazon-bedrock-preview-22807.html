@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introducing Claude Managed Agents for Amazon Bedrock (preview)</title>
+    <meta name="description" content="On December 1st we unveiled the preview of Claude Managed Agents for Amazon Bedrock. Amazon Bedrock customers can now build and run long-running autonomous">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua68/artikel/introducing-claude-managed-agents-for-amazon-bedrock-preview-22807.html">
+    <meta property="og:title" content="Introducing Claude Managed Agents for Amazon Bedrock (preview)">
+    <meta property="og:description" content="On December 1st we unveiled the preview of Claude Managed Agents for Amazon Bedrock. Amazon Bedrock customers can now build and run long-running autonomous">
+    <meta property="og:image" content="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-featured-image-1121x630.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua68/artikel/introducing-claude-managed-agents-for-amazon-bedrock-preview-22807.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Introducing Claude Managed Agents for Amazon Bedrock (preview)", "image": ["https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-featured-image-1121x630.png"], "datePublished": "2026-12-11T08:12:47-08:00", "dateModified": "2026-12-12T09:07:14.878739", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua68/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua68/artikel/introducing-claude-managed-agents-for-amazon-bedrock-preview-22807.html"}}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">AI & Tech</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Introducing Claude Managed Agents for Amazon Bedrock (preview)</h1>
+        <div class="meta-line">🌐 Source: <strong>Amazon</strong> &bull; 📅 11 Dec 2026 &bull; ⏱️ 10 min read (2001 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>On December 1st we unveiled the preview of Claude Managed Agents for Amazon Bedrock.</li><li style='margin-bottom:6px;'>Sources indicate that teams that build agents write and run the agent loop, sandboxing infrastructure, and the session state management around them.</li><li style='margin-bottom:6px;'>In this post, we explain what an agent is, show how Claude Managed Agents for Amazon Bedrock works and walk through setting up your first agent.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-22807"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-22807"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-22807"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Introducing Claude Managed Agents for Amazon Bedrock (preview)" loading="lazy" src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-featured-image-1121x630.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-22807">On December 1st we unveiled the preview of Claude Managed Agents for Amazon Bedrock. Amazon Bedrock customers can now build and run long-running autonomous agents, with AWS operating the service and processing the data.</p>
+<p>Sources indicate that teams that build agents write and run the agent loop, sandboxing infrastructure, and the session state management around them. Claude Managed Agents for Amazon Bedrock provides that loop and infrastructure as a managed service on AWS, with tools running in an environment you control, and with the AWS controls and services you already use.</p>
+<p>In this post, we explain what an agent is, show how Claude Managed Agents for Amazon Bedrock works and walk through setting up your first agent.</p>
+<p>It has been revealed that A single model call answers a single message. An agent works through a task in steps, using tools such as running a command, reading a file, or calling an API. The model keeps no memory between calls, so each call sends the whole conversation so far: the task, every tool request, and every tool result. The cycle the agent repeats until the task is done is called the agent loop, shown in Figure 1.</p>
+<p>In a recent development, running the agent loop yourself means writing code to call the model, executing the tools it asks for in a safe environment, keeping the conversation between steps, and streaming progress back to the user. Every team building an agent writes much of this same code, none of it specific to what the agent does for the business, and it needs upkeep as models and tool needs change. A prototype often works fine. Running it reliably in production is where this work grows.</p>
+<p>Anthropic built Claude Managed Agents to take over this layer, and tunes it for Claude. Now, with Claude Managed Agents for Amazon Bedrock, AWS operates the service and processes the data. The service runs the loop and keeps each session’s state, so your code sends messages and reads the agent’s progress. You can steer or interrupt an agent while it runs, and prompt caching is built in. The agent runs inside your AWS account’s controls: Tools run in an environment you control. AWS operates the agent loop and stores session history and memory until you delete them. AWS Identity and Access Management (IAM) decides who can use them. Tool runners can connect through AWS PrivateLink, and model usage is billed through your AWS account. What’s left for your team is what the agent should do, which tools it gets, and what good looks like.</p>
+<p>Claude Managed Agents for Amazon Bedrock runs in two places, which match the two zones in Figure 2. A managed service on AWS runs the agent loop, calls the Claude model, and keeps each conversation. Your side, which is your AWS account or a machine you run, holds your application and the tool runner that runs the agent’s tools. Your application calls the service through an API that follows the Claude API, and signs its requests with your AWS credentials instead of an API key.</p>
+<p>You work with four building blocks:.</p>
+<p>Two more parts do the work for each session:.</p>
+<p>In a recent development, agents can also use tools and skills, call other agents, and keep a memory store across sessions. The following sections cover each, followed by security, data control, and observability.</p>
+<p>Figure 2: Architecture of Claude Managed Agents for Amazon Bedrock.</p>
+<p>You choose where the tool runner runs when you start a session. In both options, every command runs as the tool runner’s user, and the tool runner does not restrict what a command can do. Give it only the files, network access, and credentials the agent’s task needs.</p>
+<p>The service runs the tool runner for you. When a session gets its first message, the service uses the session’s role to start a fresh container on your Amazon Bedrock AgentCore runtime. The service then sends the session’s tool calls to the tool runner inside the container through AgentCore runtime. Each session gets its own container in your AWS account, so sessions stay isolated and you run no servers. Commands in the container can use the runtime’s AWS Identity and Access Management (IAM) role, network, and storage.</p>
+<p>Figure 3: Tool runner on Amazon Bedrock AgentCore runtime.</p>
+<p>You can also run the tool runner yourself, on any compute that can run its container image or binary, such as Amazon Elastic Compute Cloud (Amazon EC2), Amazon Elastic Container Service (Amazon ECS), Amazon Elastic Kubernetes Service (Amazon EKS), AWS Lambda MicroVMs, or your laptop.</p>
+<p>It has been revealed that your application requests an activation for the session and starts the tool runner with it. The tool runner then connects out to the service, signed with an AWS IAM role whose only permission is bedrock:CreateAnthropicSessionConnection, so it can connect to the session and nothing else. You start one tool runner for each session, before you send the first message. Choose this option when the agent needs files or tools that exist only on that machine or environment, and keep anything the task doesn’t need out of its reach.</p>
+<p>Figure 4: Tool runner on compute you run.</p>
+<p>An agent does its work through tools. Claude Managed Agents for Amazon Bedrock supports three kinds of tools: built-in tools, custom tools, and Model Context Protocol (MCP) tools. They differ in who runs them. For built-in and MCP tools, you choose each tool’s access control. Auto, the default, has a Claude model check calls before they run. You can also choose Always ask, Always allow, or Always deny.</p>
+<p>It has been revealed that MCP tools reach the agent through Amazon Bedrock AgentCore Gateway, a capability of Amazon Bedrock AgentCore, in your AWS account. The service calls the gateway instead of the tool runner and signs each call with the agent’s role, so there are no client secrets to manage. Each target behind the gateway, such as an MCP server, an AWS Lambda function, or a managed connector, demonstrates up to the agent as a tool. Amazon Bedrock AgentCore Gateway can also enforce its own policies on every call it receives.</p>
+<p>It has been revealed that agents can also use skills. A skill is a folder of instructions, and optionally scripts, that teaches the agent a specific task, such as writing release notes from a git log. Skills live in the tool runner, or in an Amazon Simple Storage Service (Amazon S3) folder that you name in the agent’s configuration, and the agent reads them when a task needs them.</p>
+<p>According to recent reports, some tasks work better when agents with different jobs share them, such as one agent that writes a draft and another that reviews it. For these, you make one agent a coordinator and list the agents it can call. The coordinator sends each agent its part of the task, and each agent works with its own instructions and tools in the same session and the same tool runner, as Figure 5 shows. A coordinator can call up to 20 agents, and those agents cannot call agents of their own.</p>
+<p id="sec-mid-22807">Figure 5: A coordinator agent and the agents it calls in one session.</p>
+<p>A session keeps its own history, but a new session starts empty. A memory store holds text files that agents carry from one session to the next, such as a user’s preferences or what an earlier run learned. You create a memory store once, add the memory tools to the agent, and attach the store to a session. The agent then reads and writes memories during the session, and any later session with the same store can read them. Claude Managed Agents for Amazon Bedrock runs the memory tools itself, so they work with either runtime option.</p>
+<p>Figure 6: A memory store shared across sessions.</p>
+<p>The agent decides when to save a memory. You can also seed its memories with your own bespoke content.</p>
+<p>Claude Managed Agents for Amazon Bedrock works with the AWS controls you already use:.</p>
+<p>Recent findings suggest that you can create your first agent and session in the Amazon Bedrock console with a guided setup of three steps: configure the agent, configure its session, and review and create. This walkthrough creates a technical writing agent from a starter template and starts a session that runs two shell commands, so you can see the agent loop at work.</p>
+<p>In the Amazon Bedrock console, choose Agent solutions &gt; Claude Managed Agents. The page lists your agents, sessions, and memory stores. Choose Create agent and session.</p>
+<p>Industry observers note that pick a starter template first, because a template fills in the agent’s name, model, system prompt, and description. This walkthrough uses Technical writer. Then name the agent getting-started-demo. Choose the model from the model picker. The template sets Claude Sonnet 5.5. Edit the system prompt if you want the agent to behave differently.</p>
+<p>Figure 7: Configuring the agent with a starter template, name, and model in the Amazon Bedrock console.</p>
+<p>Then set the agent’s tools and permission:.</p>
+<p>Give the session a name and an initial message, so the agent starts working as soon as the session is created. Here the message asks the agent to run uname -a and df -h and describe the machine.</p>
+<p>According to recent reports, under Environment, choose AgentCore Runtime and select an existing runtime, or choose Quick create runtime to create a new one. Choose Next.</p>
+<p>Figure 8: Configuring the session name, initial message, and environment in the Amazon Bedrock console.</p>
+<p>View invocation code on the agent’s page gives a ready-to-run snippet in Python, TypeScript, or Java that starts a session and streams the agent’s replies with the Anthropic SDK and your AWS credentials.</p>
+<p>Figure 9: The agent page showing View invocation code with a ready-to-run snippet.</p>
+<p>Industry observers note that the console creates agents and sessions, but it doesn’t show the agent’s replies. To see the whole flow, send the agent a task from code and print its reply. This Python snippet uses the Anthropic SDK with its Amazon Bedrock client, which signs requests with your AWS credentials. It opens a fresh session for the agent you created, sends one task, asks you to approve any tool call that Auto pauses, and prints the agent’s reply when it finishes:.</p>
+<p>The agent runs both commands in the tool runner and replies. Its answer, trimmed:.</p>
+<p>According to recent reports, the Claude Managed Agents for Amazon Bedrock documentation covers the full API and SDK, and the sample repository has worked examples, starting with the quickstart. From there, try adding a memory store, custom tools, or an AgentCore Gateway to your agent.</p>
+<p>The preview is available in select AWS Regions. For the full list, see supported Regions in the Amazon Bedrock User Guide. Set the agent’s model to an Amazon Bedrock inference profile ID for the Region: us. IDs such as us.anthropic.claude-sonnet-5-5 in the US Regions, eu. IDs such as eu.anthropic.claude-sonnet-5-5 in the EU Regions, or a global. ID such as global.anthropic.claude-sonnet-5-5.</p>
+<p>According to recent reports, there is no separate charge for Claude Managed Agents for Amazon Bedrock. Your agents’ use of Claude models is charged at existing Amazon Bedrock pricing. The AWS resources they create or use are charged at those services’ existing pricing, such as Amazon Bedrock AgentCore runtime for the time sessions run and Amazon S3 for files.</p>
+<p>Amazon ECR storage for the tool runner image and Amazon CloudWatch Logs storage for its logs are charged even when no session is running, until you delete them. Everything is billed through your AWS account. For details, see Amazon Bedrock pricing and Amazon Bedrock AgentCore pricing.</p>
+<p id="sec-end-22807">Claude Managed Agents for Amazon Bedrock runs the agent loop for Claude models as a managed service, with tools in your environment and access through AWS IAM. You define the agent and start sessions, and the service handles the loop, the model calls, and the conversation state. To get started, see the Claude Managed Agents for Amazon Bedrock documentation and the sample repository.</p>
+<p style="margin-top: 25px;">
+<a href="https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="deploy-ai-agents-with-layered-policy-governed-isolation-using-str-22935.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #22935. Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime
+        </a>
+        
+        <a href="introducing-ai-vs-ai-a-deep-reinforcement-learning-multi-agents-c-23227.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #23227. Introducing ⚔️ AI vs. AI ⚔️ a deep reinforcement learning multi-agents competition system
+        </a>
+        
+        <a href="license-to-call-introducing-transformers-agents-20-23194.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #23194. License to Call: Introducing Transformers Agents 2.0
+        </a>
+        
+        <a href="introducing-the-hugging-face-embedding-container-for-amazon-sagem-23176.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #23176. Introducing the Hugging Face Embedding Container for Amazon SageMaker
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

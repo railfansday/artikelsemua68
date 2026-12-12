@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200</title>
+    <meta name="description" content="This post was written with Fabian Güra and Jeff Hawke from Odyssey. In a recent development, interactive applications such as robotics control and generati">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua68/artikel/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-22913.html">
+    <meta property="og:title" content="Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200">
+    <meta property="og:description" content="This post was written with Fabian Güra and Jeff Hawke from Odyssey. In a recent development, interactive applications such as robotics control and generati">
+    <meta property="og:image" content="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/ML-21902-featured-image.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua68/artikel/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-22913.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200", "image": ["https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/ML-21902-featured-image.png"], "datePublished": "2026-12-08T13:36:23-08:00", "dateModified": "2026-12-12T09:07:19.159563", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua68/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua68/artikel/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-22913.html"}}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200</h1>
+        <div class="meta-line">🌐 Source: <strong>Amazon</strong> &bull; 📅 08 Dec 2026 &bull; ⏱️ 7 min read (1361 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>This post was written with Fabian Güra and Jeff Hawke from Odyssey.</li><li style='margin-bottom:6px;'>In a recent development, interactive applications such as robotics control and generative AI gaming demand real-time inference: In these scenarios, low latency is a product requirement, not only a performance target.</li><li style='margin-bottom:6px;'>Odyssey is an AI lab building foundation world models: causal, multimodal systems that learn to understand and simulate the world.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-22913"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-22913"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-22913"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200" loading="lazy" src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/ML-21902-featured-image.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-22913">This post was written with Fabian Güra and Jeff Hawke from Odyssey.</p>
+<p>In a recent development, interactive applications such as robotics control and generative AI gaming demand real-time inference: In these scenarios, low latency is a product requirement, not only a performance target. Upgrading to the latest and fastest hardware looks like a clear win. However, a straight lift-and-shift often fails to deliver the expected performance gains, and closing that gap requires deliberate performance optimization. World models are one of the fastest-growing use cases facing this challenge. They are a newly introduced class of generative AI systems that simulate the evolution of a coherent world. They often do so by continuously generating a physically and temporally consistent visual experience conditioned on user or agent actions.</p>
+<p>Odyssey is an AI lab building foundation world models: causal, multimodal systems that learn to understand and simulate the world. Earlier in 2026, they released Odyssey-2 Max, a higher-fidelity iteration on their previous Odyssey-2 Pro model. NVIDIA H100 GPUs could serve Odyssey-2 Pro efficiently while meeting the real-time SLA. However, Odyssey-2 Max requires 6x more floating-point operations (FLOPs) per generation step and achieved only 6.3 frames per second (FPS) on the same hardware, well below the 16 FPS target. Shifting to NVIDIA B200 GPUs (available as Amazon Elastic Compute Cloud (Amazon EC2) P6-B200 instances) looked like a natural, fast path to the 16 FPS target. On paper, the NVIDIA B200 delivers 2.3x more half-precision dense compute than the NVIDIA H100.</p>
+<p>Recent findings suggest that A straight lift-and-shift to P6-B200 instances achieved 10.0 FPS, 1.6x over the NVIDIA H100 baseline, well short of the 2.3x increase the specifications suggest is possible. This is a recurring pattern we’ve seen customers face: Migrating workloads onto newer GPUs often captures only a fraction of the available speedup.</p>
+<p>Recent findings suggest that compute is a major part of the serving cost for real-time generative models, so any unrealized performance directly raises the cost per generated frame. Optimizing throughput and latency is what makes real-time streaming both feasible and economical.</p>
+<p>Odyssey partnered with the AWS Forward Deployed Engineering (FDE) to accelerate their migration to NVIDIA Blackwell. We framed the engagement from the lift-and-shift NVIDIA B200 baseline (10 FPS) to Odyssey’s target SLA (16 FPS) as a two-phase project:.</p>
+<p>In this post, we provide more details on our approach for Phase 1: profiling the baseline, identifying what was leaving performance on the table, and applying both GPU-agnostic fixes and Blackwell-specific optimizations. The result was going from a 1.6x improvement (10 FPS) over NVIDIA H100 (6.3 FPS) to a 2.1x improvement (13.3 FPS), close to the theoretical 2.3x increase as expected from the specs. Odyssey’s team later implemented Phase 2 approaches to bridge the remaining FPS gap, by shifting to optimized MXFP8 kernels with minimal quality impact.</p>
+<p>Industry observers note that before taking any action, we needed to understand where and how the performance was lost. To skip environment setup and focus on the optimization work, we released our Amazon EC2 P6-B200 instance from an AWS Deep Learning AMIs (DLAMI) that provides a pre-configured CUDA toolkit installation with GPU-optimized frameworks. We then profiled the denoiser of Odyssey-2 Max diffusion model, compiled using Torch Compile in a PyTorch 2.9.1 (CUDA 12.9) environment using system-level profiling tools such as PyTorch’s profiler. The main insights from the profiling data were as follows:.</p>
+<p>Note: We observed that same-stream kernel slices in PyTorch Perfetto traces frequently overlapped by small amounts, causing Perfetto UI’s data-preprocessing pipeline to drop them during trace loading and heavily distorting any subsequent analysis. We suspect these overlaps are Kineto or CUPTI timestamp artifacts. To work around this, we wrote a custom script that uses a sweep-line algorithm to correctly handle overlapping slices when computing profiling statistics.</p>
+<p id="sec-mid-22913">Based on the profiling insights, we tackled each of the identified issues:.</p>
+<p>Overall, these improvements delivered a 24.6% reduction in end-to-end latency while remaining in native half precision. In terms of frame rate, the model went from 10.0 to 13.3 FPS, a 2.1x improvement over NVIDIA H100 and close to the theoretical 2.3x increase expected from the specs. Phase 1 did not reach Odyssey’s initial 16 FPS target, but it established a clear path for Phase 2. Profiling data indicated that GEMM kernels now account for 47% of total kernel time, making lower-precision matrix multiplications (for example, MXFP8, which provides 2x more compute throughput) a strong candidate to bridge the remaining FPS gap.</p>
+<p>While profiling showed that PyTorch dispatched to cuDNN SM_100 kernels by default, we wanted to explore whether the newly released FA4 kernel, designed specifically for the NVIDIA B200 and B300 GPU architectures, could deliver better performance.</p>
+<p>Figure 1: Measured compute throughput (TFLOPS) of FA4 and cuDNN attention backends as a function of sequence length (total tokens = 32k) under CUDA 12.9 and CUDA 13.0 environments.</p>
+<p>In a recent development, figure 1 compares the measured compute throughput in TFLOPS for the cuDNN and FA4 attention backends across sequence lengths and software environments. In the reference PyTorch 2.9.1 (CUDA 12.9) environment, FA4 was noticeably slower than cuDNN, achieving roughly 17% lower throughput on average across the tested sequence lengths. The root cause lies in the CUDA version: Upgrading to CUDA 13.0 (which also required moving to PyTorch 2.10.0) closed the gap, most likely because the updated compiler toolchain generates more efficient code for FA4’s tightly scheduled software pipeline on Blackwell. In the upgraded environment, FA4 was 3.8% faster than cuDNN on Odyssey-2 Max shapes, and we adopted it going forward. A key takeaway from this investigation is that on the latest hardware, the dependency version set matters: Significant performance gains can come with each upgrade.</p>
+<p>In the baseline setup, the full denoising loop is traced and compiled as a single graph using Torch Compile, resulting in a 466-second compilation time that penalizes both development iterations and cold starts. Our approach builds on the regional compilation techniques described in this HuggingFace and Meta post. We refactored the model implementation to allow adjusting the size of the compiled region and to assess the resulting compile-time compared to runtime trade-offs. In principle, a smaller compiled region should compile faster, but the increased overhead from more regions running in eager mode could hurt runtime. We tested three scenarios, from the largest to the smallest compiled region: full loop compilation (the reference), full model compilation, and DiT block compilation. Full model and DiT block compilation completed in 191 seconds (a 2.4x reduction) and 24 seconds (a 19.4x reduction) respectively. Most notably, all three scenarios yielded the same runtime. The runtime was constant in the Odyssey-2 Max case on NVIDIA B200, because the GPU is busy enough that launch overhead is fully overlapped with compute across all tested configurations. We therefore demonstrated that compilation time can be reduced by nearly 20x with no runtime penalty.</p>
+<p>In this post, we explored why lifting and shifting model code to the latest hardware does not automatically deliver the expected performance gains. While the root causes of the performance gap depend on the model architecture and the maturity of its implementation, addressing them requires quantitative insights derived from thorough profiling.</p>
+<p>Working with the latest hardware is also a reminder of two things. First, these GPUs are fast enough that framework overhead can surface as a significant bottleneck. Second, keeping your dependencies up to date is one of the most effective ways to benefit from the rapidly improving architecture-aware high-performance kernels.</p>
+<p>In a recent development, based on these insights, we helped Odyssey make a significant stride toward serving their Odyssey-2 Max model at real-time latency. By cutting overhead with CUDA Graphs, maximizing kernel-fusion opportunities, and adopting Blackwell-specific kernels, we increased Odyssey-2 Max inference throughput by 33% on NVIDIA B200, a 2.1x improvement over NVIDIA H100. Additionally, by reducing the size of the compiled region, we achieved 1/20th of the original compilation time. Since this work, Odyssey has released Odyssey 3, carrying forward learnings from the Odyssey 2 work described in this post.</p>
+<p id="sec-end-22913">To get started with P6-B200 instances for your generative AI inference workloads, visit the Amazon EC2 P6 instances page. To launch your instances with a ready-to-use software stack, see AWS Deep Learning AMIs.</p>
+<p style="margin-top: 25px;">
+<a href="https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="breaking-real-time-vlas-with-world-model-foresight-22222.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #22222. Breaking: Real-Time VLAs with World Model Foresight
+        </a>
+        
+        <a href="introducing-the-worlds-largest-open-multilingual-language-model-b-23305.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #23305. Introducing The World's Largest Open Multilingual Language Model: BLOOM
+        </a>
+        
+        <a href="bamba-inference-efficient-hybrid-mamba2-model-23080.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #23080. Bamba: Inference-Efficient Hybrid Mamba2 Model
+        </a>
+        
+        <a href="industry-news-fastrtc-the-real-time-communication-library-for-pyt-23040.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #23040. Industry News: FastRTC: The Real-Time Communication Library for Python
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

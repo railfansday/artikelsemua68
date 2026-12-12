@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How GUESS builds shoppable looks with Amazon Bedrock</title>
+    <meta name="description" content="This post was co-written with Nina Rhone from GUESS. To help shoppers discover complete, shoppable looks instantly, GUESS built a virtual styling assistant">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua68/artikel/how-guess-builds-shoppable-looks-with-amazon-bedrock-22904.html">
+    <meta property="og:title" content="How GUESS builds shoppable looks with Amazon Bedrock">
+    <meta property="og:description" content="This post was co-written with Nina Rhone from GUESS. To help shoppers discover complete, shoppable looks instantly, GUESS built a virtual styling assistant">
+    <meta property="og:image" content="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-21044-featured-image-1121x630.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua68/artikel/how-guess-builds-shoppable-looks-with-amazon-bedrock-22904.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "How GUESS builds shoppable looks with Amazon Bedrock", "image": ["https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-21044-featured-image-1121x630.png"], "datePublished": "2026-12-10T08:52:43-08:00", "dateModified": "2026-12-12T09:07:18.874306", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua68/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua68/artikel/how-guess-builds-shoppable-looks-with-amazon-bedrock-22904.html"}}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>How GUESS builds shoppable looks with Amazon Bedrock</h1>
+        <div class="meta-line">🌐 Source: <strong>Amazon</strong> &bull; 📅 10 Dec 2026 &bull; ⏱️ 11 min read (2130 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>This post was co-written with Nina Rhone from GUESS.</li><li style='margin-bottom:6px;'>To help shoppers discover complete, shoppable looks instantly, GUESS built a virtual styling assistant powered by Amazon Bedrock.</li><li style='margin-bottom:6px;'>In this post, we describe the architecture behind that shopper request, including the search-initiative contract, retrieval strategy, and validation of selected products.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-22904"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-22904"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-22904"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="How GUESS builds shoppable looks with Amazon Bedrock" loading="lazy" src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-21044-featured-image-1121x630.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-22904">This post was co-written with Nina Rhone from GUESS.</p>
+<p>To help shoppers discover complete, shoppable looks instantly, GUESS built a virtual styling assistant powered by Amazon Bedrock. When a shopper enters “I need a date night outfit that sparkles”, the assistant searches the live GUESS catalog and returns a curated set of matching items.</p>
+<p>In this post, we describe the architecture behind that shopper request, including the search-initiative contract, retrieval strategy, and validation of selected products.</p>
+<p>It has been revealed that fashion requests combine several kinds of information. Date night describes an occasion, whereas sparkles expresses a styling preference that might be reflected in sequins, studs, or jewelry. A shopper might also specify a category, color, brand, or budget. Translating those words into search operations requires both semantic interpretation and structured catalog data.</p>
+<p>Recent findings suggest that an outfit request asks for coordinated products across categories. The response can contain up to three suggested looks. In the date-night example, the first look combines a pink sequined mini dress, gold-tone earrings, and metallic strappy heels. The second combines a black sequined mini dress, gold-tone earrings, and black strappy heels. The interface displays each item with its catalog image.</p>
+<p>Industry observers note that for a request that emphasizes sparkle, the curation prompt asks the model to pair a bold piece with neutral or supportive items. It also guides color, pattern, and formality choices.</p>
+<p>Figure 1 shows the two suggested looks, with separate product cards and example prices for each item.</p>
+<p>Figure 1: Two suggested date-night looks, each shown as separate product cards with example prices.</p>
+<p>In a recent development, to produce these suggested looks, the workflow follows a fixed sequence. One model call translates the shopper’s message into a search strategy. Application code retrieves and filters products, then a second model call selects combinations from those candidates.</p>
+<p>In a recent development, with these boundaries, you can inspect a search initiative, reproduce a retrieval query, or evaluate curation without changing every stage at once. You can also change the model configuration for each generative stage independently.</p>
+<p>It has been revealed that amazon Bedrock provides model inference for intent parsing and outfit curation, plus text and image embeddings for catalog retrieval. Separate model configurations let GUESS evaluate each generative stage independently. A smaller model might suit constrained selection, but its quality, latency, and cost need testing on representative shopper requests.</p>
+<p>Amazon Simple Storage Service (Amazon S3) and Amazon CloudFront serve the React frontend. Requests pass through Amazon API Gateway to an orchestration function on AWS Lambda. The function loads conversation context from Amazon DynamoDB. It then invokes the intent-parsing and search functions.</p>
+<p>Sources indicate that the intent-parsing function calls a model on Amazon Bedrock. The search function generates query embeddings and retrieves candidates from Amazon OpenSearch Serverless. It adds availability information through an integration, then calls a separate model on Amazon Bedrock to curate looks.</p>
+<p>Figure 2 separates catalog preparation from the retrieval and curation that runs when a shopper makes a request.</p>
+<p>Figure 2: Logical calls and data flow for shopper requests and catalog preparation, with model versions and deployment topology as configuration choices.</p>
+<p>GUESS manages a continuously rotating catalog of seasonal stock keeping units (SKUs) across apparel, accessories, and sub-brands.</p>
+<p>An indexing AWS Lambda function loads prepared product records and available product images from Amazon S3. It builds descriptive text and generates text vectors with Amazon Titan Text Embeddings V2. Amazon Titan Multimodal Embeddings generates the image vectors. The product index contains two 1,024-dimensional vector fields alongside descriptive text, exact-value attributes, prices, and display information.</p>
+<p>Sources indicate that text queries and catalog text use the text embedding model. For image reranking, query text is embedded with the multimodal model and compared with product-image vectors from that same model. Matching dimensions alone does not make vectors from different models comparable.</p>
+<p>According to recent reports, this post covers batch catalog preparation. For your deployment, define how product changes, deletions, prices, and availability reach the index or another authoritative source. Specify the refresh cadence and how you will monitor freshness.</p>
+<p>The workflow processes “I need a date night outfit that sparkles” in six steps.</p>
+<p>The frontend separates intent parsing from resolution and polls a status endpoint. This is a two-stage interaction with additional polling requests. Time to parsed intent and time to display looks are different measurements.</p>
+<p>Industry observers note that A JSON search blueprint forms the boundary between intent interpretation and retrieval. The intent model does not decide how many search-tool calls to make. Instead, its output describes what the search layer should look for.</p>
+<p>The prompt-defined contract includes search type, occasion, persona, and gender. It also includes style modifiers, seasonality, exclusions, color preferences, and items array. Each proposed item resembles a catalog record, with a category, descriptive fields, parsed attributes, and search keywords.</p>
+<p>The following illustrative JSON demonstrates one dress item in a possible date-night search plan.</p>
+<p>According to recent reports, catalog vocabulary matters. The prompt instructs the model to use recognized attribute values, convert suitable negations into positive filter values, and keep search keywords close to the shopper’s language. Descriptive fields can still add semantic evidence when you do not implement them as exact filters.</p>
+<p>Validate required fields, types, allowed values, and item-level constraints before you run retrieval. Valid JSON is only the first check. When you change models, test both structural validity and whether the plan still preserves the shopper’s intent.</p>
+<p>Recent findings suggest that descriptive text helps retrieve products that match an occasion or style even when the shopper’s wording differs from the catalog. Exact fields support decisions that need explicit values, such as product category or an allowed brand.</p>
+<p>According to recent reports, the index uses analyzed text fields for keyword retrieval and keyword fields for exact filtering. Dedicated color and gender fields support filters, although those words might also occur naturally in product descriptions.</p>
+<p id="sec-mid-22904">Outfit retrieval combines four operations:.</p>
+<p>Industry observers note that evaluate these weights against representative requests from your catalog before adopting them. For single-item requests, the implementation uses keyword retrieval followed by model selection.</p>
+<p>This section describes how the assistant behaves when filters return no results, covering the k-NN progressive relaxation path, the keyword retry path, and the constraints that must be preserved throughout.</p>
+<p>Recent findings suggest that sparse attributes can make an otherwise reasonable filter return no results. A product might lack a neckline or fit tag even when its description and image suggest a match.</p>
+<p>The k-NN path explores progressive filter relaxation in this order: neckline, rise, seasonality, length, pattern, fit, sleeve length, and color. If neither retrieval branch returns candidates for any requested item, the interface displays “No products found matching your style.” The shopper can revise the request in the chat.</p>
+<p>Industry observers note that in the k-NN fallback described here, the final broad search retains supplied gender and category plus indexed stock status. It can broaden beyond brand, so applications that treat brands as mandatory must preserve that filter explicitly.</p>
+<p>The keyword path retries only after zero hits, removing the last word while retaining its starting filters and product exclusions. These filters cover supplied gender, color, brand, and category, plus indexed stock status. For example, “crop top solid basic” becomes “crop top solid,” then “crop top,” then “crop” after successive empty results. The first nonempty result stops retries. If every attempt returns empty, the keyword branch returns no candidates. The vector branch can still supply candidates for an outfit search.</p>
+<p>Separate explicit requirements from inferred preferences and preserve mandatory constraints in every retrieval and fallback path. If no eligible result remains, explain the limitation or ask the shopper whether to broaden the request. Include any changed preferences in the response and explain them in the interface.</p>
+<p>In a recent development, budget also needs a precise meaning. A per-item preference filter does not enforce a total-look budget. A whole-look ceiling requires checking the combined price of the selected products.</p>
+<p>The curation model receives a limited candidate set and instructions for combining products. The prompt asks for category coverage, no product reuse across looks, and visual coherence. Styling rules call for a limited color palette, restrained use of patterns and statement pieces, and compatible formality.</p>
+<p>Industry observers note that application validation checks that selections come from the candidate set and meet category and reuse rules. Visual coherence still depends on the model unless a separate validator or reviewer checks it. A low temperature does not establish repeatable outputs or rule compliance.</p>
+<p>An offline check used illustrative products and a fixed model response. The following summary shows the candidate IDs and validation results:.</p>
+<p>Measure completeness against the categories the shopper originally requested, including categories that produced no candidates. Otherwise, a response can look complete after a missing category drops out of the candidate groups. If no proposed look passes validation, the function returns the original candidate groups. Present that fallback as individual products instead of complete looks.</p>
+<p>Sources indicate that missing style attributes and missing availability need different handling. A left join can retain a candidate without optional style attributes. Treat unknown inventory and price as unverified. Before displaying availability or a current price, check an authoritative source with a defined freshness and variant policy.</p>
+<p>Industry observers note that for production deployments, configure Amazon Bedrock Guardrails to check shopper inputs and generated text against content and sensitive information policies. Define a response for blocked content. Keep product validation in application code. Content filtering does not verify catalog eligibility.</p>
+<p>The search function runs up to six item searches concurrently. It can also generate text and multimodal query embeddings in parallel. Workers reuse one client and its connection pool for requests to Amazon OpenSearch Serverless. An initialization lock prevents duplicate client creation by concurrent workers.</p>
+<p>It has been revealed that concurrent searches reduce sequential waiting. Overall response time still includes model calls, retries, service limits, candidate processing, and frontend updates. Measure the complete interaction under representative traffic.</p>
+<p>In a recent development, because the model calls are separate, you can choose a model for each task. Compare candidates using the same request set, product snapshot, and quality criteria. Deterministic filtering and score combination avoid extra generative-model calls, but query embeddings, search capacity, and orchestration still incur charges.</p>
+<p>It has been revealed that for supported models, you can configure Amazon Bedrock prompt caching for eligible repeated prompt prefixes. Cache hits can lower input-token charges and inference latency. Measure the effect across cache reads, writes, uncached content, and the full request.</p>
+<p>Industry observers note that amazon OpenSearch Serverless charges for compute and storage. Capacity requirements and idle compute charges depend on collection type and configuration. Estimate total service cost at the expected traffic level using current regional pricing. Report inference cost separately from total cost per successful response.</p>
+<p>In one interaction on the GUESS US storefront, a shopper requested a dress, shoes, and bag for an outdoor wedding under $250. The assistant returned three suggested looks. Each covered all three categories and totaled less than $250 using the prices displayed at the time, before tax and shipping.</p>
+<p>Completing the same task with conventional search required separate searches for each category and manual tracking of the combined price across more steps. This is one illustrative interaction, not an aggregate performance or conversion result.</p>
+<p>It has been revealed that use the following measures to evaluate the workflow. They are proposed measures, not reported GUESS production results.</p>
+<p>Recent findings suggest that engagement and add-to-bag rates can help evaluate shopper behavior, with clear denominators. They do not substitute for product correctness or establish causal sales impact on their own.</p>
+<p>Define bounded retries and fallback responses for model timeouts and search throttling. Specify how to handle malformed looks and missing inventory data. Keep required constraints intact during recovery. Limit retained conversation data and diagnostic logs to what the experience needs.</p>
+<p>Recent findings suggest that limit execution roles to the resources and actions they need. Configure access policies for Amazon OpenSearch Serverless. Use private service endpoints where required by the network design. Set permissions boundaries according to your organization’s AWS Identity and Access Management (IAM) delegation policy.</p>
+<p>The following practices help keep the workflow testable as the catalog and models change:.</p>
+<p>It has been revealed that this post describes the architecture for GUESS’s virtual styling assistant, including intent parsing, retrieval, fallback, and validation. The illustrative examples show a search initiative and selected-product validation results. For a similar application, start by defining the search plan, mandatory constraints, and validation rules.</p>
+<p id="sec-end-22904">In a recent development, use the Amazon Bedrock User Guide to learn how to invoke models. Follow the vector search guide for Amazon OpenSearch Serverless to set up a vector search collection and index. Test retrieval and curation against representative requests from your catalog, including requests that return no eligible products.</p>
+<p style="margin-top: 25px;">
+<a href="https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="hugging-face-models-in-amazon-bedrock-23085.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #23085. Hugging Face models in Amazon Bedrock
+        </a>
+        
+        <a href="breaking-high-performance-document-and-image-search-using-a-multi-22939.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #22939. Breaking: High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache
+        </a>
+        
+        <a href="deploy-ai-agents-with-layered-policy-governed-isolation-using-str-22935.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #22935. Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime
+        </a>
+        
+        <a href="industry-news-track-agent-failures-with-continuous-insights-in-am-22845.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #22845. Industry News: Track agent failures with continuous insights in Amazon Bedrock AgentCore
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>
