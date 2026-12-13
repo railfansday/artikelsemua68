@@ -4,8 +4,17 @@
     <title>Portal Berita - Gadgets</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for Gadgets.</description>
-    <lastBuildDate>Sat, 12 Dec 2026 09:10:15 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 03:54:44 -0000</lastBuildDate>
     
+            <item>
+                <title>AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-23404.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-23404.html</guid>
+                <description>Last November, we introduced AnyLanguageModel on this blog:
+a drop-in replacement for Apple's Foundation Models framework
+that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
+but weren't always sure how to get...</description>
+            </item>
             <item>
                 <title>Using Stable Diffusion with Core ML on Apple Silicon</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-23251.html</link>
@@ -35,22 +44,6 @@
                 <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-22408.html</link>
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-22408.html</guid>
                 <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>Industry News: Self-Supervised Camera-Controllable World Models with Latent Transform Attention</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-self-supervised-camera-controllable-world-models-wi-22041.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-self-supervised-camera-controllable-world-models-wi-22041.html</guid>
-                <description>arXiv:2612.15909v1 Announce Type: cross 
-Abstract: Latent actions learned from unlabeled video are a promising alternative to action labels for training controllable video world models. However, a latent action only relates a pair of views, so a set of latent actions can be local...</description>
-            </item>
-            <item>
-                <title>Latest Update: AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-anylanguagemodel-10-one-year-of-local-models-on-app-21890.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-anylanguagemodel-10-one-year-of-local-models-on-app-21890.html</guid>
-                <description>Last November, we introduced AnyLanguageModel on this blog:
-a drop-in replacement for Apple's Foundation Models framework
-that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
-but weren't always sure how to get...</description>
             </item>
 </channel>
 </rss>
