@@ -4,8 +4,22 @@
     <title>Portal Berita - EV & Auto</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for EV & Auto.</description>
-    <lastBuildDate>Sun, 13 Dec 2026 20:51:29 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:12:18 -0000</lastBuildDate>
     
+            <item>
+                <title>Industry News: DILITHIUM: Deep Learning with Limited Supervision for the Segmentation of Vessels in High-Resolution 7 Tesla Magnetic Resonance Angiography Using Unsupervised and Weakly Supervised Learning</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-dilithium-deep-learning-with-limited-supervision-fo-24203.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-dilithium-deep-learning-with-limited-supervision-fo-24203.html</guid>
+                <description>arXiv:2612.18829v1 Announce Type: cross 
+Abstract: Deep learning segments cerebral vessels in 7 Tesla (7T) Time-of-Flight Magnetic Resonance Angiography (TOF-MRA) well, but it needs voxel-wise 3D annotations, which are slow to produce at 0.3 mm resolution. DILITHIUM trains a 3D W...</description>
+            </item>
+            <item>
+                <title>RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/rsi-compass-an-extensible-framework-for-evaluating-autonomous-res-23945.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/rsi-compass-an-extensible-framework-for-evaluating-autonomous-res-23945.html</guid>
+                <description>Industry observers note that arXiv:2612.18769v1 Announce Type: upcoming 
+Abstract: Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open...</description>
+            </item>
             <item>
                 <title>Schneider Electric Oracle Java SE and OpenJDK</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-oracle-java-se-and-openjdk-22848.html</link>

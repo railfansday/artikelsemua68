@@ -4,8 +4,28 @@
     <title>Portal Berita - Business & Policy</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for Business & Policy.</description>
-    <lastBuildDate>Sun, 13 Dec 2026 20:51:29 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:12:18 -0000</lastBuildDate>
     
+            <item>
+                <title>We Raised $100 Million for Open &amp; Collaborative Machine Learning 🚀</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/we-raised-100-million-for-open-collaborative-machine-learning-24157.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/we-raised-100-million-for-open-collaborative-machine-learning-24157.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Latest Update: ITDRBench: An Agent in a China Shop</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-itdrbench-an-agent-in-a-china-shop-23955.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-itdrbench-an-agent-in-a-china-shop-23955.html</guid>
+                <description>arXiv:2612.18871v1 Announce Type: latest 
+Abstract: In a live incident, a defensive agent must manage the tension between acting quickly to contain the attacker and keeping production workloads running. A change can be urgent before the agent knows which services it could disrupt...</description>
+            </item>
+            <item>
+                <title>Quantitative Competency Referential Alignment for Curriculum-Labor Market Analysis</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/quantitative-competency-referential-alignment-for-curriculum-labo-23877.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/quantitative-competency-referential-alignment-for-curriculum-labo-23877.html</guid>
+                <description>According to recent reports, arXiv:2612.18201v1 Announce Type: latest 
+Abstract: Competency-based approaches structure curricula around the competences students are expected to acquire, yet competency referentials remain largely informal, heterogeneous, and difficult to compare q...</description>
+            </item>
             <item>
                 <title>Industry News: Geopolitics and the geometry of global trade: December 2026 enhancement</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-geopolitics-and-the-geometry-of-global-trade-decemb-23588.html</link>
@@ -77,24 +97,6 @@
                 <link>https://railfansday.github.io/artikelsemua68/artikel/1-billion-classifications-23048.html</link>
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/1-billion-classifications-23048.html</guid>
                 <description>You’ve optimized your model. Your pipeline is running smoothly. But now, your cloud bill has skyrocketed. Running 1B+ classifications or embeddings per day isn’t just a technical challenge—it’s a financial one. How do you process at this scale without blowing your budget? Whether...</description>
-            </item>
-            <item>
-                <title>Journey to 1 Million Gradio Customers!</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/journey-to-1-million-gradio-customers-23019.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/journey-to-1-million-gradio-customers-23019.html</guid>
-                <description>5 years ago, we rolled out Gradio as a simple Python library to let researchers at Stanford easily demo computer vision models with a web interface. According to recent reports, today, Gradio is used by &gt;1 million developers each month to build and share AI web apps. This include...</description>
-            </item>
-            <item>
-                <title>BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/botpsy-on-device-personal-assistant-with-a-sub-billion-parameter--22966.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/botpsy-on-device-personal-assistant-with-a-sub-billion-parameter--22966.html</guid>
-                <description>It has been revealed that frontier cloud LLMs carry high operational costs that can fluctuate unexpectedly, and relying on such third-party models introduces vulnerabilities, as providers can modify, deny, or deprecate access at any time. Furthermore, proprietary models offer lim...</description>
-            </item>
-            <item>
-                <title>OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps upcoming CEO</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-upcom-22910.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/orbimed-backed-pinnacle-reverse-merges-novo-foundation-taps-upcom-22910.html</guid>
-                <description>The combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. Elsewhere, Alumis turned to layoffs while MBX scored with its monthly obesity drug. Industry observers note that the combination between Pinnacle and Artiva adds to a banner year for bi...</description>
             </item>
 </channel>
 </rss>

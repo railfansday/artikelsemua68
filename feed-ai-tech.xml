@@ -4,97 +4,112 @@
     <title>Portal Berita - AI & Tech</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for AI & Tech.</description>
-    <lastBuildDate>Sun, 13 Dec 2026 20:51:29 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:12:18 -0000</lastBuildDate>
     
             <item>
-                <title>Hugging Face and Google partner for open AI collaboration</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/hugging-face-and-google-partner-for-open-ai-collaboration-23774.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/hugging-face-and-google-partner-for-open-ai-collaboration-23774.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Canonifier: Byzantine Fault-Tolerant, Deterministic LLM Inference Across Heterogeneous GPUs</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/canonifier-byzantine-fault-tolerant-deterministic-llm-inference-a-24323.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/canonifier-byzantine-fault-tolerant-deterministic-llm-inference-a-24323.html</guid>
+                <description>arXiv:2612.08359v2 Announce Type: replace-cross 
+Abstract: People, agents, and third parties increasingly act on LLM output, yet they cannot check that it is what the model computes. Byzantine fault-tolerant (BFT) replication lets independent providers vouch for a computation, as...</description>
             </item>
             <item>
-                <title>Latest Update: An Introduction to AI Secure LLM Safety Leaderboard</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-an-introduction-to-ai-secure-llm-safety-leaderboard-23773.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-an-introduction-to-ai-secure-llm-safety-leaderboard-23773.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Tech Report: RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-rsinfer-rethinking-inference-infrastructure-when-ai-a-24321.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-rsinfer-rethinking-inference-infrastructure-when-ai-a-24321.html</guid>
+                <description>Industry observers note that arXiv:2612.05815v3 Announce Type: replace-cross 
+Abstract: In agent-driven Recursive Self-Improvement (RSI), coding agents iteratively probe, rewrite, and benchmark schedulers, caches, and GPU kernels on a live LLM serving engine every few minutes. Ex...</description>
             </item>
             <item>
-                <title>Constitutional AI with Open LLMs</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/constitutional-ai-with-open-llms-23767.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/constitutional-ai-with-open-llms-23767.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Industry News: How Systems Treat Intent: A Faceted Taxonomy of Intent for Human-AI Co-Creation</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-how-systems-treat-intent-a-faceted-taxonomy-of-inte-24317.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-how-systems-treat-intent-a-faceted-taxonomy-of-inte-24317.html</guid>
+                <description>Recent findings suggest that arXiv:2611.30793v2 Announce Type: replace-cross 
+Abstract: Human-AI interaction depends on systems acting on user intent rather than explicit procedures, even when that intent is incomplete, evolving, or partially communicable. Literature organizing s...</description>
             </item>
             <item>
-                <title>From OpenAI to Open LLMs with Messages API on Hugging Face</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/from-openai-to-open-llms-with-messages-api-on-hugging-face-23764.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/from-openai-to-open-llms-with-messages-api-on-hugging-face-23764.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>REPRO: Reflective Evolutionary Prompt Optimizer for Automated LLM Red-Teaming</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/repro-reflective-evolutionary-prompt-optimizer-for-automated-llm--24309.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/repro-reflective-evolutionary-prompt-optimizer-for-automated-llm--24309.html</guid>
+                <description>arXiv:2610.15513v2 Announce Type: replace-cross 
+Abstract: Many automated red-teaming methods for large language models (LLMs) need gradient or log-probability access or per-model templates, or refine one prompt at a time. We present REPRO (Reflective Evolutionary Prompt Optimize...</description>
             </item>
             <item>
-                <title>Breaking: AMD Pervasive AI Developer Contest!</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-amd-pervasive-ai-developer-contest-23763.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-amd-pervasive-ai-developer-contest-23763.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>When LLM Decompilers Recompile More and Preserve Less</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/when-llm-decompilers-recompile-more-and-preserve-less-24307.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/when-llm-decompilers-recompile-more-and-preserve-less-24307.html</guid>
+                <description>arXiv:2609.05370v2 Announce Type: replace-cross 
+Abstract: Decompilation recovers high-level source from compiled machine code and serves as a foundation for security tasks such as vulnerability detection and malware analysis. Traditional decompilers like Ghidra and Hex-Rays expo...</description>
             </item>
             <item>
-                <title>Introducing the Open Ko-LLM Leaderboard: Leading the Korean LLM Evaluation Ecosystem</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-the-open-ko-llm-leaderboard-leading-the-korean-llm-ev-23760.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-the-open-ko-llm-leaderboard-leading-the-korean-llm-ev-23760.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>DiagChain: A Diagnostic Benchmark for Evaluating LLM Agents on Evidence-Grounded Attack Chain Reconstruction</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/diagchain-a-diagnostic-benchmark-for-evaluating-llm-agents-on-evi-24302.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/diagchain-a-diagnostic-benchmark-for-evaluating-llm-agents-on-evi-24302.html</guid>
+                <description>In a recent development, arXiv:2608.03591v2 Announce Type: replace-cross 
+Abstract: Large Language Model (LLM) agents offer a promising approach to attack chain reconstruction by retrieving and interpreting heterogeneous telemetry to infer ordered attacker actions. However, exist...</description>
             </item>
             <item>
-                <title>Latest Update: Welcome Gemma - Google’s upcoming open LLM</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-welcome-gemma-googles-upcoming-open-llm-23759.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-welcome-gemma-googles-upcoming-open-llm-23759.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Breaking: Beware of GeeksBearing Gifts: Building True EU Frontier AI Sovereignty</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-beware-of-geeksbearing-gifts-building-true-eu-frontier-a-24286.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-beware-of-geeksbearing-gifts-building-true-eu-frontier-a-24286.html</guid>
+                <description>Industry observers note that arXiv:2606.07536v2 Announce Type: replace-cross 
+Abstract: Frontier artificial intelligence is reshaping all aspects of society, from economic output or military capability to democratic institutions. The EU is entering this transformation from a posi...</description>
             </item>
             <item>
-                <title>Breaking: AI Watermarking 101: Tools and Techniques</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-ai-watermarking-101-tools-and-techniques-23755.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-ai-watermarking-101-tools-and-techniques-23755.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Evaluating LLM-Based Test Generation Under Atomic Code Changes</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/evaluating-llm-based-test-generation-under-atomic-code-changes-24277.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/evaluating-llm-based-test-generation-under-atomic-code-changes-24277.html</guid>
+                <description>arXiv:2603.23443v2 Announce Type: replace-cross 
+Abstract: Large Language Models (LLMs) are increasingly used for test generation. Prior evaluations ask whether a model can produce passing, high-coverage tests for a single code snapshot. In practice, code evolves through changes ...</description>
             </item>
             <item>
-                <title>Text-Generation Pipeline on Intel® Gaudi® 2 AI Accelerator</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/text-generation-pipeline-on-intel-gaudi-2-ai-accelerator-23752.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/text-generation-pipeline-on-intel-gaudi-2-ai-accelerator-23752.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/are-evaluation-outcomes-artifacts-of-design-choices-lessons-from--24263.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/are-evaluation-outcomes-artifacts-of-design-choices-lessons-from--24263.html</guid>
+                <description>arXiv:2612.15599v2 Announce Type: replace 
+Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evalua...</description>
             </item>
             <item>
-                <title>Industry News: Easily Train Models with H100 GPUs on NVIDIA DGX Cloud</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-easily-train-models-with-h100-gpus-on-nvidia-dgx-cl-23746.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-easily-train-models-with-h100-gpus-on-nvidia-dgx-cl-23746.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>From AI Advice to Audit Priority: Evaluating Whether Human Dissent Improves Model-Risk Queues</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/from-ai-advice-to-audit-priority-evaluating-whether-human-dissent-24262.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/from-ai-advice-to-audit-priority-evaluating-whether-human-dissent-24262.html</guid>
+                <description>arXiv:2612.12663v2 Announce Type: replace 
+Abstract: Human judgments formed after exposure to AI advice cannot serve as an independent reference standard for whether the AI is correct, yet human dissent from AI recommendations may still signal AI error. Under a fixed audit budget...</description>
             </item>
             <item>
-                <title>Tech Report: 4M Models Scanned: Protect AI + Hugging Face 6 Months In</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-4m-models-scanned-protect-ai-hugging-face-6-months-in-23737.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-4m-models-scanned-protect-ai-hugging-face-6-months-in-23737.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>ResearchWorld: Evaluating and Improving AI Research Agents</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/researchworld-evaluating-and-improving-ai-research-agents-24259.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/researchworld-evaluating-and-improving-ai-research-agents-24259.html</guid>
+                <description>arXiv:2612.09905v3 Announce Type: replace 
+Abstract: Coding agents increasingly automate research, yet current systems bind them into fixed pipelines, leaving open how to evaluate or improve individual steps. We propose RESEARCHWORLD, an environment that models each study as a pe...</description>
             </item>
             <item>
-                <title>Prefill and Decode for Concurrent Requests - Optimizing LLM Performance</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/prefill-and-decode-for-concurrent-requests-optimizing-llm-perform-23732.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/prefill-and-decode-for-concurrent-requests-optimizing-llm-perform-23732.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Tech Report: USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-usc-aihub-design-and-empirical-characterization-of-sh-24255.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-usc-aihub-design-and-empirical-characterization-of-sh-24255.html</guid>
+                <description>arXiv:2612.06141v3 Announce Type: replace 
+Abstract: Universities face growing demand for generative AI while managing constraints in GPU capacity, service governance, and model integration. We present USC AIHub, a university-hosted generative AI service integrating Open WebUI, L...</description>
             </item>
             <item>
-                <title>Microsoft and Hugging Face expand collaboration</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/microsoft-and-hugging-face-expand-collaboration-23718.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/microsoft-and-hugging-face-expand-collaboration-23718.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>MAS4BE: An LLM-Driven Multi-Agent Sandbox for B2B Ecosystem Simulation</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/mas4be-an-llm-driven-multi-agent-sandbox-for-b2b-ecosystem-simula-24253.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/mas4be-an-llm-driven-multi-agent-sandbox-for-b2b-ecosystem-simula-24253.html</guid>
+                <description>Recent findings suggest that arXiv:2611.36894v2 Announce Type: replace 
+Abstract: B2B e-commerce platforms sell services such as paid memberships and advertising to large merchant populations, making the allocation of limited sales resources a central planning problem. Existing a...</description>
             </item>
             <item>
-                <title>Industry News: Dell Enterprise Hub is all you need to build AI on premises</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-dell-enterprise-hub-is-all-you-need-to-build-ai-on--23712.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-dell-enterprise-hub-is-all-you-need-to-build-ai-on--23712.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Industry News: Behavioral Assurance for Socially Deployed AI Agents</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-behavioral-assurance-for-socially-deployed-ai-agent-24251.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-behavioral-assurance-for-socially-deployed-ai-agent-24251.html</guid>
+                <description>arXiv:2611.19564v2 Announce Type: replace 
+Abstract: AI agents are increasingly deployed in socially consequential settings, yet existing evaluations provide limited assurance that they behave consistently with their intended characteristics across diverse interactions. We introd...</description>
             </item>
             <item>
-                <title>Industry News: Real-Time AI Sound Generation on Arm: A Personal Tool for Creative Freedom</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-real-time-ai-sound-generation-on-arm-a-personal-too-23706.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-real-time-ai-sound-generation-on-arm-a-personal-too-23706.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>InfraDev: Can Coding Agents Develop AI Infrastructure, and How Can We Tell?</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/infradev-can-coding-agents-develop-ai-infrastructure-and-how-can--24247.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/infradev-can-coding-agents-develop-ai-infrastructure-and-how-can--24247.html</guid>
+                <description>arXiv:2610.36589v2 Announce Type: replace 
+Abstract: Coding agents are beginning to develop the production-grade AI infrastructure that trains and serves large models, yet existing benchmarks cover only single kernels or single-GPU tasks, and grade with tests and prompts that mis...</description>
             </item>
 </channel>
 </rss>

@@ -4,8 +4,34 @@
     <title>Portal Berita - Gadgets</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for Gadgets.</description>
-    <lastBuildDate>Sun, 13 Dec 2026 20:51:29 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:12:18 -0000</lastBuildDate>
     
+            <item>
+                <title>Faster Stable Diffusion with Core ML on iPhone, iPad, and Mac</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-24037.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-24037.html</guid>
+                <description>Industry observers note that WWDC’23 (Apple Worldwide Developers Conference) was held last week. A lot of the news focused on the Vision Pro announcement during the keynote, but there’s much more to it. Like every year, WWDC week is packed with more than 200 technical sessions th...</description>
+            </item>
+            <item>
+                <title>Beyond Detection: How Reliable Are LLMs in Android Malware Analysis?</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/beyond-detection-how-reliable-are-llms-in-android-malware-analysi-24024.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/beyond-detection-how-reliable-are-llms-in-android-malware-analysi-24024.html</guid>
+                <description>arXiv:2612.17683v1 Announce Type: cross 
+Abstract: Large Language Models (LLMs) have demonstrated strong capabilities in code analysis and understanding, yet their reliability across different Android malware analysis tasks remains insufficiently understood. To investigate this s...</description>
+            </item>
+            <item>
+                <title>Tech Report: An End-to-End "Perception-Decision" UAV Penetration Strategy Network Based on a Depth Camera</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-an-end-to-end-perception-decision-uav-penetration-str-23977.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-an-end-to-end-perception-decision-uav-penetration-str-23977.html</guid>
+                <description>arXiv:2612.17379v1 Announce Type: cross 
+Abstract: With the advancement of Unmanned Aerial Vehicle (UAV) intelligence and the maturation of neural network technology, deep learning-based "perception-decision" methods have become a key technological focus. Current research often r...</description>
+            </item>
+            <item>
+                <title>Releasing Swift Transformers: Run On-Device LLMs in Apple Devices</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-23957.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-23957.html</guid>
+                <description>In a recent development, I have a lot of respect for iOS/Mac developers. I started writing apps for iPhones in 2007, when not even APIs or documentation existed. The latest devices adopted some unfamiliar decisions in the constraint space, with a combination of power, screen real...</description>
+            </item>
             <item>
                 <title>Introducing AnyLanguageModel: One API for Local and Remote LLMs on Apple Platforms</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-23621.html</link>
@@ -33,18 +59,6 @@ but weren't always sure how to get...</description>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-introducing-anyspeechrecognizer-and-anydecisionmodel--22990.html</link>
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-introducing-anyspeechrecognizer-and-anydecisionmodel--22990.html</guid>
                 <description>Language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. Recent findings suggest that say a customer calls your support line. First, you want to know what they stated (speech recognition). Then,...</description>
-            </item>
-            <item>
-                <title>Faster Stable Diffusion with Core ML on iPhone, iPad, and Mac</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-22690.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-22690.html</guid>
-                <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>Releasing Swift Transformers: Run On-Device LLMs in Apple Devices</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-22664.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-22664.html</guid>
-                <description>Content not available. → Read original article...</description>
             </item>
 </channel>
 </rss>
