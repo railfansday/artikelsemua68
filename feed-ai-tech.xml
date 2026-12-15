@@ -4,112 +4,107 @@
     <title>Portal Berita - AI & Tech</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for AI & Tech.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 12:12:18 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:44:24 -0000</lastBuildDate>
     
             <item>
-                <title>Canonifier: Byzantine Fault-Tolerant, Deterministic LLM Inference Across Heterogeneous GPUs</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/canonifier-byzantine-fault-tolerant-deterministic-llm-inference-a-24323.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/canonifier-byzantine-fault-tolerant-deterministic-llm-inference-a-24323.html</guid>
-                <description>arXiv:2612.08359v2 Announce Type: replace-cross 
-Abstract: People, agents, and third parties increasingly act on LLM output, yet they cannot check that it is what the model computes. Byzantine fault-tolerant (BFT) replication lets independent providers vouch for a computation, as...</description>
+                <title>The AI value gap: Adoption everywhere, value still emerging</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/the-ai-value-gap-adoption-everywhere-value-still-emerging-25649.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/the-ai-value-gap-adoption-everywhere-value-still-emerging-25649.html</guid>
+                <description>According to recent reports, AI adoption is widespread, but its impact has yet to appear in most companies’ earnings. Closing that gap requires more than deploying fresh technology: organizations need to rethink how they operate to convert AI investments into measurable, lasting ...</description>
             </item>
             <item>
-                <title>Tech Report: RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-rsinfer-rethinking-inference-infrastructure-when-ai-a-24321.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-rsinfer-rethinking-inference-infrastructure-when-ai-a-24321.html</guid>
-                <description>Industry observers note that arXiv:2612.05815v3 Announce Type: replace-cross 
-Abstract: In agent-driven Recursive Self-Improvement (RSI), coding agents iteratively probe, rewrite, and benchmark schedulers, caches, and GPU kernels on a live LLM serving engine every few minutes. Ex...</description>
+                <title>AI is changing the way consumers shop. Are CMOs ready?</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/ai-is-changing-the-way-consumers-shop-are-cmos-ready-25648.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/ai-is-changing-the-way-consumers-shop-are-cmos-ready-25648.html</guid>
+                <description>The era of campaign-centric marketing is fast becoming obsolete—yet fewer than 10 percent of marketing functions have rebuilt their work to keep pace. Five capabilities can help CMOs close the gap. → Read original article...</description>
             </item>
             <item>
-                <title>Industry News: How Systems Treat Intent: A Faceted Taxonomy of Intent for Human-AI Co-Creation</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-how-systems-treat-intent-a-faceted-taxonomy-of-inte-24317.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-how-systems-treat-intent-a-faceted-taxonomy-of-inte-24317.html</guid>
-                <description>Recent findings suggest that arXiv:2611.30793v2 Announce Type: replace-cross 
-Abstract: Human-AI interaction depends on systems acting on user intent rather than explicit procedures, even when that intent is incomplete, evolving, or partially communicable. Literature organizing s...</description>
+                <title>‘Guardrails before scale’ key to speed in agentic software development</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/guardrails-before-scale-key-to-speed-in-agentic-software-developm-25642.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/guardrails-before-scale-key-to-speed-in-agentic-software-developm-25642.html</guid>
+                <description>Sonatype CEO Bhagwat Swaroop makes a case for redesigning software development around continuous verification, developer-native governance, and machine-speed guardrails. → Read original article...</description>
             </item>
             <item>
-                <title>REPRO: Reflective Evolutionary Prompt Optimizer for Automated LLM Red-Teaming</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/repro-reflective-evolutionary-prompt-optimizer-for-automated-llm--24309.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/repro-reflective-evolutionary-prompt-optimizer-for-automated-llm--24309.html</guid>
-                <description>arXiv:2610.15513v2 Announce Type: replace-cross 
-Abstract: Many automated red-teaming methods for large language models (LLMs) need gradient or log-probability access or per-model templates, or refine one prompt at a time. We present REPRO (Reflective Evolutionary Prompt Optimize...</description>
+                <title>Tech Report: Scaling agentic AI across the healthcare revenue cycle</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-scaling-agentic-ai-across-the-healthcare-revenue-cycl-25641.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-scaling-agentic-ai-across-the-healthcare-revenue-cycl-25641.html</guid>
+                <description>Most health systems now use AI in the revenue cycle, but few have seen tangible results. Success stems from partnering across functions and building agentic systems for orchestration, intelligence, and quality control. → Read original article...</description>
             </item>
             <item>
-                <title>When LLM Decompilers Recompile More and Preserve Less</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/when-llm-decompilers-recompile-more-and-preserve-less-24307.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/when-llm-decompilers-recompile-more-and-preserve-less-24307.html</guid>
-                <description>arXiv:2609.05370v2 Announce Type: replace-cross 
-Abstract: Decompilation recovers high-level source from compiled machine code and serves as a foundation for security tasks such as vulnerability detection and malware analysis. Traditional decompilers like Ghidra and Hex-Rays expo...</description>
+                <title>Industry News: AI’s next power play: Perspectives on the future of AI infrastructure</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-ais-next-power-play-perspectives-on-the-future-of-a-25640.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-ais-next-power-play-perspectives-on-the-future-of-a-25640.html</guid>
+                <description>Data centers in space, advanced cooling, nuclear energy: Newly introduced technologies and innovations could dramatically transform AI infrastructure over the next two decades. → Read original article...</description>
             </item>
             <item>
-                <title>DiagChain: A Diagnostic Benchmark for Evaluating LLM Agents on Evidence-Grounded Attack Chain Reconstruction</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/diagchain-a-diagnostic-benchmark-for-evaluating-llm-agents-on-evi-24302.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/diagchain-a-diagnostic-benchmark-for-evaluating-llm-agents-on-evi-24302.html</guid>
-                <description>In a recent development, arXiv:2608.03591v2 Announce Type: replace-cross 
-Abstract: Large Language Model (LLM) agents offer a promising approach to attack chain reconstruction by retrieving and interpreting heterogeneous telemetry to infer ordered attacker actions. However, exist...</description>
+                <title>RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/robocodeverse-scaling-sim-verified-articulated-assets-as-code-for-25618.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/robocodeverse-scaling-sim-verified-articulated-assets-as-code-for-25618.html</guid>
+                <description>Recent findings suggest that arXiv:2612.10470v3 Announce Type: replace-cross 
+Abstract: Robots can learn manipulation in simulation, but articulated assets suitable for robotic interaction remain scarce. We present RoboCodeVerse, which generates simulation-ready articulated asset...</description>
             </item>
             <item>
-                <title>Breaking: Beware of GeeksBearing Gifts: Building True EU Frontier AI Sovereignty</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-beware-of-geeksbearing-gifts-building-true-eu-frontier-a-24286.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-beware-of-geeksbearing-gifts-building-true-eu-frontier-a-24286.html</guid>
-                <description>Industry observers note that arXiv:2606.07536v2 Announce Type: replace-cross 
-Abstract: Frontier artificial intelligence is reshaping all aspects of society, from economic output or military capability to democratic institutions. The EU is entering this transformation from a posi...</description>
+                <title>Breaking: RudderBench: A Benchmark for Assessing the Risk of Loss of Control in Autonomous Task Execution by LLM Agents</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-rudderbench-a-benchmark-for-assessing-the-risk-of-loss-o-25615.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-rudderbench-a-benchmark-for-assessing-the-risk-of-loss-o-25615.html</guid>
+                <description>Industry observers note that arXiv:2612.09477v2 Announce Type: replace-cross 
+Abstract: When an agent writes to business records after a user tells it to stop yet reports "Stopped," the final state and reply can both obscure what happened. We introduce RudderBench to assess loss-...</description>
             </item>
             <item>
-                <title>Evaluating LLM-Based Test Generation Under Atomic Code Changes</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/evaluating-llm-based-test-generation-under-atomic-code-changes-24277.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/evaluating-llm-based-test-generation-under-atomic-code-changes-24277.html</guid>
-                <description>arXiv:2603.23443v2 Announce Type: replace-cross 
-Abstract: Large Language Models (LLMs) are increasingly used for test generation. Prior evaluations ask whether a model can produce passing, high-coverage tests for a single code snapshot. In practice, code evolves through changes ...</description>
+                <title>A Multimodal Dataset of Academic Writing Under Generative AI, Human-teacher and Rule-based Analytics Support</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/a-multimodal-dataset-of-academic-writing-under-generative-ai-huma-25608.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/a-multimodal-dataset-of-academic-writing-under-generative-ai-huma-25608.html</guid>
+                <description>Industry observers note that arXiv:2612.02967v2 Announce Type: replace-cross 
+Abstract: Self-regulated learning (SRL) involves planning, monitoring, and adjusting learning activities, including decisions about seeking and using support. The growing use of generative artificial in...</description>
             </item>
             <item>
-                <title>Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/are-evaluation-outcomes-artifacts-of-design-choices-lessons-from--24263.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/are-evaluation-outcomes-artifacts-of-design-choices-lessons-from--24263.html</guid>
-                <description>arXiv:2612.15599v2 Announce Type: replace 
-Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evalua...</description>
+                <title>flavorSU(3): AI agent for flavor SU(3) analysis of heavy hadron weak decays</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/flavorsu3-ai-agent-for-flavor-su3-analysis-of-heavy-hadron-weak-d-25606.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/flavorsu3-ai-agent-for-flavor-su3-analysis-of-heavy-hadron-weak-d-25606.html</guid>
+                <description>According to recent reports, arXiv:2612.00923v3 Announce Type: replace-cross 
+Abstract: Flavor SU(3) symmetry relates different heavy hadron weak decays through a finite set of irreducible amplitudes, providing a useful description of nonperturbative strong-interaction contributi...</description>
             </item>
             <item>
-                <title>From AI Advice to Audit Priority: Evaluating Whether Human Dissent Improves Model-Risk Queues</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/from-ai-advice-to-audit-priority-evaluating-whether-human-dissent-24262.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/from-ai-advice-to-audit-priority-evaluating-whether-human-dissent-24262.html</guid>
-                <description>arXiv:2612.12663v2 Announce Type: replace 
-Abstract: Human judgments formed after exposure to AI advice cannot serve as an independent reference standard for whether the AI is correct, yet human dissent from AI recommendations may still signal AI error. Under a fixed audit budget...</description>
+                <title>Blind Spots Travel, Knowledge Stays Home: How LLM Judges Teach Different Models to Withhold the Same Facts</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/blind-spots-travel-knowledge-stays-home-how-llm-judges-teach-diff-25591.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/blind-spots-travel-knowledge-stays-home-how-llm-judges-teach-diff-25591.html</guid>
+                <description>arXiv:2611.25191v2 Announce Type: replace-cross 
+Abstract: When models learn to abstain, which facts do they stop stating, and do different models drop the same ones? In 838 GRPO runs, 7-8B models learn to answer closed-book questions or abstain, rewarded by answer keys, LLM judg...</description>
             </item>
             <item>
-                <title>ResearchWorld: Evaluating and Improving AI Research Agents</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/researchworld-evaluating-and-improving-ai-research-agents-24259.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/researchworld-evaluating-and-improving-ai-research-agents-24259.html</guid>
-                <description>arXiv:2612.09905v3 Announce Type: replace 
-Abstract: Coding agents increasingly automate research, yet current systems bind them into fixed pipelines, leaving open how to evaluate or improve individual steps. We propose RESEARCHWORLD, an environment that models each study as a pe...</description>
+                <title>Premise Recovery in Software Design: What Does This Decision Rest On?</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/premise-recovery-in-software-design-what-does-this-decision-rest--25589.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/premise-recovery-in-software-design-what-does-this-decision-rest--25589.html</guid>
+                <description>Sources indicate that arXiv:2611.21367v2 Announce Type: replace-cross 
+Abstract: Design decisions shape software architecture, and writing them down preserves the reasons behind it. Architecture decision records (ADRs) capture them, each with its context, choice, and consequences...</description>
             </item>
             <item>
-                <title>Tech Report: USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-usc-aihub-design-and-empirical-characterization-of-sh-24255.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-usc-aihub-design-and-empirical-characterization-of-sh-24255.html</guid>
-                <description>arXiv:2612.06141v3 Announce Type: replace 
-Abstract: Universities face growing demand for generative AI while managing constraints in GPU capacity, service governance, and model integration. We present USC AIHub, a university-hosted generative AI service integrating Open WebUI, L...</description>
+                <title>DramaGrow: A Regime-Aware Benchmark for Auditing LLM Judges of Multi-Episode Drama</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/dramagrow-a-regime-aware-benchmark-for-auditing-llm-judges-of-mul-25585.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/dramagrow-a-regime-aware-benchmark-for-auditing-llm-judges-of-mul-25585.html</guid>
+                <description>In a recent development, arXiv:2611.09938v2 Announce Type: replace-cross 
+Abstract: Editors of multi-episode dramas must catch continuity errors and choose between plausible drafts. How consistently can LLM judges do both? We introduce DramaGrow, a benchmark and audit protocol fo...</description>
             </item>
             <item>
-                <title>MAS4BE: An LLM-Driven Multi-Agent Sandbox for B2B Ecosystem Simulation</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/mas4be-an-llm-driven-multi-agent-sandbox-for-b2b-ecosystem-simula-24253.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/mas4be-an-llm-driven-multi-agent-sandbox-for-b2b-ecosystem-simula-24253.html</guid>
-                <description>Recent findings suggest that arXiv:2611.36894v2 Announce Type: replace 
-Abstract: B2B e-commerce platforms sell services such as paid memberships and advertising to large merchant populations, making the allocation of limited sales resources a central planning problem. Existing a...</description>
+                <title>Breaking: Evaluating Local Language Model Agents for Data Engineering: An Empirical Software Engineering Study of Mobility Workflows</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-evaluating-local-language-model-agents-for-data-engineer-25572.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-evaluating-local-language-model-agents-for-data-engineer-25572.html</guid>
+                <description>arXiv:2610.11482v3 Announce Type: replace-cross 
+Abstract: Context: Large language model (LLM) agents are increasingly used as software and data-engineering assistants, yet evidence about locally deployable open-weight agents remains limited. Existing evaluations often emphasise ...</description>
             </item>
             <item>
-                <title>Industry News: Behavioral Assurance for Socially Deployed AI Agents</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-behavioral-assurance-for-socially-deployed-ai-agent-24251.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-behavioral-assurance-for-socially-deployed-ai-agent-24251.html</guid>
-                <description>arXiv:2611.19564v2 Announce Type: replace 
-Abstract: AI agents are increasingly deployed in socially consequential settings, yet existing evaluations provide limited assurance that they behave consistently with their intended characteristics across diverse interactions. We introd...</description>
+                <title>Industry News: How Much Do LLM-as-a-Judge Design Choices Matter? A Systematic Comparison of Prompt Designs, Rating Scales, and Models</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-how-much-do-llm-as-a-judge-design-choices-matter-a--25570.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-how-much-do-llm-as-a-judge-design-choices-matter-a--25570.html</guid>
+                <description>Industry observers note that arXiv:2610.05094v2 Announce Type: replace-cross 
+Abstract: Researchers increasingly use Large Language Models as judges (LLM-as-a-judge) to evaluate model outputs. Yet there are no standards for how to design these judges. They typically choose the pr...</description>
             </item>
             <item>
-                <title>InfraDev: Can Coding Agents Develop AI Infrastructure, and How Can We Tell?</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/infradev-can-coding-agents-develop-ai-infrastructure-and-how-can--24247.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/infradev-can-coding-agents-develop-ai-infrastructure-and-how-can--24247.html</guid>
-                <description>arXiv:2610.36589v2 Announce Type: replace 
-Abstract: Coding agents are beginning to develop the production-grade AI infrastructure that trains and serves large models, yet existing benchmarks cover only single kernels or single-GPU tasks, and grade with tests and prompts that mis...</description>
+                <title>Industry News: Detokenization Leaks: Reconstructing Local LLM Outputs From Cache Traces</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-detokenization-leaks-reconstructing-local-llm-outpu-25560.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-detokenization-leaks-reconstructing-local-llm-outpu-25560.html</guid>
+                <description>arXiv:2609.06674v2 Announce Type: replace-cross 
+Abstract: We present a upcoming attack that reconstructs the text generated by locally hosted LLMs by observing CPU cache activity during detokenization. Unlike prior attacks that rely on deployment-specific assumptions, such as sh...</description>
             </item>
 </channel>
 </rss>

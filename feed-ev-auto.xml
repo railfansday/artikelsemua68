@@ -4,8 +4,93 @@
     <title>Portal Berita - EV & Auto</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for EV & Auto.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 12:12:18 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:44:24 -0000</lastBuildDate>
     
+            <item>
+                <title>IRadiDINO: Radiometric Variation-Aware Domain Generalization for Aerial Thermal Infrared Vehicle Detection</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/iradidino-radiometric-variation-aware-domain-generalization-for-a-25600.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/iradidino-radiometric-variation-aware-domain-generalization-for-a-25600.html</guid>
+                <description>Industry observers note that arXiv:2611.37092v2 Announce Type: replace-cross 
+Abstract: Cross-dataset UAV-borne thermal infrared vehicle detection suffers from radiometric shifts and complex background interference, which alter vehicle responses and create false local features, d...</description>
+            </item>
+            <item>
+                <title>OneDayAgent: Towards a Long-Horizon Harness for Autonomous Agents</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/onedayagent-towards-a-long-horizon-harness-for-autonomous-agents-25544.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/onedayagent-towards-a-long-horizon-harness-for-autonomous-agents-25544.html</guid>
+                <description>In a recent development, arXiv:2608.05013v2 Announce Type: replace-cross 
+Abstract: LLM agents are increasingly applied to open-ended everyday requests that span work, study, and life. These tasks are long-horizon, cross-environment, and multimodal, forcing the agent to preserve ...</description>
+            </item>
+            <item>
+                <title>The Autonomous Research Compiler for Physics-Verified Device Design</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/the-autonomous-research-compiler-for-physics-verified-device-desi-25448.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/the-autonomous-research-compiler-for-physics-verified-device-desi-25448.html</guid>
+                <description>arXiv:2612.08604v2 Announce Type: replace 
+Abstract: The Autonomous Research Compiler (ARC) compiles 1,388,735 full-text scientific papers into 5,550,692 typed device graphs and runs a physics-verified closed research loop over them. Functional devices such as field-effect sensor...</description>
+            </item>
+            <item>
+                <title>Latest Update: A Hyper-Metaheuristic for Vehicle Routing Problem with Drones</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-a-hyper-metaheuristic-for-vehicle-routing-problem-w-24957.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-a-hyper-metaheuristic-for-vehicle-routing-problem-w-24957.html</guid>
+                <description>arXiv:2612.19939v1 Announce Type: cross 
+Abstract: Vehicle Routing Problems with Drones (VRP-D) optimize routing plans for both trucks and drones in a synchronized manner, creating a strongly coupled decision space that is difficult to perform more efficient searches at practical...</description>
+            </item>
+            <item>
+                <title>From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/from-zero-to-evolved-autonomous-model-development-for-self-improv-24799.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/from-zero-to-evolved-autonomous-model-development-for-self-improv-24799.html</guid>
+                <description>arXiv:2612.22933v1 Announce Type: latest 
+Abstract: Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-improving multi-agent system...</description>
+            </item>
+            <item>
+                <title>Industry News: SOLID: Slot-Oriented Learning with Instance Denoising for Vehicle Routing Problems</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-solid-slot-oriented-learning-with-instance-denoisin-24784.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-solid-slot-oriented-learning-with-instance-denoisin-24784.html</guid>
+                <description>Recent findings suggest that arXiv:2612.22716v1 Announce Type: latest 
+Abstract: Vehicle Routing Problems (VRPs) arise across many real-world constraint combinations. Recent neural combinatorial optimization approaches perform well on individual variants but often fail to general...</description>
+            </item>
+            <item>
+                <title>Industry News: A file-level catalog of cells and test conditions for leakage-aware machine learning on public battery data</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-a-file-level-catalog-of-cells-and-test-conditions-f-24781.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-a-file-level-catalog-of-cells-and-test-conditions-f-24781.html</guid>
+                <description>Industry observers note that arXiv:2612.22685v1 Announce Type: new 
+Abstract: Battery machine learning models learn from public data in which experiments often test several cells under one condition. Such cells form a condition group, and we call them twins. When twins fall on bo...</description>
+            </item>
+            <item>
+                <title>LatentJoin: Subspace RoPE-Phase Repair and Spectral Anomaly Governance for Fork-Join KV Reuse in Autonomous Network Agent Systems</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/latentjoin-subspace-rope-phase-repair-and-spectral-anomaly-govern-24663.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/latentjoin-subspace-rope-phase-repair-and-spectral-anomaly-govern-24663.html</guid>
+                <description>In a recent development, arXiv:2612.21308v1 Announce Type: newly introduced 
+Abstract: Autonomous network and distributed-systems operations increasingly rely on fork-join multi-agent Large Language Model (LLM) workflows: parallel worker agents start from one shared incident prom...</description>
+            </item>
+            <item>
+                <title>QuorumGuard: Architecture, Verification, and Governance for Asynchronous Multi-Agent Consensus in Autonomous Systems</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/quorumguard-architecture-verification-and-governance-for-asynchro-24660.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/quorumguard-architecture-verification-and-governance-for-asynchro-24660.html</guid>
+                <description>Recent findings suggest that arXiv:2612.21296v1 Announce Type: latest 
+Abstract: Autonomous network and distributed systems increasingly orchestrate multi-stage Large Language Model (LLM) agent committees for incident diagnosis, telemetry auditing, and code verification. Waiting ...</description>
+            </item>
+            <item>
+                <title>Autonomous Self-Optimization of a Variable-Loop Transformer</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/autonomous-self-optimization-of-a-variable-loop-transformer-24584.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/autonomous-self-optimization-of-a-variable-loop-transformer-24584.html</guid>
+                <description>arXiv:2612.19950v1 Announce Type: new 
+Abstract: A variable-loop transformer can run its shared middle layers more or fewer times on the same weights, trading compute for quality at inference. We ask whether such a model can use that dial on itself: spend idle compute at high dep...</description>
+            </item>
+            <item>
+                <title>The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/the-safety-tax-squeeze-autonomous-post-training-agents-pass-safet-24570.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/the-safety-tax-squeeze-autonomous-post-training-agents-pass-safet-24570.html</guid>
+                <description>arXiv:2612.19734v1 Announce Type: newly introduced 
+Abstract: R&amp;D agents now run post-training end to end, selecting checkpoints against harm-refusal and benign-compliance release gates. We ask whether passing these gates preserves robustness to attacks the gates do not measure. ...</description>
+            </item>
+            <item>
+                <title>Schneider Electric Oracle Java SE and OpenJDK</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-oracle-java-se-and-openjdk-24395.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-oracle-java-se-and-openjdk-24395.html</guid>
+                <description>View CSAF
+Summary
+Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across diff...</description>
+            </item>
             <item>
                 <title>Industry News: DILITHIUM: Deep Learning with Limited Supervision for the Segmentation of Vessels in High-Resolution 7 Tesla Magnetic Resonance Angiography Using Unsupervised and Weakly Supervised Learning</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-dilithium-deep-learning-with-limited-supervision-fo-24203.html</link>
@@ -19,14 +104,6 @@ Abstract: Deep learning segments cerebral vessels in 7 Tesla (7T) Time-of-Flight
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/rsi-compass-an-extensible-framework-for-evaluating-autonomous-res-23945.html</guid>
                 <description>Industry observers note that arXiv:2612.18769v1 Announce Type: upcoming 
 Abstract: Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open...</description>
-            </item>
-            <item>
-                <title>Schneider Electric Oracle Java SE and OpenJDK</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-oracle-java-se-and-openjdk-22848.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-oracle-java-se-and-openjdk-22848.html</guid>
-                <description>In a recent development, view CSAF
-Summary
-Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applic...</description>
             </item>
 </channel>
 </rss>
