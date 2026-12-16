@@ -4,97 +4,112 @@
     <title>Portal Berita - AI & Tech</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for AI & Tech.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 08:27:32 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:45:25 -0000</lastBuildDate>
     
             <item>
-                <title>Tech Report: Fixing the AI bottleneck: Get more value from the compute you already have</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-fixing-the-ai-bottleneck-get-more-value-from-the-comp-26464.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-fixing-the-ai-bottleneck-get-more-value-from-the-comp-26464.html</guid>
-                <description>Smarter allocation of compute could be worth $68 billion of additional economic value. → Read original article...</description>
+                <title>Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/uni-mapx-metric-point-clouds-as-shared-state-for-robot-use-agents-27285.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/uni-mapx-metric-point-clouds-as-shared-state-for-robot-use-agents-27285.html</guid>
+                <description>Sources indicate that arXiv:2612.22483v2 Announce Type: replace-cross 
+Abstract: Language models can now operate robots: they look through the robot's cameras, write control code, and read back what happened. Yet manipulation is metric. A plug meets its socket within millimetres,...</description>
             </item>
             <item>
-                <title>Bridging the AI value gap</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/bridging-the-ai-value-gap-26459.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/bridging-the-ai-value-gap-26459.html</guid>
-                <description>Sources indicate that capturing value from AI isn’t a technology problem—it’s an organizational one. Business leaders need to move away from scattered experiments to a full redesign of their operating model. → Read original article...</description>
+                <title>Deletion Tuning for JEPA World Models: Subtractive Adaptation for Robot Control</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/deletion-tuning-for-jepa-world-models-subtractive-adaptation-for--27280.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/deletion-tuning-for-jepa-world-models-subtractive-adaptation-for--27280.html</guid>
+                <description>In a recent development, arXiv:2612.20225v2 Announce Type: replace-cross 
+Abstract: Generalist pretrained robot world models may fail zero-shot when deployed under new camera viewpoints, lighting conditions, or visual settings. Existing remedies are largely additive, with Full Fi...</description>
             </item>
             <item>
-                <title>Fit for the race: The anatomy of an AI-native organization</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/fit-for-the-race-the-anatomy-of-an-ai-native-organization-26456.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/fit-for-the-race-the-anatomy-of-an-ai-native-organization-26456.html</guid>
-                <description>The structure of AI-native companies provides established organizations with valuable insights as they rethink their operating models for an agentic future. → Read original article...</description>
+                <title>Latest Update: SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-srguard-step-by-step-reasoning-guard-against-indire-27266.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-srguard-step-by-step-reasoning-guard-against-indire-27266.html</guid>
+                <description>Recent findings suggest that arXiv:2612.12436v2 Announce Type: replace-cross 
+Abstract: Indirect prompt injection (IPI) embeds malicious instructions in tool responses and induces large language model (LLM) agents to problem unauthorized tool calls. Existing defenses either leave...</description>
             </item>
             <item>
-                <title>Where physical and digital AI meet: A talk with Trimble CEO Rob Painter</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/where-physical-and-digital-ai-meet-a-talk-with-trimble-ceo-rob-pa-26450.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/where-physical-and-digital-ai-meet-a-talk-with-trimble-ceo-rob-pa-26450.html</guid>
-                <description>The leader reflects on his organization’s evolution from GPS pioneer to construction technology leader and on how AI could transform the way the built world is designed and constructed. → Read original article...</description>
+                <title>Latest Update: Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-ontology-rag-zero-llm-index-subject-document-ontolo-27259.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-ontology-rag-zero-llm-index-subject-document-ontolo-27259.html</guid>
+                <description>arXiv:2612.05414v2 Announce Type: replace-cross 
+Abstract: Multi-hop retrieval-augmented generation confronts a sharp cost-accuracy dilemma: flat retrieval misses cross-document bridges, OpenIE Graph-RAG invokes tens of thousands of indexing LLM calls, parent-boosted containment ...</description>
             </item>
             <item>
-                <title>Putting AI to work when disaster strikes</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/putting-ai-to-work-when-disaster-strikes-26449.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/putting-ai-to-work-when-disaster-strikes-26449.html</guid>
-                <description>McKinsey helped found Data Insights for Social and Humanitarian Action (DISHA), a UN Global Pulse-led initiative that brings together humanitarian organizations, technology companies, data providers, and funders. The coalition is turning advances in AI and data into tools that ca...</description>
+                <title>Tech Report: When Evaluators of AI Agents Disagree: An Empirical Study of Native Scoring, LLM Judges, and Commit-Boundary Checks on tau2-bench</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-when-evaluators-of-ai-agents-disagree-an-empirical-st-27241.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-when-evaluators-of-ai-agents-disagree-an-empirical-st-27241.html</guid>
+                <description>Sources indicate that arXiv:2611.14581v2 Announce Type: replace-cross 
+Abstract: Agentic workflows, in which a large language model (LLM) calls tools to read and write data, are evaluated in two ways. Benchmarks compare the final state against a gold answer. Deployed services usu...</description>
             </item>
             <item>
-                <title>Breaking: The next phase of AI infrastructure</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-the-next-phase-of-ai-infrastructure-26445.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-the-next-phase-of-ai-infrastructure-26445.html</guid>
-                <description>Vertiv CEO Giordano Albertazzi on why integration, efficiency, scale, and speed will define the decade ahead for data centers. → Read original article...</description>
+                <title>Controlled Knowledge Engineering for Taxonomy Induction with Tool-Grounded LLM Agents and Runtime-Adaptive Policies</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/controlled-knowledge-engineering-for-taxonomy-induction-with-tool-27239.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/controlled-knowledge-engineering-for-taxonomy-induction-with-tool-27239.html</guid>
+                <description>arXiv:2611.13966v2 Announce Type: replace-cross 
+Abstract: Taxonomies are structured knowledge representations that support semantic search, recommendation, product catalog organization, and retrieval-augmented generation. Their automated construction from a fixed set of candidat...</description>
             </item>
             <item>
-                <title>Why OpenAI’s chief economist is bullish on humans</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/why-openais-chief-economist-is-bullish-on-humans-26442.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/why-openais-chief-economist-is-bullish-on-humans-26442.html</guid>
-                <description>Ronnie Chatterji explains why some AI projects succeed and others fail—and why human judgment is vital to converting AI investment into growth. → Read original article...</description>
+                <title>Breaking: PegasusAI Studio: Legible Cyberinfrastructure for AI-Assisted Scientific Workflows</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-pegasusai-studio-legible-cyberinfrastructure-for-ai-assi-27237.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-pegasusai-studio-legible-cyberinfrastructure-for-ai-assi-27237.html</guid>
+                <description>It has been revealed that arXiv:2611.13309v2 Announce Type: replace-cross 
+Abstract: AI coding agents can now construct scientific workflows, but operating them on shared cyberinfrastructure (CI) raises problems that code generation does not solve. Agents need current knowledge o...</description>
             </item>
             <item>
-                <title>The future of marketing: Unlocking enterprise growth with AI</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/the-future-of-marketing-unlocking-enterprise-growth-with-ai-26441.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/the-future-of-marketing-unlocking-enterprise-growth-with-ai-26441.html</guid>
-                <description>CEOs expect measurable growth from marketing. CMOs can reinvent marketing using agentic AI as a true engine of growth, but success requires redesigning the organization, not just adopting the tools. → Read original article...</description>
+                <title>Evaluating Confidence Scores for LLM Entity Extraction from Cyber Threat Reports</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/evaluating-confidence-scores-for-llm-entity-extraction-from-cyber-27229.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/evaluating-confidence-scores-for-llm-entity-extraction-from-cyber-27229.html</guid>
+                <description>Industry observers note that arXiv:2610.20417v2 Announce Type: replace-cross 
+Abstract: Analysts reviewing a vulnerability mentioned in a threat report need to know how it relates to the incident. We evaluated how well confidence scores from three large language models predict ag...</description>
             </item>
             <item>
-                <title>Business value and disruption from AI</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/business-value-and-disruption-from-ai-26440.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/business-value-and-disruption-from-ai-26440.html</guid>
-                <description>According to recent reports, AI will expand value while disrupting who holds it. With up to $12 trillion at stake by 2035, businesses should look to the competitive advantages that AI strengthens and move early. → Read original article...</description>
+                <title>Building a research-software catalog with a coding agent: from hackathon prototype to public deployment</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/building-a-research-software-catalog-with-a-coding-agent-from-hac-27211.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/building-a-research-software-catalog-with-a-coding-agent-from-hac-27211.html</guid>
+                <description>Industry observers note that arXiv:2609.04711v2 Announce Type: replace-cross 
+Abstract: Generative AI and coding agents can accelerate research software development, but they also increase the need for efficient software discovery and maintenance. We developed a repository catalo...</description>
             </item>
             <item>
-                <title>My Journey to a serverless transformers pipeline on Google Cloud</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/my-journey-to-a-serverless-transformers-pipeline-on-google-cloud-26423.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/my-journey-to-a-serverless-transformers-pipeline-on-google-cloud-26423.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Not to Break, but to Attest: Adversarial-style Probes for Privacy-Preserving LLM Verification</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/not-to-break-but-to-attest-adversarial-style-probes-for-privacy-p-27208.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/not-to-break-but-to-attest-adversarial-style-probes-for-privacy-p-27208.html</guid>
+                <description>arXiv:2608.27954v3 Announce Type: replace-cross 
+Abstract: Post-deployment changes to large language models (LLMs) can alter their behavior while leaving their responses to routine queries largely unchanged. Detecting such changes poses a challenge for AI governance, particularly...</description>
             </item>
             <item>
-                <title>Announcing the 🤗 AI Research Residency Program</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/announcing-the-ai-research-residency-program-26401.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/announcing-the-ai-research-residency-program-26401.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Why Formal Monitors Fail: Attack Distribution Entropy as a Coverage Bound for LTL-Based LLM Agent Safety</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/why-formal-monitors-fail-attack-distribution-entropy-as-a-coverag-27198.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/why-formal-monitors-fail-attack-distribution-entropy-as-a-coverag-27198.html</guid>
+                <description>According to recent reports, arXiv:2608.01388v2 Announce Type: replace-cross 
+Abstract: Runtime safety monitors based on Linear Temporal Logic (LTL) and finite automata (FSA) are increasingly deployed to intercept unsafe tool-call sequences in LLM agents. Yet the same monitor ach...</description>
             </item>
             <item>
-                <title>Tech Report: How AI Labs at Salesforce is putting AI to work across the enterprise</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-how-ai-labs-at-salesforce-is-putting-ai-to-work-acros-26379.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-how-ai-labs-at-salesforce-is-putting-ai-to-work-acros-26379.html</guid>
-                <description>Kaylin Voss, chief revenue officer of Salesforce’s AI Labs, explains how the business, which operates like a venture firm inside Salesforce, uses AI to help sales teams spend more time with customers. → Read original article...</description>
+                <title>Latest Update: CSPO: Hidden-State Cloud Geometry for Semi-Supervised Preference Optimization in LLM Reasoning</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-cspo-hidden-state-cloud-geometry-for-semi-supervise-27196.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-cspo-hidden-state-cloud-geometry-for-semi-supervise-27196.html</guid>
+                <description>arXiv:2608.01014v5 Announce Type: replace-cross 
+Abstract: Preference optimization improves LLM reasoning, yet building reliable preference pairs requires costly external supervision. We investigate whether preference supervision can instead be derived from a model's internal rep...</description>
             </item>
             <item>
-                <title>Snorkel AI x Hugging Face: unlock foundation models for enterprises</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/snorkel-ai-x-hugging-face-unlock-foundation-models-for-enterprise-26368.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/snorkel-ai-x-hugging-face-unlock-foundation-models-for-enterprise-26368.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>To Add Is Machine, To Delete Is Human: Measuring and Mitigating Deletion Avoidance in LLM Code Editing</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/to-add-is-machine-to-delete-is-human-measuring-and-mitigating-del-27194.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/to-add-is-machine-to-delete-is-human-measuring-and-mitigating-del-27194.html</guid>
+                <description>arXiv:2607.28887v2 Announce Type: replace-cross 
+Abstract: Large language models increasingly write and repair production code, yet evidence is mounting that their test-passing patches may leave codebases harder to maintain. We examine one possible contributor: deletion avoidance...</description>
             </item>
             <item>
-                <title>Creating Privacy Preserving AI with Substra</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/creating-privacy-preserving-ai-with-substra-26367.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/creating-privacy-preserving-ai-with-substra-26367.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Agentic-J: An AI Agent for Biological Microscopy Image Analysis</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/agentic-j-an-ai-agent-for-biological-microscopy-image-analysis-27182.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/agentic-j-an-ai-agent-for-biological-microscopy-image-analysis-27182.html</guid>
+                <description>arXiv:2606.02080v2 Announce Type: replace-cross 
+Abstract: Biological image analysis increasingly demands integration across heterogeneous tools, programming environments, and domain knowledge that few researchers can command simultaneously. We present Agentic-J, a containerised,...</description>
             </item>
             <item>
-                <title>Introducing HuggingFace blog for Chinese speakers: Fostering Collaboration with the Chinese AI community</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-huggingface-blog-for-chinese-speakers-fostering-colla-26363.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-huggingface-blog-for-chinese-speakers-fostering-colla-26363.html</guid>
-                <description>Content not available. → Read original article...</description>
+                <title>Industry News: Easier to Mislead Than to Correct: Harmful and Beneficial Revision in LLM Conformity</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-easier-to-mislead-than-to-correct-harmful-and-benef-27179.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-easier-to-mislead-than-to-correct-harmful-and-benef-27179.html</guid>
+                <description>Recent findings suggest that arXiv:2606.01637v3 Announce Type: replace-cross 
+Abstract: Large language models are often asked to reconsider answers after seeing responses from other models, such as in multi-agent systems and LLM-as-a-Judge pipelines. A key risk is conformity: a m...</description>
             </item>
 </channel>
 </rss>

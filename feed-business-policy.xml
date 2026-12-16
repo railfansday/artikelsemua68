@@ -4,8 +4,73 @@
     <title>Portal Berita - Business & Policy</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for Business & Policy.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 08:27:32 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:45:25 -0000</lastBuildDate>
     
+            <item>
+                <title>Large Language Models: A Upcoming Moore's Law?</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/large-language-models-a-upcoming-moores-law-27250.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/large-language-models-a-upcoming-moores-law-27250.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Tech Report: Adaptive Regime-Aware Stock Price Prediction Using Autoencoder-Gated Dual Node Transformers with Reinforcement Learning Control</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-adaptive-regime-aware-stock-price-prediction-using-au-27157.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-adaptive-regime-aware-stock-price-prediction-using-au-27157.html</guid>
+                <description>According to recent reports, arXiv:2603.19136v3 Announce Type: replace-cross 
+Abstract: Stock markets exhibit regime-dependent behavior where prediction models optimized for stable conditions often fail during volatile periods. Existing approaches typically treat all market state...</description>
+            </item>
+            <item>
+                <title>Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/sphota-240m-technical-report-meaning-first-language-modelling-at--27104.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/sphota-240m-technical-report-meaning-first-language-modelling-at--27104.html</guid>
+                <description>Industry observers note that arXiv:2612.19228v2 Announce Type: replace 
+Abstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of...</description>
+            </item>
+            <item>
+                <title>Everyone's a Director: A Trip to the Moon, recreated by 4.8 Million Votes</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/everyones-a-director-a-trip-to-the-moon-recreated-by-48-million-v-26859.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/everyones-a-director-a-trip-to-the-moon-recreated-by-48-million-v-26859.html</guid>
+                <description>It has been revealed that arXiv:2612.24058v1 Announce Type: cross 
+Abstract: We re-create Georges M\'eli\`es' Le Voyage dans la Lune (1902), the first science-fiction film, as two complete short films in which every aesthetic decision is delegated to a human preference ranking. T...</description>
+            </item>
+            <item>
+                <title>PhysAgentGym: Physical-Law Verifiers for Training Small Code-Reasoning Agents</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/physagentgym-physical-law-verifiers-for-training-small-code-reaso-26781.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/physagentgym-physical-law-verifiers-for-training-small-code-reaso-26781.html</guid>
+                <description>Sources indicate that arXiv:2612.23406v1 Announce Type: cross 
+Abstract: Code-reasoning agents trained from rollouts rely on verifiers, such as expert annotation, hand-written unit tests, or learned reward models, each of which needs human effort for every newly introduced domain...</description>
+            </item>
+            <item>
+                <title>B-PAC: Training Ten Million Logic Gates Without Real Numbers</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/b-pac-training-ten-million-logic-gates-without-real-numbers-26748.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/b-pac-training-ten-million-logic-gates-without-real-numbers-26748.html</guid>
+                <description>arXiv:2612.23184v1 Announce Type: cross 
+Abstract: Logic gate networks run fast at inference with multiplier-free bitwise operations, yet training them typically relies on floating-point optimization. Continuous relaxations can require tens of gigabytes of memory at million-gate ...</description>
+            </item>
+            <item>
+                <title>1 Billion Classifications</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/1-billion-classifications-26593.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/1-billion-classifications-26593.html</guid>
+                <description>Industry observers note that you’ve optimized your model. Your pipeline is running smoothly. But now, your cloud bill has skyrocketed. Running 1B+ classifications or embeddings per day isn’t just a technical challenge—it’s a financial one. How do you process at this scale without...</description>
+            </item>
+            <item>
+                <title>Journey to 1 Million Gradio Users!</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/journey-to-1-million-gradio-users-26520.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/journey-to-1-million-gradio-users-26520.html</guid>
+                <description>5 years ago, we launched Gradio as a simple Python library to let researchers at Stanford easily demo computer vision models with a web interface. Today, Gradio is used by &gt;1 million developers each month to build and share AI web apps. This includes some of the most popular open...</description>
+            </item>
+            <item>
+                <title>Tech Report: Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-absci-dips-on-noisy-hair-loss-data-capricor-ceo-resig-26495.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-absci-dips-on-noisy-hair-loss-data-capricor-ceo-resig-26495.html</guid>
+                <description>In a recent development, an AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. Elsewhere, a narrower-than-expected Novartis approval opened the door for competitors. It has been revealed that an AI-designed drug demonstrated “proof...</description>
+            </item>
+            <item>
+                <title>SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/sec-charges-investment-adviser-rtw-with-repeat-beneficial-ownersh-26466.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/sec-charges-investment-adviser-rtw-with-repeat-beneficial-ownersh-26466.html</guid>
+                <description>The Securities and Exchange Commission today revealed settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose…. → Read original article...</description>
+            </item>
             <item>
                 <title>Industry News: Geopolitics and the geometry of global trade: December 2026 update</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-geopolitics-and-the-geometry-of-global-trade-decemb-26462.html</link>
@@ -35,66 +100,6 @@
                 <link>https://railfansday.github.io/artikelsemua68/artikel/ulysses-sequence-parallelism-training-with-million-token-contexts-26035.html</link>
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/ulysses-sequence-parallelism-training-with-million-token-contexts-26035.html</guid>
                 <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>DeepSeek-V4: a million-token context that agents can actually use</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/deepseek-v4-a-million-token-context-that-agents-can-actually-use-26010.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/deepseek-v4-a-million-token-context-that-agents-can-actually-use-26010.html</guid>
-                <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/botpsy-on-device-personal-assistant-with-a-sub-billion-parameter--25874.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/botpsy-on-device-personal-assistant-with-a-sub-billion-parameter--25874.html</guid>
-                <description>Frontier cloud LLMs carry high operational costs that can fluctuate unexpectedly, and relying on such third-party models introduces vulnerabilities, as providers can modify, deny, or deprecate access at any time. Furthermore, proprietary models offer limited customization for spe...</description>
-            </item>
-            <item>
-                <title>Industry News: OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps latest CEO</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-orbimed-backed-pinnacle-reverse-merges-novo-foundat-25837.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-orbimed-backed-pinnacle-reverse-merges-novo-foundat-25837.html</guid>
-                <description>In a recent development, the combination between Pinnacle and Artiva adds to a banner year for biotech reverse mergers. Elsewhere, Alumis turned to layoffs while MBX scored with its monthly obesity drug. The combination between Pinnacle and Artiva adds to a banner year for biotec...</description>
-            </item>
-            <item>
-                <title>Latest Update: BMW to pay almost $24M for tariff evasion allegations</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-bmw-to-pay-almost-24m-for-tariff-evasion-allegation-25777.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-bmw-to-pay-almost-24m-for-tariff-evasion-allegation-25777.html</guid>
-                <description>The auto manufacturer allegedly skipped Section 301 duties by misidentifying the country of origin for roof rails used for its X7 SUV, according to the DOJ. The auto manufacturer allegedly skipped Section 301 duties by misidentifying the country of origin for roof rails used for ...</description>
-            </item>
-            <item>
-                <title>Federal Reserve introduces revised tentative schedule of Federal Open Market Committee meetings in 2027</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/federal-reserve-introduces-revised-tentative-schedule-of-federal--25748.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/federal-reserve-introduces-revised-tentative-schedule-of-federal--25748.html</guid>
-                <description>Official websites use .govA .gov website belongs to an official government organization in the United States. Industry observers note that secure .gov websites use HTTPSA lock (LockLocked padlock icon) or https:// means you've safely connected to the .gov website. Share sensitive...</description>
-            </item>
-            <item>
-                <title>Trump’s JPMorgan suit drops Jamie Dimon as defendant</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/trumps-jpmorgan-suit-drops-jamie-dimon-as-defendant-25739.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/trumps-jpmorgan-suit-drops-jamie-dimon-as-defendant-25739.html</guid>
-                <description>An amended complaint lists the bank but not its CEO among defendants. The revised suit cites a recent OCC report as “corroborat[ing]” evidence of debanking. In a recent development, an amended complaint lists the bank but not its CEO among defendants. The revised suit cites a rec...</description>
-            </item>
-            <item>
-                <title>SEC Announces Fiscal Year 2027 Examination Priorities</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/sec-announces-fiscal-year-2027-examination-priorities-25737.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/sec-announces-fiscal-year-2027-examination-priorities-25737.html</guid>
-                <description>The Securities and Exchange Commission today revealed the Division of Examinations’ Fiscal Year 2027 examination priorities. The annual report identifies key areas of focus as the Division carries out its mission to promote compliance, prevent fraud,…. → Read original article...</description>
-            </item>
-            <item>
-                <title>US concludes tariff agreement talks with Vietnam, India</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/us-concludes-tariff-agreement-talks-with-vietnam-india-25733.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/us-concludes-tariff-agreement-talks-with-vietnam-india-25733.html</guid>
-                <description>The U.S. signed joint statements with the two countries Monday but did not detail how the pacts would interact with current Trump administration tariffs. According to recent reports, the U.S. signed joint statements with the two countries Monday but did not detail how the pacts w...</description>
-            </item>
-            <item>
-                <title>Two Entities Charged in $130 Million Fraud Scheme That Used False SEC Filings to Boost Investor Confidence</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/two-entities-charged-in-130-million-fraud-scheme-that-used-false--25732.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/two-entities-charged-in-130-million-fraud-scheme-that-used-false--25732.html</guid>
-                <description>The Securities and Exchange Commission today charged two foreign-operated, Colorado-incorporated entities, BG Wealth Sharing Ltd and DSJ Exchange Pty Ltd, for orchestrating a fraud scheme that used false SEC filings to boost confidence in their…. → Read original article...</description>
-            </item>
-            <item>
-                <title>SEC Issues Exemptive Relief from Treasury Clearing Requirements for Certain Inter-Affiliate and Non-U.S. Repo Transactions</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/sec-issues-exemptive-relief-from-treasury-clearing-requirements-f-25730.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/sec-issues-exemptive-relief-from-treasury-clearing-requirements-f-25730.html</guid>
-                <description>The Securities and Exchange Commission took another step forward today to assist broker-dealers and other market participants on the path to central clearing of U.S. Treasury securities by issuing exemptive relief related to inter-affiliate repo…. → Read original article...</description>
             </item>
 </channel>
 </rss>

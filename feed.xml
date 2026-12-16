@@ -4,187 +4,207 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 08:27:32 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:45:25 -0000</lastBuildDate>
     
         <item>
-            <title>The outlook for packaging demand in North America: Lessons from grocery</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/the-outlook-for-packaging-demand-in-north-america-lessons-from-gr-26465.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/the-outlook-for-packaging-demand-in-north-america-lessons-from-gr-26465.html</guid>
-            <description>The latest grocery research points to a packaging market facing uneven growth, changing consumer needs, and increasing pressure to adapt. → Read original article...</description>
+            <title>High five: Scrolling through 2026</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/high-five-scrolling-through-2026-27288.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/high-five-scrolling-through-2026-27288.html</guid>
+            <description>Recent findings suggest that what captured our readers’ attention this year? From rising AI costs to the power of brain capital to quantum computing’s potential, revisit our five most popular editions of 2026. → Read original article...</description>
         </item>
         <item>
-            <title>Tech Report: Fixing the AI bottleneck: Get more value from the compute you already have</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-fixing-the-ai-bottleneck-get-more-value-from-the-comp-26464.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-fixing-the-ai-bottleneck-get-more-value-from-the-comp-26464.html</guid>
-            <description>Smarter allocation of compute could be worth $68 billion of additional economic value. → Read original article...</description>
+            <title>State of Customer Care 2027: Leaders pull ahead in race to agentic value</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-27287.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-27287.html</guid>
+            <description>McKinsey’s sixth State of Customer Care survey finds frontrunner companies are turning customer care AI into stronger economics, new ways of working, and better outcomes for customers. → Read original article...</description>
         </item>
         <item>
-            <title>Agentic supply chain: A newly introduced operating model for a volatile world</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/agentic-supply-chain-a-newly-introduced-operating-model-for-a-vol-26463.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/agentic-supply-chain-a-newly-introduced-operating-model-for-a-vol-26463.html</guid>
-            <description>Resilience doesn’t mean redundancy everywhere. Leaders can keep core operations lean, make structural moves to target the biggest risks, and use AI agents to act before shortages hit. → Read original article...</description>
+            <title>Tech Report: 360{\deg}-JEPA: Latent Prediction Is All You Need</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-360deg-jepa-latent-prediction-is-all-you-need-27286.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-360deg-jepa-latent-prediction-is-all-you-need-27286.html</guid>
+            <description>In a recent development, arXiv:2612.22573v2 Announce Type: replace-cross 
+Abstract: Can plain pretrained visual encoders master $360^\circ$ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: ev...</description>
         </item>
         <item>
-            <title>Industry News: Geopolitics and the geometry of global trade: December 2026 update</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-geopolitics-and-the-geometry-of-global-trade-decemb-26462.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-geopolitics-and-the-geometry-of-global-trade-decemb-26462.html</guid>
-            <description>→ Read original article...</description>
+            <title>Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/uni-mapx-metric-point-clouds-as-shared-state-for-robot-use-agents-27285.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/uni-mapx-metric-point-clouds-as-shared-state-for-robot-use-agents-27285.html</guid>
+            <description>Sources indicate that arXiv:2612.22483v2 Announce Type: replace-cross 
+Abstract: Language models can now operate robots: they look through the robot's cameras, write control code, and read back what happened. Yet manipulation is metric. A plug meets its socket within millimetres,...</description>
         </item>
         <item>
-            <title>Insurance’s moonshot: Automated, end-to-end claims processing</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/insurances-moonshot-automated-end-to-end-claims-processing-26461.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/insurances-moonshot-automated-end-to-end-claims-processing-26461.html</guid>
-            <description>Assured CEO and Cofounder Justin Lewis-Weber weighs in on how AI could move the efficient frontier in claims and achieve a goal long thought to be impossible. → Read original article...</description>
+            <title>CliGen: Layer-Contrastive Intervention for Grammar-Constrained Generation of Large Language Models</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/cligen-layer-contrastive-intervention-for-grammar-constrained-gen-27284.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/cligen-layer-contrastive-intervention-for-grammar-constrained-gen-27284.html</guid>
+            <description>arXiv:2612.20920v2 Announce Type: replace-cross 
+Abstract: Grammar-constrained decoding is widely used to generate structured outputs that must satisfy explicit formal constraints. However, grammatical validity alone does not resolve semantic competition among multiple legal stru...</description>
         </item>
         <item>
-            <title>Author Talks: Why broken hierarchies are so hard to fix</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/author-talks-why-broken-hierarchies-are-so-hard-to-fix-26460.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/author-talks-why-broken-hierarchies-are-so-hard-to-fix-26460.html</guid>
-            <description>Hierarchies can help organizations thrive—or leave employees competing for power and recognition. Stanford professor Nir Halevy explores what separates healthy hierarchies from harmful ones. → Read original article...</description>
+            <title>Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/delta-softmax-attention-unbounded-recall-with-key-selective-erasu-27283.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/delta-softmax-attention-unbounded-recall-with-key-selective-erasu-27283.html</guid>
+            <description>Recent findings suggest that arXiv:2612.20844v2 Announce Type: replace-cross 
+Abstract: Long-context reasoning must keep persistent facts accessible while discarding overwritten states and closed drafts. Yet append-only attention grows memory linearly, fixed-size recurrences hit ...</description>
         </item>
         <item>
-            <title>Bridging the AI value gap</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/bridging-the-ai-value-gap-26459.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/bridging-the-ai-value-gap-26459.html</guid>
-            <description>Sources indicate that capturing value from AI isn’t a technology problem—it’s an organizational one. Business leaders need to move away from scattered experiments to a full redesign of their operating model. → Read original article...</description>
+            <title>Latest Update: Learning Where to Learn: Scenario Evolution for Multi-Agent Pathfinding</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-learning-where-to-learn-scenario-evolution-for-mult-27282.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-learning-where-to-learn-scenario-evolution-for-mult-27282.html</guid>
+            <description>arXiv:2612.20811v2 Announce Type: replace-cross 
+Abstract: Multi-Agent Pathfinding (MAPF) is a fundamental coordination problem in which multiple agents must navigate to individual goals without collisions. Learning-based solvers shift much of the computation from online planning...</description>
         </item>
         <item>
-            <title>Tech Report: Heeding the call to serve: An interview with Doug Beck</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-heeding-the-call-to-serve-an-interview-with-doug-beck-26458.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-heeding-the-call-to-serve-an-interview-with-doug-beck-26458.html</guid>
-            <description>The former Apple executive, combat veteran, and Defense Innovation Unit director discusses service-oriented leadership, AI’s fundamental questions, and how collaboration can shape America’s future. → Read original article...</description>
+            <title>Breaking: SSGraph: Learning Visually Grounded Scene Graphs for Surgical Understanding</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-ssgraph-learning-visually-grounded-scene-graphs-for-surg-27281.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-ssgraph-learning-visually-grounded-scene-graphs-for-surg-27281.html</guid>
+            <description>Recent findings suggest that arXiv:2612.20754v2 Announce Type: replace-cross 
+Abstract: Surgical scene understanding requires identifying interactions and spatial relations among instruments and anatomical structures. Scene graphs encode these relationships, but instrument-anatom...</description>
         </item>
         <item>
-            <title>Reflections from COP31: For companies, ‘a practical shift to action’</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/reflections-from-cop31-for-companies-a-practical-shift-to-action-26457.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/reflections-from-cop31-for-companies-a-practical-shift-to-action-26457.html</guid>
-            <description>The official negotiations did not result in an agreement, but the United Nations Conference of the Parties in Antalya highlighted the business case for climate action—whether the threefold returns on adaptation spending or increasingly cost-competitive clean technologies. → Read ...</description>
+            <title>Deletion Tuning for JEPA World Models: Subtractive Adaptation for Robot Control</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/deletion-tuning-for-jepa-world-models-subtractive-adaptation-for--27280.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/deletion-tuning-for-jepa-world-models-subtractive-adaptation-for--27280.html</guid>
+            <description>In a recent development, arXiv:2612.20225v2 Announce Type: replace-cross 
+Abstract: Generalist pretrained robot world models may fail zero-shot when deployed under new camera viewpoints, lighting conditions, or visual settings. Existing remedies are largely additive, with Full Fi...</description>
         </item>
         <item>
-            <title>Fit for the race: The anatomy of an AI-native organization</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/fit-for-the-race-the-anatomy-of-an-ai-native-organization-26456.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/fit-for-the-race-the-anatomy-of-an-ai-native-organization-26456.html</guid>
-            <description>The structure of AI-native companies provides established organizations with valuable insights as they rethink their operating models for an agentic future. → Read original article...</description>
+            <title>PoFormer: Recurrent Pointer Addressing for Length Generalization</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/poformer-recurrent-pointer-addressing-for-length-generalization-27279.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/poformer-recurrent-pointer-addressing-for-length-generalization-27279.html</guid>
+            <description>In a recent development, arXiv:2612.19518v2 Announce Type: replace-cross 
+Abstract: Length generalization requires a model trained on short sequences to reuse the same computation on longer inputs. Looped Transformers provide recurrent computation but do not explicitly retain pre...</description>
         </item>
         <item>
-            <title>2026: Overall top ten insights</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/2026-overall-top-ten-insights-26455.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/2026-overall-top-ten-insights-26455.html</guid>
-            <description>McKinsey’s most-read insights of 2026 reveal where AI creates real value—and how leadership adapted to make it happen. → Read original article...</description>
+            <title>Adaptive Frame-Rate for Real-Time Streaming Vision-Language Models</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/adaptive-frame-rate-for-real-time-streaming-vision-language-model-27278.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/adaptive-frame-rate-for-real-time-streaming-vision-language-model-27278.html</guid>
+            <description>arXiv:2612.18710v2 Announce Type: replace-cross 
+Abstract: Deployment of streaming vision-language models (VLMs), especially on edge devices, is constrained by strict memory, power, and latency budgets. Processing videos at a fixed frame rate is computationally inefficient, parti...</description>
         </item>
         <item>
-            <title>Mastering the high-stakes art of pharma production ramp-ups</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/mastering-the-high-stakes-art-of-pharma-production-ramp-ups-26454.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/mastering-the-high-stakes-art-of-pharma-production-ramp-ups-26454.html</guid>
-            <description>As a historic wave of investment brings new manufacturing facilities online, pharma companies can maximize the value of their capital expenditure through ramp-up excellence. → Read original article...</description>
+            <title>TNI-Seg: Textual Non-Interference for Robust Medical Vision-Language Segmentation (Extended Version)</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/tni-seg-textual-non-interference-for-robust-medical-vision-langua-27277.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/tni-seg-textual-non-interference-for-robust-medical-vision-langua-27277.html</guid>
+            <description>According to recent reports, arXiv:2612.18370v2 Announce Type: replace-cross 
+Abstract: Medical vision-language segmentation uses textual prompts to guide pixel-level prediction, yet many existing methods encode the entire prompt as a unified condition, allowing het erogeneous te...</description>
         </item>
         <item>
-            <title>Granularity of growth in a turbulent era</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/granularity-of-growth-in-a-turbulent-era-26453.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/granularity-of-growth-in-a-turbulent-era-26453.html</guid>
-            <description>The growth engines of the past decade are faltering, but others are accelerating. New technologies can help leaders find pockets of profitable growth amid disruptive trends. → Read original article...</description>
+            <title>Active Listening: Learning to Move for Embodied Target Speech Extraction</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/active-listening-learning-to-move-for-embodied-target-speech-extr-27276.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/active-listening-learning-to-move-for-embodied-target-speech-extr-27276.html</guid>
+            <description>In a recent development, arXiv:2612.18140v2 Announce Type: replace-cross 
+Abstract: Conventional microphone array processing assumes a fixed sensor configuration and improves signal acquisition primarily by optimizing beamforming coefficients. In embodied perception, the observat...</description>
         </item>
         <item>
-            <title>More than machines: Building community on the gym floor</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/more-than-machines-building-community-on-the-gym-floor-26452.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/more-than-machines-building-community-on-the-gym-floor-26452.html</guid>
-            <description>Informed customers aren’t always loyal ones. Life Fitness / Hammer Strength CEO Jim Pisani explains why his executives spend time in the field and what that’s taught him about keeping people engaged. → Read original article...</description>
-        </item>
-        <item>
-            <title>Retail banking: Is remote advisory the key to keeping your customers?</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/retail-banking-is-remote-advisory-the-key-to-keeping-your-custome-26451.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/retail-banking-is-remote-advisory-the-key-to-keeping-your-custome-26451.html</guid>
-            <description>Neobanks and AI agents are reshaping customer expectations. Remote advisory offers retail banks a way to compete by deepening customer relationships. → Read original article...</description>
-        </item>
-        <item>
-            <title>Where physical and digital AI meet: A talk with Trimble CEO Rob Painter</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/where-physical-and-digital-ai-meet-a-talk-with-trimble-ceo-rob-pa-26450.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/where-physical-and-digital-ai-meet-a-talk-with-trimble-ceo-rob-pa-26450.html</guid>
-            <description>The leader reflects on his organization’s evolution from GPS pioneer to construction technology leader and on how AI could transform the way the built world is designed and constructed. → Read original article...</description>
-        </item>
-        <item>
-            <title>Putting AI to work when disaster strikes</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/putting-ai-to-work-when-disaster-strikes-26449.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/putting-ai-to-work-when-disaster-strikes-26449.html</guid>
-            <description>McKinsey helped found Data Insights for Social and Humanitarian Action (DISHA), a UN Global Pulse-led initiative that brings together humanitarian organizations, technology companies, data providers, and funders. The coalition is turning advances in AI and data into tools that ca...</description>
-        </item>
-        <item>
-            <title>Latest Update: ‘You can’t outwork this job’: Nitin Nohria on the reality of being CEO</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-you-cant-outwork-this-job-nitin-nohria-on-the-reali-26448.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-you-cant-outwork-this-job-nitin-nohria-on-the-reali-26448.html</guid>
-            <description>The former dean of Harvard Business School shares several disciplines for finding success at the top, including firing yourself every three years and writing your retirement speech on day one. → Read original article...</description>
-        </item>
-        <item>
-            <title>M3 CEO Itaru Tanimura: A philosophy of continuous challenge</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/m3-ceo-itaru-tanimura-a-philosophy-of-continuous-challenge-26447.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/m3-ceo-itaru-tanimura-a-philosophy-of-continuous-challenge-26447.html</guid>
-            <description>Itaru Tanimura, one of Japan’s leading executives, unpacks his journey to success with M3. → Read original article...</description>
-        </item>
-        <item>
-            <title>Tech Report: Don’t sell to yesterday’s tourist: Ten new shifts in Chinese travel</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-dont-sell-to-yesterdays-tourist-ten-new-shifts-in-chi-26446.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-dont-sell-to-yesterdays-tourist-ten-new-shifts-in-chi-26446.html</guid>
-            <description>Evolving spending choices, booking habits, and AI usage are defining the next wave of growth for Chinese travelers. → Read original article...</description>
-        </item>
-        <item>
-            <title>Breaking: The next phase of AI infrastructure</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-the-next-phase-of-ai-infrastructure-26445.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-the-next-phase-of-ai-infrastructure-26445.html</guid>
-            <description>Vertiv CEO Giordano Albertazzi on why integration, efficiency, scale, and speed will define the decade ahead for data centers. → Read original article...</description>
-        </item>
-        <item>
-            <title>Industry News: Why fair financing matters for economic mobility</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-why-fair-financing-matters-for-economic-mobility-26444.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-why-fair-financing-matters-for-economic-mobility-26444.html</guid>
-            <description>Author Antony Bugg-Levine explains how expanding access to fair financing can help Americans turn hard work and opportunity into ownership, security, and mobility. → Read original article...</description>
-        </item>
-        <item>
-            <title>Industry News: Muffet McGraw on winning: Let the team own the goal</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-muffet-mcgraw-on-winning-let-the-team-own-the-goal-26443.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-muffet-mcgraw-on-winning-let-the-team-own-the-goal-26443.html</guid>
-            <description>The Hall of Fame basketball coach on why winning is about the process, learning from every loss, and the four most important words a leader can say. → Read original article...</description>
-        </item>
-        <item>
-            <title>Why OpenAI’s chief economist is bullish on humans</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/why-openais-chief-economist-is-bullish-on-humans-26442.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/why-openais-chief-economist-is-bullish-on-humans-26442.html</guid>
-            <description>Ronnie Chatterji explains why some AI projects succeed and others fail—and why human judgment is vital to converting AI investment into growth. → Read original article...</description>
-        </item>
-        <item>
-            <title>The future of marketing: Unlocking enterprise growth with AI</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/the-future-of-marketing-unlocking-enterprise-growth-with-ai-26441.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/the-future-of-marketing-unlocking-enterprise-growth-with-ai-26441.html</guid>
-            <description>CEOs expect measurable growth from marketing. CMOs can reinvent marketing using agentic AI as a true engine of growth, but success requires redesigning the organization, not just adopting the tools. → Read original article...</description>
-        </item>
-        <item>
-            <title>Business value and disruption from AI</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/business-value-and-disruption-from-ai-26440.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/business-value-and-disruption-from-ai-26440.html</guid>
-            <description>According to recent reports, AI will expand value while disrupting who holds it. With up to $12 trillion at stake by 2035, businesses should look to the competitive advantages that AI strengthens and move early. → Read original article...</description>
-        </item>
-        <item>
-            <title>Industry News: How to train a new language model from scratch using Transformers and Tokenizers</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-how-to-train-a-new-language-model-from-scratch-usin-26439.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-how-to-train-a-new-language-model-from-scratch-usin-26439.html</guid>
+            <title>Tech Report: Sentence Transformers in the Hugging Face Hub</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-sentence-transformers-in-the-hugging-face-hub-27275.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-sentence-transformers-in-the-hugging-face-hub-27275.html</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Latest Update: How to generate text: using different decoding methods for language generation with Transformers</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-how-to-generate-text-using-different-decoding-metho-26438.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-how-to-generate-text-using-different-decoding-metho-26438.html</guid>
+            <title>HARVEST: Harnessing Analogical Rescue from Verified Experience for Self-Training Language Agents</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/harvest-harnessing-analogical-rescue-from-verified-experience-for-27274.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/harvest-harnessing-analogical-rescue-from-verified-experience-for-27274.html</guid>
+            <description>arXiv:2612.17878v2 Announce Type: replace-cross 
+Abstract: Self-training improves a language agent by fine-tuning it on its own trajectories. Questions that the agent fails to solve provide no verified trajectories for self-training. Existing methods obtain verified trajectories ...</description>
+        </item>
+        <item>
+            <title>Deploy Hugging Face models easily with Amazon SageMaker</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/deploy-hugging-face-models-easily-with-amazon-sagemaker-27273.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/deploy-hugging-face-models-easily-with-amazon-sagemaker-27273.html</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>The Reformer - Pushing the limits of language modeling</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/the-reformer-pushing-the-limits-of-language-modeling-26437.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/the-reformer-pushing-the-limits-of-language-modeling-26437.html</guid>
+            <title>Diagnosing and Mitigating Uneven Response-Space Recovery in Yeast Gene-Deletion Phenotype Prediction</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/diagnosing-and-mitigating-uneven-response-space-recovery-in-yeast-27272.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/diagnosing-and-mitigating-uneven-response-space-recovery-in-yeast-27272.html</guid>
+            <description>Industry observers note that arXiv:2612.17759v2 Announce Type: replace-cross 
+Abstract: Predicting the condition-specific phenotypic effects of gene deletions in yeast is a central task in functional genomics for characterizing gene function and prioritizing unmeasured perturbati...</description>
+        </item>
+        <item>
+            <title>Welcome spaCy to the Hugging Face Hub</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/welcome-spacy-to-the-hugging-face-hub-27271.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/welcome-spacy-to-the-hugging-face-hub-27271.html</guid>
             <description>Content not available. → Read original article...</description>
         </item>
         <item>
-            <title>Block Sparse Matrices for Smaller and Faster Language Models</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/block-sparse-matrices-for-smaller-and-faster-language-models-26436.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/block-sparse-matrices-for-smaller-and-faster-language-models-26436.html</guid>
+            <title>Industry News: Quantum Memory beyond Classical Bounds for Long-Context Language Models</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-quantum-memory-beyond-classical-bounds-for-long-con-27270.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-quantum-memory-beyond-classical-bounds-for-long-con-27270.html</guid>
+            <description>arXiv:2612.16703v2 Announce Type: replace-cross 
+Abstract: How language models retain an ever growing context within limited memory is a major challenge in long-context tasks. This paper explores the potential of quantum memory as a contextual resource for language models, specif...</description>
+        </item>
+        <item>
+            <title>Industry News: Deep Learning over the Internet: Training Language Models Collaboratively</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-deep-learning-over-the-internet-training-language-m-27269.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-deep-learning-over-the-internet-training-language-m-27269.html</guid>
             <description>Content not available. → Read original article...</description>
+        </item>
+        <item>
+            <title>ALEX: Adaptive Legal RAG via Complexity-Aware Routing and Coherence-Driven Evidence Optimization</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/alex-adaptive-legal-rag-via-complexity-aware-routing-and-coherenc-27268.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/alex-adaptive-legal-rag-via-complexity-aware-routing-and-coherenc-27268.html</guid>
+            <description>arXiv:2612.14550v2 Announce Type: replace-cross 
+Abstract: Legal retrieval-augmented generation (RAG) has become an effective paradigm for answering domain-grounded legal questions. However, existing legal RAG systems remain limited in two aspects: (i) reasoning follows a query-a...</description>
+        </item>
+        <item>
+            <title>Breaking: Introducing Optimum: The Optimization Toolkit for Transformers at Scale</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-introducing-optimum-the-optimization-toolkit-for-transfo-27267.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-introducing-optimum-the-optimization-toolkit-for-transfo-27267.html</guid>
+            <description>Content not available. → Read original article...</description>
+        </item>
+        <item>
+            <title>Latest Update: SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-srguard-step-by-step-reasoning-guard-against-indire-27266.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-srguard-step-by-step-reasoning-guard-against-indire-27266.html</guid>
+            <description>Recent findings suggest that arXiv:2612.12436v2 Announce Type: replace-cross 
+Abstract: Indirect prompt injection (IPI) embeds malicious instructions in tool responses and induces large language model (LLM) agents to problem unauthorized tool calls. Existing defenses either leave...</description>
+        </item>
+        <item>
+            <title>Hugging Face and Graphcore partner for IPU-optimized Transformers</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/hugging-face-and-graphcore-partner-for-ipu-optimized-transformers-27265.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/hugging-face-and-graphcore-partner-for-ipu-optimized-transformers-27265.html</guid>
+            <description>Content not available. → Read original article...</description>
+        </item>
+        <item>
+            <title>Industry News: Self-Improving Agentic Data Generation</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-self-improving-agentic-data-generation-27264.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-self-improving-agentic-data-generation-27264.html</guid>
+            <description>According to recent reports, arXiv:2612.09394v2 Announce Type: replace-cross 
+Abstract: We introduce ReAgent, an agentic framework that generates synthetic training data through a self-improving feedback loop. From as few as 50 labeled target-domain images, our approach generates...</description>
+        </item>
+        <item>
+            <title>Programmatic Inference: Compiling Language-Model Requests into Self-Verifying Programs</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/programmatic-inference-compiling-language-model-requests-into-sel-27263.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/programmatic-inference-compiling-language-model-requests-into-sel-27263.html</guid>
+            <description>arXiv:2612.08326v2 Announce Type: replace-cross 
+Abstract: Conventional language-model inference treats each request as a single answer-generation task, making it difficult to verify individual requirements, localize failures, or repair only the part that failed. We introduce \em...</description>
+        </item>
+        <item>
+            <title>Latest Update: Summer at Hugging Face</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-summer-at-hugging-face-27262.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-summer-at-hugging-face-27262.html</guid>
+            <description>Content not available. → Read original article...</description>
+        </item>
+        <item>
+            <title>From Carrot to Soup: Tracing Ingredients Across Long Procedural Videos</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/from-carrot-to-soup-tracing-ingredients-across-long-procedural-vi-27261.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/from-carrot-to-soup-tracing-ingredients-across-long-procedural-vi-27261.html</guid>
+            <description>arXiv:2612.08147v2 Announce Type: replace-cross 
+Abstract: Cooking is a long procedure that progressively transforms ingredients. Knowing where an ingredient is and in what state at any moment is essential for procedural understanding and food safety, e.g., determining whether an...</description>
+        </item>
+        <item>
+            <title>Showcase Your Projects in Spaces using Gradio</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/showcase-your-projects-in-spaces-using-gradio-27260.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/showcase-your-projects-in-spaces-using-gradio-27260.html</guid>
+            <description>Content not available. → Read original article...</description>
+        </item>
+        <item>
+            <title>Latest Update: Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-ontology-rag-zero-llm-index-subject-document-ontolo-27259.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-ontology-rag-zero-llm-index-subject-document-ontolo-27259.html</guid>
+            <description>arXiv:2612.05414v2 Announce Type: replace-cross 
+Abstract: Multi-hop retrieval-augmented generation confronts a sharp cost-accuracy dilemma: flat retrieval misses cross-document bridges, OpenIE Graph-RAG invokes tens of thousands of indexing LLM calls, parent-boosted containment ...</description>
         </item>
 </channel>
 </rss>
