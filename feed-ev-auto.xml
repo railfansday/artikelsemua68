@@ -4,8 +4,32 @@
     <title>Portal Berita - EV & Auto</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for EV & Auto.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 20:45:25 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:32:56 -0000</lastBuildDate>
     
+            <item>
+                <title>Mitsubishi Electric GX Works3</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/mitsubishi-electric-gx-works3-27452.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/mitsubishi-electric-gx-works3-27452.html</guid>
+                <description>View CSAF
+Summary
+A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in G...</description>
+            </item>
+            <item>
+                <title>Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-modicon-pacdrive-ecostruxure-microgrid-battery-27381.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-modicon-pacdrive-ecostruxure-microgrid-battery-27381.html</guid>
+                <description>Sources indicate that view CSAF
+Summary
+Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided...</description>
+            </item>
+            <item>
+                <title>Schneider Electric PowerLogic Engineering Suite</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-powerlogic-engineering-suite-27337.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-powerlogic-engineering-suite-27337.html</guid>
+                <description>View CSAF
+Summary
+Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment fo...</description>
+            </item>
             <item>
                 <title>VLAAD: Learning Collision-Aware Representations from Driving Failures for Closed-Loop Autonomous Driving</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/vlaad-learning-collision-aware-representations-from-driving-failu-27159.html</link>
@@ -39,44 +63,6 @@ Abstract: Automated monitoring of variable-frequency-drive (VFD) induction motor
                 <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-how-sevii-builds-autonomous-cyber-defense-agents-with-am-26477.html</link>
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-how-sevii-builds-autonomous-cyber-defense-agents-with-am-26477.html</guid>
                 <description>Organizations with large, distributed estates must protect a growing attack surface as alert volume grows. A security operations center (SOC) can prioritize urgent detections, but it often can’t investigate each signal before a threat actor moves through an environment, which can...</description>
-            </item>
-            <item>
-                <title>Tech Report: Mitsubishi Electric GX Works3</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-mitsubishi-electric-gx-works3-25814.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-mitsubishi-electric-gx-works3-25814.html</guid>
-                <description>View CSAF
-Summary
-A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in G...</description>
-            </item>
-            <item>
-                <title>Tech Report: Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-schneider-electric-modicon-pacdrive-ecostruxure-micro-25740.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-schneider-electric-modicon-pacdrive-ecostruxure-micro-25740.html</guid>
-                <description>Industry observers note that view CSAF
-Summary
-Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations p...</description>
-            </item>
-            <item>
-                <title>Tech Report: Schneider Electric PowerLogic Engineering Suite</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-schneider-electric-powerlogic-engineering-suite-25687.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-schneider-electric-powerlogic-engineering-suite-25687.html</guid>
-                <description>Recent findings suggest that view CSAF
-Summary
-Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, provi...</description>
-            </item>
-            <item>
-                <title>IRadiDINO: Radiometric Variation-Aware Domain Generalization for Aerial Thermal Infrared Vehicle Detection</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/iradidino-radiometric-variation-aware-domain-generalization-for-a-25600.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/iradidino-radiometric-variation-aware-domain-generalization-for-a-25600.html</guid>
-                <description>Industry observers note that arXiv:2611.37092v2 Announce Type: replace-cross 
-Abstract: Cross-dataset UAV-borne thermal infrared vehicle detection suffers from radiometric shifts and complex background interference, which alter vehicle responses and create false local features, d...</description>
-            </item>
-            <item>
-                <title>OneDayAgent: Towards a Long-Horizon Harness for Autonomous Agents</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/onedayagent-towards-a-long-horizon-harness-for-autonomous-agents-25544.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/onedayagent-towards-a-long-horizon-harness-for-autonomous-agents-25544.html</guid>
-                <description>In a recent development, arXiv:2608.05013v2 Announce Type: replace-cross 
-Abstract: LLM agents are increasingly applied to open-ended everyday requests that span work, study, and life. These tasks are long-horizon, cross-environment, and multimodal, forcing the agent to preserve ...</description>
             </item>
 </channel>
 </rss>

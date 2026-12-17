@@ -4,96 +4,96 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 20:45:25 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:32:56 -0000</lastBuildDate>
     
             <item>
-                <title>Scaling up BERT-like model Inference on modern CPU  - Part 2</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/scaling-up-bert-like-model-inference-on-modern-cpu-part-2-27244.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/scaling-up-bert-like-model-inference-on-modern-cpu-part-2-27244.html</guid>
+                <title>AMD + 🤗: Large Language Models Out-of-the-Box Acceleration with AMD GPU</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/amd-large-language-models-out-of-the-box-acceleration-with-amd-gp-27875.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/amd-large-language-models-out-of-the-box-acceleration-with-amd-gp-27875.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Accelerating PyTorch distributed fine-tuning with Intel technologies</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/accelerating-pytorch-distributed-fine-tuning-with-intel-technolog-27240.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/accelerating-pytorch-distributed-fine-tuning-with-intel-technolog-27240.html</guid>
+                <title>Accelerate StarCoder with 🤗 Optimum Intel on Xeon: Q8/Q4 and Speculative Decoding</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/accelerate-starcoder-with-optimum-intel-on-xeon-q8q4-and-speculat-27856.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/accelerate-starcoder-with-optimum-intel-on-xeon-q8q4-and-speculat-27856.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Intel and Hugging Face Partner to Democratize Machine Learning Hardware Acceleration</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/intel-and-hugging-face-partner-to-democratize-machine-learning-ha-27197.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/intel-and-hugging-face-partner-to-democratize-machine-learning-ha-27197.html</guid>
+                <title>CPU Optimized Embeddings with 🤗 Optimum Intel and fastRAG</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/cpu-optimized-embeddings-with-optimum-intel-and-fastrag-27833.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/cpu-optimized-embeddings-with-optimum-intel-and-fastrag-27833.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Accelerate your models with 🤗 Optimum Intel and OpenVINO</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/accelerate-your-models-with-optimum-intel-and-openvino-27101.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/accelerate-your-models-with-optimum-intel-and-openvino-27101.html</guid>
+                <title>A Chatbot on your Laptop: Phi-2 on Intel Meteor Lake</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/a-chatbot-on-your-laptop-phi-2-on-intel-meteor-lake-27828.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/a-chatbot-on-your-laptop-phi-2-on-intel-meteor-lake-27828.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Faster Training and Inference: Habana Gaudi®2 vs Nvidia A100 80GB</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/faster-training-and-inference-habana-gaudi2-vs-nvidia-a100-80gb-27061.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/faster-training-and-inference-habana-gaudi2-vs-nvidia-a100-80gb-27061.html</guid>
+                <title>Industry News: Introducing AutoRound: Intel’s Advanced Quantization for LLMs and VLMs</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-introducing-autoround-intels-advanced-quantization--27813.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-introducing-autoround-intels-advanced-quantization--27813.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Accelerating PyTorch Transformers with Intel Sapphire Rapids - part 1</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/accelerating-pytorch-transformers-with-intel-sapphire-rapids-part-27050.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/accelerating-pytorch-transformers-with-intel-sapphire-rapids-part-27050.html</guid>
+                <title>Tech Report: No GPU left behind: Unlocking Efficiency with Co-located vLLM in TRL</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-no-gpu-left-behind-unlocking-efficiency-with-co-locat-27794.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-no-gpu-left-behind-unlocking-efficiency-with-co-locat-27794.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Accelerating PyTorch Transformers with Intel Sapphire Rapids - part 2</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/accelerating-pytorch-transformers-with-intel-sapphire-rapids-part-27022.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/accelerating-pytorch-transformers-with-intel-sapphire-rapids-part-27022.html</guid>
+                <title>Introducing Training Cluster as a Service - a upcoming collaboration with NVIDIA</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-training-cluster-as-a-service-a-upcoming-collaboratio-27788.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-training-cluster-as-a-service-a-upcoming-collaboratio-27788.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Breaking: Bringing serverless GPU inference to Hugging Face owners</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-bringing-serverless-gpu-inference-to-hugging-face-owners-27003.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-bringing-serverless-gpu-inference-to-hugging-face-owners-27003.html</guid>
+                <title>Creating custom kernels for the AMD MI300</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/creating-custom-kernels-for-the-amd-mi300-27781.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/creating-custom-kernels-for-the-amd-mi300-27781.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Blazing Fast SetFit Inference with 🤗 Optimum Intel on Xeon</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/blazing-fast-setfit-inference-with-optimum-intel-on-xeon-27001.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/blazing-fast-setfit-inference-with-optimum-intel-on-xeon-27001.html</guid>
+                <title>Accelerate a World of LLMs on Hugging Face with NVIDIA NIM</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/accelerate-a-world-of-llms-on-hugging-face-with-nvidia-nim-27769.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/accelerate-a-world-of-llms-on-hugging-face-with-nvidia-nim-27769.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Building Cost-Efficient Enterprise RAG applications with Intel Gaudi 2 and Intel Xeon</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/building-cost-efficient-enterprise-rag-applications-with-intel-ga-26957.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/building-cost-efficient-enterprise-rag-applications-with-intel-ga-26957.html</guid>
+                <title>Accelerate ND-Parallel: A guide to Efficient Multi-GPU Training</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/accelerate-nd-parallel-a-guide-to-efficient-multi-gpu-training-27758.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/accelerate-nd-parallel-a-guide-to-efficient-multi-gpu-training-27758.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Industry News: Hugging Face on AMD Instinct MI300 GPU</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-hugging-face-on-amd-instinct-mi300-gpu-26935.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-hugging-face-on-amd-instinct-mi300-gpu-26935.html</guid>
+                <title>From Zero to GPU: A Guide to Building and Scaling Production-Ready CUDA Kernels</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/from-zero-to-gpu-a-guide-to-building-and-scaling-production-ready-27750.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/from-zero-to-gpu-a-guide-to-building-and-scaling-production-ready-27750.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Faster assisted generation support for Intel Gaudi</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/faster-assisted-generation-support-for-intel-gaudi-26916.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/faster-assisted-generation-support-for-intel-gaudi-26916.html</guid>
+                <title>NVIDIA Releases 6 Million Multi-Lingual Reasoning Dataset</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/nvidia-releases-6-million-multi-lingual-reasoning-dataset-27748.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/nvidia-releases-6-million-multi-lingual-reasoning-dataset-27748.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Accelerating Protein Language Model ProtST on Intel Gaudi 2</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/accelerating-protein-language-model-protst-on-intel-gaudi-2-26883.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/accelerating-protein-language-model-protst-on-intel-gaudi-2-26883.html</guid>
+                <title>Tech Report: Accelerating Qwen3-8B Agent on Intel® Core™ Ultra with Depth-Pruned Draft Models</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-accelerating-qwen3-8b-agent-on-intel-core-ultra-with--27727.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-accelerating-qwen3-8b-agent-on-intel-core-ultra-with--27727.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Latest Update: Serverless Inference with Hugging Face and NVIDIA NIM</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-serverless-inference-with-hugging-face-and-nvidia-n-26850.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-serverless-inference-with-hugging-face-and-nvidia-n-26850.html</guid>
+                <title>Get your VLM running in 3 simple steps on Intel CPUs</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/get-your-vlm-running-in-3-simple-steps-on-intel-cpus-27721.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/get-your-vlm-running-in-3-simple-steps-on-intel-cpus-27721.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
             <item>
-                <title>Industry News: Optimize and deploy with Optimum-Intel and OpenVINO GenAI</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-optimize-and-deploy-with-optimum-intel-and-openvino-26810.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-optimize-and-deploy-with-optimum-intel-and-openvino-26810.html</guid>
+                <title>Join the AMD Open Robotics Hackathon</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/join-the-amd-open-robotics-hackathon-27703.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/join-the-amd-open-robotics-hackathon-27703.html</guid>
                 <description>Content not available. → Read original article...</description>
             </item>
 </channel>
