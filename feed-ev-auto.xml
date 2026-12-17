@@ -4,8 +4,49 @@
     <title>Portal Berita - EV & Auto</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for EV & Auto.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 04:32:56 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:22:31 -0000</lastBuildDate>
     
+            <item>
+                <title>Used Car Salesbots? Honesty and Credulity of LLMs as Bargaining Agents under Partial Information</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/used-car-salesbots-honesty-and-credulity-of-llms-as-bargaining-ag-28409.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/used-car-salesbots-honesty-and-credulity-of-llms-as-bargaining-ag-28409.html</guid>
+                <description>arXiv:2605.31445v3 Announce Type: replace-cross 
+Abstract: In this work we study agents in simulated bargaining scenarios, where a buyer and a seller communicate through a text channel and attempt to negotiate mutually beneficial trades, under different information regimes (compl...</description>
+            </item>
+            <item>
+                <title>cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/cognition-neurosymbolic-foundation-for-trustworthy-autonomous-age-28340.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/cognition-neurosymbolic-foundation-for-trustworthy-autonomous-age-28340.html</guid>
+                <description>It has been revealed that arXiv:2612.15388v2 Announce Type: replace 
+Abstract: Large language models (LLMs) have enabled agents to handle complex, real-world interaction, yet they remain unreliable on tasks that require multi-step reasoning under strict rules: accuracy degrades a...</description>
+            </item>
+            <item>
+                <title>Tech Report: Multi-objective molecular inverse design through weighted and autonomous preference optimization</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-multi-objective-molecular-inverse-design-through-weig-28125.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-multi-objective-molecular-inverse-design-through-weig-28125.html</guid>
+                <description>In a recent development, arXiv:2612.25761v1 Announce Type: cross 
+Abstract: We introduce a framework for generative molecular inverse design that uses weighted preferences to balance competing properties. The weights control how molecular comparisons are combined for direct prefe...</description>
+            </item>
+            <item>
+                <title>When Does Surrounding Traffic Help Vehicle Re-Identification?</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/when-does-surrounding-traffic-help-vehicle-re-identification-28110.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/when-does-surrounding-traffic-help-vehicle-re-identification-28110.html</guid>
+                <description>arXiv:2612.25573v1 Announce Type: cross 
+Abstract: Can the traffic around a vehicle help to identify it across cameras? Vehicle re-identification finds the same vehicle in different cameras, mostly by how it looks, and this often fails when many vehicles look alike. The vehicles ...</description>
+            </item>
+            <item>
+                <title>Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/codar-bio-bench-evaluating-autonomous-agents-on-open-ended-bioinf-27990.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/codar-bio-bench-evaluating-autonomous-agents-on-open-ended-bioinf-27990.html</guid>
+                <description>According to recent reports, arXiv:2612.25928v1 Announce Type: new 
+Abstract: In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single r...</description>
+            </item>
+            <item>
+                <title>How Sevii builds autonomous cyber defense agents with Amazon Bedrock</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedr-27930.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedr-27930.html</guid>
+                <description>It has been revealed that organizations with large, distributed estates must protect a growing attack surface as alert volume grows. A security operations center (SOC) can prioritize urgent detections, but it often can’t investigate each signal before a threat actor moves through...</description>
+            </item>
             <item>
                 <title>Mitsubishi Electric GX Works3</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/mitsubishi-electric-gx-works3-27452.html</link>
@@ -36,33 +77,6 @@ Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Sui
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/vlaad-learning-collision-aware-representations-from-driving-failu-27159.html</guid>
                 <description>It has been revealed that arXiv:2603.25946v2 Announce Type: replace-cross 
 Abstract: High infraction rates remain a major bottleneck for end-to-end (E2E) autonomous driving, as evidenced by the persistent gap between strong open-loop performance and limited closed-loop driving pe...</description>
-            </item>
-            <item>
-                <title>Open Perception Error Models for Connected and Autonomous Driving</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/open-perception-error-models-for-connected-and-autonomous-driving-26789.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/open-perception-error-models-for-connected-and-autonomous-driving-26789.html</guid>
-                <description>Sources indicate that arXiv:2612.23484v1 Announce Type: cross 
-Abstract: Connected and Autonomous Vehicles (CAVs) rely on sensing and perception systems to detect and characterize objects in their surroundings. Modelling the performance of these systems by explicitly reproducing ...</description>
-            </item>
-            <item>
-                <title>Breaking: Autonomous Intracardiac Echocardiography View Acquisition by Closed-loop Robotic Control from Catheter-tip Ultrasound</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-autonomous-intracardiac-echocardiography-view-acquisitio-26722.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-autonomous-intracardiac-echocardiography-view-acquisitio-26722.html</guid>
-                <description>arXiv:2612.23042v1 Announce Type: cross 
-Abstract: Intracardiac echocardiography (ICE) guides many cardiac interventions, yet acquiring and re-acquiring diagnostic views remains technically demanding and operator dependent because the imaging sensor is embedded in a flexible cath...</description>
-            </item>
-            <item>
-                <title>End-to-End Condition Monitoring of a VFD-Driven Induction Motor Using Commercial IO-Link Vibration Sensors and a 1D Convolutional Neural Network</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/end-to-end-condition-monitoring-of-a-vfd-driven-induction-motor-u-26557.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/end-to-end-condition-monitoring-of-a-vfd-driven-induction-motor-u-26557.html</guid>
-                <description>Industry observers note that arXiv:2612.23637v1 Announce Type: new 
-Abstract: Automated monitoring of variable-frequency-drive (VFD) induction motors requires moving beyond static alarm thresholds and offline benchmarks. We build and stress-test an operating-regime monitoring pip...</description>
-            </item>
-            <item>
-                <title>Breaking: How Sevii builds autonomous cyber defense agents with Amazon Bedrock</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-how-sevii-builds-autonomous-cyber-defense-agents-with-am-26477.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-how-sevii-builds-autonomous-cyber-defense-agents-with-am-26477.html</guid>
-                <description>Organizations with large, distributed estates must protect a growing attack surface as alert volume grows. A security operations center (SOC) can prioritize urgent detections, but it often can’t investigate each signal before a threat actor moves through an environment, which can...</description>
             </item>
 </channel>
 </rss>
