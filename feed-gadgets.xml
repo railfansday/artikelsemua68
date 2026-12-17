@@ -4,8 +4,37 @@
     <title>Portal Berita - Gadgets</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for Gadgets.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 12:22:31 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:51:24 -0000</lastBuildDate>
     
+            <item>
+                <title>Using Stable Diffusion with Core ML on Apple Silicon</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-29113.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-29113.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-28907.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-28907.html</guid>
+                <description>Last November, we introduced AnyLanguageModel on this blog:
+a drop-in replacement for Apple's Foundation Models framework
+that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
+but weren't always sure how to get...</description>
+            </item>
+            <item>
+                <title>Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--28900.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--28900.html</guid>
+                <description>Language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. Industry observers note that say a customer calls your support line. First, you want to know what they remarked (speech recognition). The...</description>
+            </item>
+            <item>
+                <title>Siemens Building X Access for Android/iOS</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/siemens-building-x-access-for-androidios-28847.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/siemens-building-x-access-for-androidios-28847.html</guid>
+                <description>View CSAF
+Summary
+Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Sieme...</description>
+            </item>
             <item>
                 <title>Faster Stable Diffusion with Core ML on iPhone, iPad, and Mac</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-28518.html</link>
@@ -37,42 +66,6 @@ Abstract: Proactive streaming video understanding requires not only recognizing 
                 <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-27700.html</link>
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-anylanguagemodel-one-api-for-local-and-remote-llms-on-27700.html</guid>
                 <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-27515.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/anylanguagemodel-10-one-year-of-local-models-on-apple-platforms-27515.html</guid>
-                <description>Sources indicate that last November, we introduced AnyLanguageModel on this blog:
-a drop-in replacement for Apple's Foundation Models framework
-that lets you choose the model and provider your app uses. We heard from app developers who were curious about local models
-but weren't ...</description>
-            </item>
-            <item>
-                <title>Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--27508.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-anyspeechrecognizer-and-anydecisionmodel-open-models--27508.html</guid>
-                <description>It has been revealed that language models can do a lot. They write, summarize, translate, and call tools. But they're only a small part of what machine learning can do. Recent findings suggest that say a customer calls your support line. First, you want to know what they said (sp...</description>
-            </item>
-            <item>
-                <title>Tech Report: Siemens Building X Access for Android/iOS</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-siemens-building-x-access-for-androidios-27414.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-siemens-building-x-access-for-androidios-27414.html</guid>
-                <description>View CSAF
-Summary
-Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Sieme...</description>
-            </item>
-            <item>
-                <title>Using Stable Diffusion with Core ML on Apple Silicon</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-27069.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/using-stable-diffusion-with-core-ml-on-apple-silicon-27069.html</guid>
-                <description>Content not available. → Read original article...</description>
-            </item>
-            <item>
-                <title>PokeBot: Physics-Ready Digital Twins from a Phone and a Poke</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/pokebot-physics-ready-digital-twins-from-a-phone-and-a-poke-26992.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/pokebot-physics-ready-digital-twins-from-a-phone-and-a-poke-26992.html</guid>
-                <description>According to recent reports, arXiv:2612.25144v1 Announce Type: cross 
-Abstract: Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot...</description>
             </item>
 </channel>
 </rss>

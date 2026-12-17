@@ -4,8 +4,39 @@
     <title>Portal Berita - EV & Auto</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for EV & Auto.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 12:22:31 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:51:24 -0000</lastBuildDate>
     
+            <item>
+                <title>Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-modicon-pacdrive-ecostruxure-microgrid-battery-28856.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-modicon-pacdrive-ecostruxure-microgrid-battery-28856.html</guid>
+                <description>Recent findings suggest that view CSAF
+Summary
+Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations p...</description>
+            </item>
+            <item>
+                <title>Schneider Electric PowerLogic Engineering Suite</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-powerlogic-engineering-suite-28841.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-powerlogic-engineering-suite-28841.html</guid>
+                <description>Sources indicate that view CSAF
+Summary
+Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a ...</description>
+            </item>
+            <item>
+                <title>The Averaging Principle for Non-autonomous Slow-fast Stochastic Differential Equations and an Application to a Local Stochastic Volatility Model</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/the-averaging-principle-for-non-autonomous-slow-fast-stochastic-d-28801.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/the-averaging-principle-for-non-autonomous-slow-fast-stochastic-d-28801.html</guid>
+                <description>According to recent reports, arXiv:2012.09082v3 Announce Type: replace-cross 
+Abstract: In this work we study the averaging principle for non-autonomous slow-fast systems of stochastic differential equations. In particular in the first part we prove the averaging principle assumi...</description>
+            </item>
+            <item>
+                <title>Latest Update: Mitsubishi Electric GX Works3</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-mitsubishi-electric-gx-works3-28790.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-mitsubishi-electric-gx-works3-28790.html</guid>
+                <description>View CSAF
+Summary
+A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in G...</description>
+            </item>
             <item>
                 <title>Used Car Salesbots? Honesty and Credulity of LLMs as Bargaining Agents under Partial Information</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/used-car-salesbots-honesty-and-credulity-of-llms-as-bargaining-ag-28409.html</link>
@@ -46,37 +77,6 @@ Abstract: In open-ended bioinformatics research, several analyses can support de
                 <link>https://railfansday.github.io/artikelsemua68/artikel/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedr-27930.html</link>
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedr-27930.html</guid>
                 <description>It has been revealed that organizations with large, distributed estates must protect a growing attack surface as alert volume grows. A security operations center (SOC) can prioritize urgent detections, but it often can’t investigate each signal before a threat actor moves through...</description>
-            </item>
-            <item>
-                <title>Mitsubishi Electric GX Works3</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/mitsubishi-electric-gx-works3-27452.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/mitsubishi-electric-gx-works3-27452.html</guid>
-                <description>View CSAF
-Summary
-A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in G...</description>
-            </item>
-            <item>
-                <title>Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-modicon-pacdrive-ecostruxure-microgrid-battery-27381.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-modicon-pacdrive-ecostruxure-microgrid-battery-27381.html</guid>
-                <description>Sources indicate that view CSAF
-Summary
-Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided...</description>
-            </item>
-            <item>
-                <title>Schneider Electric PowerLogic Engineering Suite</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-powerlogic-engineering-suite-27337.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-powerlogic-engineering-suite-27337.html</guid>
-                <description>View CSAF
-Summary
-Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment fo...</description>
-            </item>
-            <item>
-                <title>VLAAD: Learning Collision-Aware Representations from Driving Failures for Closed-Loop Autonomous Driving</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/vlaad-learning-collision-aware-representations-from-driving-failu-27159.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/vlaad-learning-collision-aware-representations-from-driving-failu-27159.html</guid>
-                <description>It has been revealed that arXiv:2603.25946v2 Announce Type: replace-cross 
-Abstract: High infraction rates remain a major bottleneck for end-to-end (E2E) autonomous driving, as evidenced by the persistent gap between strong open-loop performance and limited closed-loop driving pe...</description>
             </item>
 </channel>
 </rss>
