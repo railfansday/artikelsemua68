@@ -4,105 +4,99 @@
     <title>Portal Berita - AI & Tech</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for AI & Tech.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 12:00:18 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:23:23 -0000</lastBuildDate>
     
             <item>
-                <title>Industry News: Fit for the race: The anatomy of an AI-native organization</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-fit-for-the-race-the-anatomy-of-an-ai-native-organi-30640.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-fit-for-the-race-the-anatomy-of-an-ai-native-organi-30640.html</guid>
-                <description>The structure of AI-native companies provides established organizations with valuable insights as they rethink their operating models for an agentic future. → Read original article...</description>
+                <title>AI in the Australian for-purpose sector: How to pilot safely</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely-30830.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely-30830.html</guid>
+                <description>Choose a meaningful workflow—not another AI tool—to test value, manage risk, and build confidence across your organisation. → Read original article...</description>
             </item>
             <item>
-                <title>Where physical and digital AI meet: A talk with Trimble CEO Rob Painter</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/where-physical-and-digital-ai-meet-a-talk-with-trimble-ceo-rob-pa-30634.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/where-physical-and-digital-ai-meet-a-talk-with-trimble-ceo-rob-pa-30634.html</guid>
-                <description>The leader reflects on his firm’s evolution from GPS pioneer to construction technology leader and on how AI could transform the way the built world is designed and constructed. → Read original article...</description>
+                <title>Beyond backup: The upcoming economics of battery storage at AI data centers</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/beyond-backup-the-upcoming-economics-of-battery-storage-at-ai-dat-30827.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/beyond-backup-the-upcoming-economics-of-battery-storage-at-ai-dat-30827.html</guid>
+                <description>The race to build AI data centers is becoming a race for electricity. Here’s how battery storage is helping operators get on line faster, stay ahead, and improve their economics. → Read original article...</description>
             </item>
             <item>
-                <title>Putting AI to work when disaster strikes</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/putting-ai-to-work-when-disaster-strikes-30633.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/putting-ai-to-work-when-disaster-strikes-30633.html</guid>
-                <description>According to recent reports, mcKinsey helped found Data Insights for Social and Humanitarian Action (DISHA), a UN Global Pulse-led initiative that brings together humanitarian organizations, technology companies, data providers, and funders. The coalition is turning advances in A...</description>
+                <title>How agentic modernization can break the tech-debt spiral to enable AI at scale</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/how-agentic-modernization-can-break-the-tech-debt-spiral-to-enabl-30825.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/how-agentic-modernization-can-break-the-tech-debt-spiral-to-enabl-30825.html</guid>
+                <description>AI won’t automatically make legacy modernization easy. But it can help companies understand their technology estates to simplify scope before they modernize and then accelerate delivery. → Read original article...</description>
             </item>
             <item>
-                <title>The next phase of AI infrastructure</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/the-next-phase-of-ai-infrastructure-30629.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/the-next-phase-of-ai-infrastructure-30629.html</guid>
-                <description>Vertiv CEO Giordano Albertazzi on why integration, efficiency, scale, and speed will define the decade ahead for data centers. → Read original article...</description>
+                <title>Wire It, Run It, Deploy It: AI Workflows in Gradio</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/wire-it-run-it-deploy-it-ai-workflows-in-gradio-30820.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/wire-it-run-it-deploy-it-ai-workflows-in-gradio-30820.html</guid>
+                <description>Most interesting AI apps are pipelines. You generate an image, then cut out its background if you want to, or edit it into something fresh. You write a script, then generate a voice for it, or swap the voice while keeping the script the same. We usually wire these steps together ...</description>
             </item>
             <item>
-                <title>Tech Report: Why OpenAI’s chief economist is bullish on humans</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-why-openais-chief-economist-is-bullish-on-humans-30626.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-why-openais-chief-economist-is-bullish-on-humans-30626.html</guid>
-                <description>Ronnie Chatterji explains why some AI projects succeed and others fail—and why human judgment is vital to converting AI investment into growth. → Read original article...</description>
+                <title>Introducing @huggingface/kernels: 200+ WebGPU Kernels for Local AI</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-huggingfacekernels-200-webgpu-kernels-for-local-ai-30814.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-huggingfacekernels-200-webgpu-kernels-for-local-ai-30814.html</guid>
+                <description>Industry observers note that one of our biggest goals on the WebAI team at Hugging Face is to make browser inference as fast and as user-friendly as possible. Getting there is a multi-layer effort: models need browser-friendly representations, runtimes need to build efficient exe...</description>
             </item>
             <item>
-                <title>The future of marketing: Unlocking enterprise growth with AI</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/the-future-of-marketing-unlocking-enterprise-growth-with-ai-30625.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/the-future-of-marketing-unlocking-enterprise-growth-with-ai-30625.html</guid>
-                <description>CEOs expect measurable growth from marketing. CMOs can reinvent marketing using agentic AI as a true engine of growth, but success requires redesigning the organization, not just adopting the tools. → Read original article...</description>
+                <title>BenchMIRT: What are LLM benchmarks actually measuring?</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/benchmirt-what-are-llm-benchmarks-actually-measuring-30813.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/benchmirt-what-are-llm-benchmarks-actually-measuring-30813.html</guid>
+                <description>📄 Tech Report: http://allenai.org/papers/benchmirt | 📊 Data: https://huggingface.co/collections/allenai/benchmirt | 💻 Code: https://github.com/allenai/BenchMIRT. Today we’re introducing BenchMIRT, a new method for auditing LLM benchmarks at the level of individual prompts—the que...</description>
             </item>
             <item>
-                <title>Tech Report: Business value and disruption from AI</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-business-value-and-disruption-from-ai-30624.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-business-value-and-disruption-from-ai-30624.html</guid>
-                <description>AI will expand value while disrupting who holds it. With up to $12 trillion at stake by 2035, businesses should look to the competitive advantages that AI strengthens and move early. → Read original article...</description>
+                <title>Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/welcome-muse-spark-open-open-weight-frontier-multimodal-mixture-o-30789.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/welcome-muse-spark-open-open-weight-frontier-multimodal-mixture-o-30789.html</guid>
+                <description>In a recent development, muse Spark Open is an open-weight model from Meta. The mixture of experts model brings text, images, audio, and video into a model with approximately 816 billion parameters, around 42 billion active per token, and a context window of up to one million tok...</description>
             </item>
             <item>
-                <title>EtherWM: Large Video Models for Minute-Long Robot World Modeling</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/etherwm-large-video-models-for-minute-long-robot-world-modeling-30622.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/etherwm-large-video-models-for-minute-long-robot-world-modeling-30622.html</guid>
-                <description>In a recent development, arXiv:2612.26939v2 Announce Type: replace-cross 
-Abstract: Adapting large video models to robot world modeling requires action following and interaction consistency to persist over minutes. We present EtherWM, which adapts 33B MiniMax-H3 through explicit ...</description>
+                <title>Tech Report: Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-announcing-project-protostar-making-publicly-funded-s-30768.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-announcing-project-protostar-making-publicly-funded-s-30768.html</guid>
+                <description>An initiative bringing together universities, research organizations, industry, and the open science community to make publicly funded research easier to discover, reuse, and build upon. Today, we're announcing Project ProtoStar, an initiative to unlock the potential of publicly ...</description>
             </item>
             <item>
-                <title>Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/uni-mapx-metric-point-clouds-as-shared-state-for-robot-use-agents-30620.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/uni-mapx-metric-point-clouds-as-shared-state-for-robot-use-agents-30620.html</guid>
-                <description>According to recent reports, arXiv:2612.22483v3 Announce Type: replace-cross 
-Abstract: Language models can now operate robots: they look through the robot's cameras, write control code, and read back what happened. Yet manipulation is metric. A plug meets its socket within milli...</description>
+                <title>Tech Report: Granite Switch 4.1.1 — Revision models like you update software</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-granite-switch-411-revision-models-like-you-update-so-30767.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-granite-switch-411-revision-models-like-you-update-so-30767.html</guid>
+                <description>Just over a week ago, we released Granite Switch 4.1, showing that our modular Switch architecture lets you configure a language model with specialized, cache-efficient adapters — adding new expertise on a single endpoint. Granite Switch 4.1.1 is a patch release. The version numb...</description>
             </item>
             <item>
-                <title>Industry News: Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-who-guards-the-guard-measuring-and-enforcing-execut-30619.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-who-guards-the-guard-measuring-and-enforcing-execut-30619.html</guid>
-                <description>It has been revealed that arXiv:2612.22175v2 Announce Type: replace-cross 
-Abstract: A pre-tool security guard can return a canonical Deny while executing an unauthorized side effect on the host. Production AI coding agents invoke user-authored lifecycle hooks with developer priv...</description>
+                <title>Pay for Hugging Face Hub with your Google Cloud Account</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/pay-for-hugging-face-hub-with-your-google-cloud-account-30753.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/pay-for-hugging-face-hub-with-your-google-cloud-account-30753.html</guid>
+                <description>You can now link your Hugging Face organization to your Google Cloud account, so that your Hugging Face usage reveals up on your Google Cloud bill instead of being charged to a credit card. Get started on the Google Cloud Marketplace. Hugging Face is where teams find, build and r...</description>
             </item>
             <item>
-                <title>Large Language Models Can Edit Robot Policies in Weight Space</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/large-language-models-can-edit-robot-policies-in-weight-space-30610.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/large-language-models-can-edit-robot-policies-in-weight-space-30610.html</guid>
-                <description>In a recent development, arXiv:2612.14417v2 Announce Type: replace-cross 
-Abstract: Recent studies show that large language models can directly edit neural network weights without backpropagation. However, this capability remains largely unexplored in robot control, where policie...</description>
+                <title>LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/llmon-an-llm-native-markup-language-now-in-granite-41-3b-and-8b-30748.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/llmon-an-llm-native-markup-language-now-in-granite-41-3b-and-8b-30748.html</guid>
+                <description>LLMs rely on their context to generate the next set of tokens. Over a long trajectory, the context fills with numerous types of components: a system prompt, past conversation turns, instructions that act on retrieved documents, tool responses or user data, requirements constraini...</description>
             </item>
             <item>
-                <title>From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/from-denial-to-detour-how-recovery-hints-enable-authorization-byp-30602.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/from-denial-to-detour-how-recovery-hints-enable-authorization-byp-30602.html</guid>
-                <description>According to recent reports, arXiv:2611.37500v4 Announce Type: replace-cross 
-Abstract: The host of an LLM agent enforces its policy by denying tool calls. In the three hosts we examined (OpenAI Agents SDK, Gemini CLI and Codex CLI), a denial reaches the model as ordinary tool-re...</description>
+                <title>Cybersecurity and AI: Integrating and Building on Existing NIST Guidelines</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/cybersecurity-and-ai-integrating-and-building-on-existing-nist-gu-30740.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/cybersecurity-and-ai-integrating-and-building-on-existing-nist-gu-30740.html</guid>
+                <description>Kat is the Program Manager for the NIST  Cybersecurity for IoT Program for and the  Cybersecurity, Privacy and AI Program. Before joining NIST, Kat worked in the private sector leading organizations in the development and execution of their ICT strategies. → Read original article...</description>
             </item>
             <item>
-                <title>Tech Report: StatePortal: Agentic Checkpoint Synthesis for Testing Deep States in Interactive Software</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-stateportal-agentic-checkpoint-synthesis-for-testing--30595.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-stateportal-agentic-checkpoint-synthesis-for-testing--30595.html</guid>
-                <description>Industry observers note that arXiv:2611.23257v2 Announce Type: replace-cross 
-Abstract: Large language models have reduced the effort to generate code for interactive software with graphical user interfaces (GUIs). For such software, a key testing bottleneck is reaching a deep st...</description>
+                <title>Breaking: Reflections from the First Cyber AI Profile Workshop</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-reflections-from-the-first-cyber-ai-profile-workshop-30731.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-reflections-from-the-first-cyber-ai-profile-workshop-30731.html</guid>
+                <description>Industry observers note that kat is the Program Manager for the NIST  Cybersecurity for IoT Program for and the  Cybersecurity, Privacy and AI Program. Before joining NIST, Kat worked in the private sector leading organizations in the development and execution of their ICT strate...</description>
             </item>
             <item>
-                <title>When Safety Becomes an Attack Surface: Manipulating Abstention in Tool-Using AI Agents</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/when-safety-becomes-an-attack-surface-manipulating-abstention-in--30593.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/when-safety-becomes-an-attack-surface-manipulating-abstention-in--30593.html</guid>
-                <description>It has been revealed that arXiv:2611.14864v2 Announce Type: replace-cross 
-Abstract: A tool-using agent may refuse legitimate work when a document falsely claims that approval has been withdrawn. We paired each of 51 action tasks from the AgentAbstain benchmark with a copy that a...</description>
+                <title>Edge AI in wonderland</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/edge-ai-in-wonderland-30729.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/edge-ai-in-wonderland-30729.html</guid>
+                <description>If you know me, you probably already know how passionate I am about edge AI (and, of course, tinyML!). And if you ask me why, the answer is simple: Edge AI means carrying intelligence with me wherever I go. Imagine sitting at an airport, on a plane, on a train, or traveling somew...</description>
             </item>
             <item>
-                <title>OR-License: Evaluating LLM Agents as Real-World Operations Research Practitioners</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/or-license-evaluating-llm-agents-as-real-world-operations-researc-30588.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/or-license-evaluating-llm-agents-as-real-world-operations-researc-30588.html</guid>
-                <description>arXiv:2610.24087v3 Announce Type: replace-cross 
-Abstract: Can large language model (LLM) agents deliver expert-level operations research (OR) solutions directly from original client materials, without prior expert reformulation? Existing OR benchmarks typically begin with self-c...</description>
+                <title>Schneider Electric Google Brotli Decoder</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-google-brotli-decoder-30723.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-google-brotli-decoder-30723.html</guid>
+                <description>It has been revealed that view CSAF
+Summary
+Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party ...</description>
             </item>
 </channel>
 </rss>

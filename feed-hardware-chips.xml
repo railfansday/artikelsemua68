@@ -4,8 +4,20 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 12:00:18 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:23:23 -0000</lastBuildDate>
     
+            <item>
+                <title>Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-the-llamacpp-benchmark-dashboard-for-amd-ryzen-and-ra-30734.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-the-llamacpp-benchmark-dashboard-for-amd-ryzen-and-ra-30734.html</guid>
+                <description>Industry observers note that the llama.cpp × AMD Benchmark dashboard is available on Hugging Face. It lets you track prompt processing and text generation performance across llama.cpp builds, models, and quantizations, so you can explore how local inference performs on AMD Ryzen ...</description>
+            </item>
+            <item>
+                <title>Industry News: What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-what-you-can-build-in-24-hours-with-small-language--30690.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-what-you-can-build-in-24-hours-with-small-language--30690.html</guid>
+                <description>Dharma-AI was one of the startups Lenovo and NVIDIA selected for their hackathon. There, we trained two models, quantized two, served four at once and let two of them keep learning overnight, all on one ThinkStation PGX. This is the architecture, the training runs, the continuous...</description>
+            </item>
             <item>
                 <title>Scaling-up BERT Inference on CPU (Part 1)</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/scaling-up-bert-inference-on-cpu-part-1-30479.html</link>
@@ -85,19 +97,6 @@ Abstract: GPU graph-based ANNS exposes abundant parallelism in neighbor expansio
                 <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-optimize-and-deploy-with-optimum-intel-and-openvino-30046.html</link>
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-optimize-and-deploy-with-optimum-intel-and-openvino-30046.html</guid>
                 <description>It has been revealed that deploying Transformers models at the edge or client-side requires careful consideration of performance and compatibility. Python, though powerful, is not always ideal for such deployments, especially in environments dominated by C++. This blog will guide...</description>
-            </item>
-            <item>
-                <title>Latest Update: DIC: Decoupling GPU-Initiated Communication from RNIC Control Interfaces</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-dic-decoupling-gpu-initiated-communication-from-rni-30020.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-dic-decoupling-gpu-initiated-communication-from-rni-30020.html</guid>
-                <description>arXiv:2612.28874v1 Announce Type: new 
-Abstract: In Mixture-of-Experts (MoE) inference, GPU kernels determine the destination and size of each transfer at run time. Two common software paths use host proxy threads or GPU threads to build work-queue entries (WQEs) for a remote dir...</description>
-            </item>
-            <item>
-                <title>Introducing the AMD 5th Gen EPYC™ CPU</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-the-amd-5th-gen-epyc-cpu-30009.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-the-amd-5th-gen-epyc-cpu-30009.html</guid>
-                <description>AMD has just unveiled its 5th generation of server-grade EPYC CPU based on Zen5 architecture - also known as Turin. It provides a significant boost in performance, especially with a higher number of core count reaching up to 192 and 384 threads. From Large Language Models (LLMs) ...</description>
             </item>
 </channel>
 </rss>

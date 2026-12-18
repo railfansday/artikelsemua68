@@ -4,8 +4,45 @@
     <title>Portal Berita - EV & Auto</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for EV & Auto.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 12:00:18 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:23:23 -0000</lastBuildDate>
     
+            <item>
+                <title>Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-modicon-pacdrive-ecostruxure-microgrid-battery-30721.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-modicon-pacdrive-ecostruxure-microgrid-battery-30721.html</guid>
+                <description>View CSAF
+Summary
+Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauth...</description>
+            </item>
+            <item>
+                <title>Tech Report: Schneider Electric PowerLogic Engineering Suite</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-schneider-electric-powerlogic-engineering-suite-30700.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-schneider-electric-powerlogic-engineering-suite-30700.html</guid>
+                <description>View CSAF
+Summary
+Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment fo...</description>
+            </item>
+            <item>
+                <title>Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/codar-bio-bench-evaluating-autonomous-agents-on-open-ended-bioinf-30658.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/codar-bio-bench-evaluating-autonomous-agents-on-open-ended-bioinf-30658.html</guid>
+                <description>arXiv:2612.25928v2 Announce Type: replace 
+Abstract: Open-ended bioinformatics studies admit multiple defensible conclusions. Evaluating an autonomous research agent must go beyond the final answer to ask whether each claim is backed by a reproducible analysis and by figures trac...</description>
+            </item>
+            <item>
+                <title>How Sevii builds autonomous cyber defense agents with Amazon Bedrock</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedr-30657.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedr-30657.html</guid>
+                <description>Organizations with large, distributed estates must protect a growing attack surface as alert volume grows. A security operations center (SOC) can prioritize urgent detections, but it often can’t investigate each signal before a threat actor moves through an environment, which can...</description>
+            </item>
+            <item>
+                <title>Mitsubishi Electric GX Works3</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/mitsubishi-electric-gx-works3-30655.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/mitsubishi-electric-gx-works3-30655.html</guid>
+                <description>View CSAF
+Summary
+A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in G...</description>
+            </item>
             <item>
                 <title>Decision Making and Ride Comfort Evaluation Based on Lane-Change Prediction for Autonomous Vehicles</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/decision-making-and-ride-comfort-evaluation-based-on-lane-change--30589.html</link>
@@ -54,64 +91,6 @@ Abstract: Cyber threat intelligence is shared at different levels of abstraction
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-offline-abstract-world-model-for-autonomous-racing-fr-30089.html</guid>
                 <description>In a recent development, arXiv:2612.27239v1 Announce Type: cross 
 Abstract: Autonomous racing remains challenging due to the difficulty of generalizing learned driving policies to unseen tracks. Conventional approaches often rely on explicit state estimation, which can introduce ...</description>
-            </item>
-            <item>
-                <title>Tech Report: Multi-objective molecular inverse design through weighted and autonomous preference optimization</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-multi-objective-molecular-inverse-design-through-weig-29441.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-multi-objective-molecular-inverse-design-through-weig-29441.html</guid>
-                <description>Industry observers note that arXiv:2612.25761v1 Announce Type: cross 
-Abstract: We introduce a framework for generative molecular inverse design that uses weighted preferences to balance competing properties. The weights control how molecular comparisons are combined for direct p...</description>
-            </item>
-            <item>
-                <title>When Does Surrounding Traffic Help Vehicle Re-Identification?</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/when-does-surrounding-traffic-help-vehicle-re-identification-29418.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/when-does-surrounding-traffic-help-vehicle-re-identification-29418.html</guid>
-                <description>arXiv:2612.25573v1 Announce Type: cross 
-Abstract: Can the traffic around a vehicle help to identify it across cameras? Vehicle re-identification finds the same vehicle in different cameras, mostly by how it looks, and this often fails when many vehicles look alike. The vehicles ...</description>
-            </item>
-            <item>
-                <title>Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/codar-bio-bench-evaluating-autonomous-agents-on-open-ended-bioinf-29291.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/codar-bio-bench-evaluating-autonomous-agents-on-open-ended-bioinf-29291.html</guid>
-                <description>Sources indicate that arXiv:2612.25928v1 Announce Type: new 
-Abstract: In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single referenc...</description>
-            </item>
-            <item>
-                <title>How Sevii builds autonomous cyber defense agents with Amazon Bedrock</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedr-29231.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedr-29231.html</guid>
-                <description>Organizations with large, distributed estates must protect a growing attack surface as alert volume grows. A security operations center (SOC) can prioritize urgent detections, but it often can’t investigate each signal before a threat actor moves through an environment, which can...</description>
-            </item>
-            <item>
-                <title>Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-modicon-pacdrive-ecostruxure-microgrid-battery-28856.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-modicon-pacdrive-ecostruxure-microgrid-battery-28856.html</guid>
-                <description>Recent findings suggest that view CSAF
-Summary
-Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations p...</description>
-            </item>
-            <item>
-                <title>Schneider Electric PowerLogic Engineering Suite</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-powerlogic-engineering-suite-28841.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-powerlogic-engineering-suite-28841.html</guid>
-                <description>Sources indicate that view CSAF
-Summary
-Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a ...</description>
-            </item>
-            <item>
-                <title>The Averaging Principle for Non-autonomous Slow-fast Stochastic Differential Equations and an Application to a Local Stochastic Volatility Model</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/the-averaging-principle-for-non-autonomous-slow-fast-stochastic-d-28801.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/the-averaging-principle-for-non-autonomous-slow-fast-stochastic-d-28801.html</guid>
-                <description>According to recent reports, arXiv:2012.09082v3 Announce Type: replace-cross 
-Abstract: In this work we study the averaging principle for non-autonomous slow-fast systems of stochastic differential equations. In particular in the first part we prove the averaging principle assumi...</description>
-            </item>
-            <item>
-                <title>Latest Update: Mitsubishi Electric GX Works3</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-mitsubishi-electric-gx-works3-28790.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-mitsubishi-electric-gx-works3-28790.html</guid>
-                <description>View CSAF
-Summary
-A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in G...</description>
             </item>
 </channel>
 </rss>
