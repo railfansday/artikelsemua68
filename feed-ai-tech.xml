@@ -4,99 +4,99 @@
     <title>Portal Berita - AI & Tech</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for AI & Tech.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 17:23:23 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 22:07:45 -0000</lastBuildDate>
     
             <item>
-                <title>AI in the Australian for-purpose sector: How to pilot safely</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely-30830.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/ai-in-the-australian-for-purpose-sector-how-to-pilot-safely-30830.html</guid>
-                <description>Choose a meaningful workflow—not another AI tool—to test value, manage risk, and build confidence across your organisation. → Read original article...</description>
+                <title>Tech Report: ‘Guardrails before scale’ key to speed in agentic software development</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-guardrails-before-scale-key-to-speed-in-agentic-softw-30897.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-guardrails-before-scale-key-to-speed-in-agentic-softw-30897.html</guid>
+                <description>Sonatype CEO Bhagwat Swaroop makes a case for redesigning software development around continuous verification, developer-native governance, and machine-speed guardrails. → Read original article...</description>
             </item>
             <item>
-                <title>Beyond backup: The upcoming economics of battery storage at AI data centers</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/beyond-backup-the-upcoming-economics-of-battery-storage-at-ai-dat-30827.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/beyond-backup-the-upcoming-economics-of-battery-storage-at-ai-dat-30827.html</guid>
-                <description>The race to build AI data centers is becoming a race for electricity. Here’s how battery storage is helping operators get on line faster, stay ahead, and improve their economics. → Read original article...</description>
+                <title>Scaling agentic AI across the healthcare revenue cycle</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/scaling-agentic-ai-across-the-healthcare-revenue-cycle-30896.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/scaling-agentic-ai-across-the-healthcare-revenue-cycle-30896.html</guid>
+                <description>Most health systems now use AI in the revenue cycle, but few have seen tangible results. Success stems from partnering across functions and building agentic systems for orchestration, intelligence, and quality control. → Read original article...</description>
             </item>
             <item>
-                <title>How agentic modernization can break the tech-debt spiral to enable AI at scale</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/how-agentic-modernization-can-break-the-tech-debt-spiral-to-enabl-30825.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/how-agentic-modernization-can-break-the-tech-debt-spiral-to-enabl-30825.html</guid>
-                <description>AI won’t automatically make legacy modernization easy. But it can help companies understand their technology estates to simplify scope before they modernize and then accelerate delivery. → Read original article...</description>
+                <title>AI’s next power play: Perspectives on the future of AI infrastructure</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/ais-next-power-play-perspectives-on-the-future-of-ai-infrastructu-30895.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/ais-next-power-play-perspectives-on-the-future-of-ai-infrastructu-30895.html</guid>
+                <description>Data centers in space, advanced cooling, nuclear energy: Latest technologies and innovations could dramatically transform AI infrastructure over the next two decades. → Read original article...</description>
             </item>
             <item>
-                <title>Wire It, Run It, Deploy It: AI Workflows in Gradio</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/wire-it-run-it-deploy-it-ai-workflows-in-gradio-30820.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/wire-it-run-it-deploy-it-ai-workflows-in-gradio-30820.html</guid>
-                <description>Most interesting AI apps are pipelines. You generate an image, then cut out its background if you want to, or edit it into something fresh. You write a script, then generate a voice for it, or swap the voice while keeping the script the same. We usually wire these steps together ...</description>
+                <title>The more AI can do, the more purpose matters</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/the-more-ai-can-do-the-more-purpose-matters-30894.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/the-more-ai-can-do-the-more-purpose-matters-30894.html</guid>
+                <description>According to recent reports, AI expands possibilities, but people determine which ones are worth pursuing. As human work becomes more about judgment, purpose helps employees make choices aligned with the organization’s goals. → Read original article...</description>
             </item>
             <item>
-                <title>Introducing @huggingface/kernels: 200+ WebGPU Kernels for Local AI</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-huggingfacekernels-200-webgpu-kernels-for-local-ai-30814.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-huggingfacekernels-200-webgpu-kernels-for-local-ai-30814.html</guid>
-                <description>Industry observers note that one of our biggest goals on the WebAI team at Hugging Face is to make browser inference as fast and as user-friendly as possible. Getting there is a multi-layer effort: models need browser-friendly representations, runtimes need to build efficient exe...</description>
+                <title>Tech Report: How Visma is building a software business for the AI era</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-how-visma-is-building-a-software-business-for-the-ai--30893.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-how-visma-is-building-a-software-business-for-the-ai--30893.html</guid>
+                <description>What does it take to scale a software business in the AI age? Visma’s CEO Merete Hverven shares lessons on acquisitions, innovation, and building an organization ready for change. → Read original article...</description>
             </item>
             <item>
-                <title>BenchMIRT: What are LLM benchmarks actually measuring?</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/benchmirt-what-are-llm-benchmarks-actually-measuring-30813.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/benchmirt-what-are-llm-benchmarks-actually-measuring-30813.html</guid>
-                <description>📄 Tech Report: http://allenai.org/papers/benchmirt | 📊 Data: https://huggingface.co/collections/allenai/benchmirt | 💻 Code: https://github.com/allenai/BenchMIRT. Today we’re introducing BenchMIRT, a new method for auditing LLM benchmarks at the level of individual prompts—the que...</description>
+                <title>Rethinking work for the AI era: A conversation with UKG’s Prakash Kota</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/rethinking-work-for-the-ai-era-a-conversation-with-ukgs-prakash-k-30890.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/rethinking-work-for-the-ai-era-a-conversation-with-ukgs-prakash-k-30890.html</guid>
+                <description>UKG’s chief transformation officer explains why companies should redesign work around AI and why the people side of change matters most for progress. → Read original article...</description>
             </item>
             <item>
-                <title>Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/welcome-muse-spark-open-open-weight-frontier-multimodal-mixture-o-30789.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/welcome-muse-spark-open-open-weight-frontier-multimodal-mixture-o-30789.html</guid>
-                <description>In a recent development, muse Spark Open is an open-weight model from Meta. The mixture of experts model brings text, images, audio, and video into a model with approximately 816 billion parameters, around 42 billion active per token, and a context window of up to one million tok...</description>
+                <title>Breaking: The trust imperative: Getting AI-era financial metrics right</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-the-trust-imperative-getting-ai-era-financial-metrics-ri-30889.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-the-trust-imperative-getting-ai-era-financial-metrics-ri-30889.html</guid>
+                <description>Our study revealed flaws in how popular LLMs retrieve figures and calculate metrics. Here’s what investors, analysts, and CFOs need to know. → Read original article...</description>
             </item>
             <item>
-                <title>Tech Report: Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-announcing-project-protostar-making-publicly-funded-s-30768.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-announcing-project-protostar-making-publicly-funded-s-30768.html</guid>
-                <description>An initiative bringing together universities, research organizations, industry, and the open science community to make publicly funded research easier to discover, reuse, and build upon. Today, we're announcing Project ProtoStar, an initiative to unlock the potential of publicly ...</description>
+                <title>Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2-30883.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2-30883.html</guid>
+                <description>According to recent reports, GS Caltex, a Korean energy and petrochemical manufacturer, runs machine learning (ML) models on Amazon SageMaker AI that predict product quality and yield across its refining and petrochemical processes. Process engineers build some of them in Amazon ...</description>
             </item>
             <item>
-                <title>Tech Report: Granite Switch 4.1.1 — Revision models like you update software</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-granite-switch-411-revision-models-like-you-update-so-30767.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-granite-switch-411-revision-models-like-you-update-so-30767.html</guid>
-                <description>Just over a week ago, we released Granite Switch 4.1, showing that our modular Switch architecture lets you configure a language model with specialized, cache-efficient adapters — adding new expertise on a single endpoint. Granite Switch 4.1.1 is a patch release. The version numb...</description>
+                <title>Neoclouds grapple with debt reliance, their place in the AI ecosystem</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/neoclouds-grapple-with-debt-reliance-their-place-in-the-ai-ecosys-30880.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/neoclouds-grapple-with-debt-reliance-their-place-in-the-ai-ecosys-30880.html</guid>
+                <description>The specialty compute providers "will go through ups and downs as the AI market inevitably shakes out," according to a report from Bain &amp; Co. The specialty compute providers "will go through ups and downs as the AI market inevitably shakes out," according to a report from Bain &amp; ...</description>
             </item>
             <item>
-                <title>Pay for Hugging Face Hub with your Google Cloud Account</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/pay-for-hugging-face-hub-with-your-google-cloud-account-30753.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/pay-for-hugging-face-hub-with-your-google-cloud-account-30753.html</guid>
-                <description>You can now link your Hugging Face organization to your Google Cloud account, so that your Hugging Face usage reveals up on your Google Cloud bill instead of being charged to a credit card. Get started on the Google Cloud Marketplace. Hugging Face is where teams find, build and r...</description>
+                <title>Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/understanding-ai-agent-costs-agent-level-cost-visibility-with-ama-30874.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/understanding-ai-agent-costs-agent-level-cost-visibility-with-ama-30874.html</guid>
+                <description>The next frontier of scaling AI agents is not only making them more capable but making their economics predictable. At AWS re:Invent 2026, AWS CEO Matt Garman highlighted how concerns about runaway costs are causing customers to put promising agent deployments on hold. AI agents ...</description>
             </item>
             <item>
-                <title>LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/llmon-an-llm-native-markup-language-now-in-granite-41-3b-and-8b-30748.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/llmon-an-llm-native-markup-language-now-in-granite-41-3b-and-8b-30748.html</guid>
-                <description>LLMs rely on their context to generate the next set of tokens. Over a long trajectory, the context fills with numerous types of components: a system prompt, past conversation turns, instructions that act on retrieved documents, tool responses or user data, requirements constraini...</description>
+                <title>Back to the Future: Why Agentic AI Needs a Strong Identity Foundation</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/back-to-the-future-why-agentic-ai-needs-a-strong-identity-foundat-30864.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/back-to-the-future-why-agentic-ai-needs-a-strong-identity-foundat-30864.html</guid>
+                <description>Bill Fisher is a security engineer at the National Cybersecurity Center of Excellence (NCCoE). In this role, he is responsible for leading a team of engineers that work collaboratively with industry partners to address cybersecurity business challenges facing the nation. He lead ...</description>
             </item>
             <item>
-                <title>Cybersecurity and AI: Integrating and Building on Existing NIST Guidelines</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/cybersecurity-and-ai-integrating-and-building-on-existing-nist-gu-30740.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/cybersecurity-and-ai-integrating-and-building-on-existing-nist-gu-30740.html</guid>
-                <description>Kat is the Program Manager for the NIST  Cybersecurity for IoT Program for and the  Cybersecurity, Privacy and AI Program. Before joining NIST, Kat worked in the private sector leading organizations in the development and execution of their ICT strategies. → Read original article...</description>
+                <title>Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/agent-arena-large-scale-randomized-controlled-trials-for-ai-evalu-30862.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/agent-arena-large-scale-randomized-controlled-trials-for-ai-evalu-30862.html</guid>
+                <description>arXiv:2612.27331v1 Announce Type: new 
+Abstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature of agentic work and...</description>
             </item>
             <item>
-                <title>Breaking: Reflections from the First Cyber AI Profile Workshop</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-reflections-from-the-first-cyber-ai-profile-workshop-30731.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-reflections-from-the-first-cyber-ai-profile-workshop-30731.html</guid>
-                <description>Industry observers note that kat is the Program Manager for the NIST  Cybersecurity for IoT Program for and the  Cybersecurity, Privacy and AI Program. Before joining NIST, Kat worked in the private sector leading organizations in the development and execution of their ICT strate...</description>
+                <title>Set numeric targets in Amazon SageMaker AI inference recommendations</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendati-30860.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendati-30860.html</guid>
+                <description>Production generative AI workloads usually have a specific requirement: a latency limit for 90 percent of responses, a minimum throughput at peak, or a cost ceiling per million tokens. Amazon SageMaker AI inference recommendations already benchmarks candidate configurations on re...</description>
             </item>
             <item>
-                <title>Edge AI in wonderland</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/edge-ai-in-wonderland-30729.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/edge-ai-in-wonderland-30729.html</guid>
-                <description>If you know me, you probably already know how passionate I am about edge AI (and, of course, tinyML!). And if you ask me why, the answer is simple: Edge AI means carrying intelligence with me wherever I go. Imagine sitting at an airport, on a plane, on a train, or traveling somew...</description>
+                <title>Breaking: From Assistants to Coworkers: AI Agents in the Enterprise</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-from-assistants-to-coworkers-ai-agents-in-the-enterprise-30858.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-from-assistants-to-coworkers-ai-agents-in-the-enterprise-30858.html</guid>
+                <description>Recent findings suggest that arXiv:2612.27320v1 Announce Type: new 
+Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agen...</description>
             </item>
             <item>
-                <title>Schneider Electric Google Brotli Decoder</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-google-brotli-decoder-30723.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/schneider-electric-google-brotli-decoder-30723.html</guid>
-                <description>It has been revealed that view CSAF
-Summary
-Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party ...</description>
+                <title>Industry News: Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-mapping-the-ai-evaluation-ecosystem-expertise-acces-30856.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-mapping-the-ai-evaluation-ecosystem-expertise-acces-30856.html</guid>
+                <description>Third-party evaluation provides external scrutiny of AI systems and plays an key role in assessing their safety and security before and after deployment. The growing availability of open-weight models, public benchmarks and open-source evaluation tools has enabled a broader commu...</description>
             </item>
 </channel>
 </rss>

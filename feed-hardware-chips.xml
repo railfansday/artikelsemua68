@@ -4,8 +4,14 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 17:23:23 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 22:07:45 -0000</lastBuildDate>
     
+            <item>
+                <title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/arabic-asr-with-nvidia-nemotron-35-transcribe-why-the-prompt-lang-30837.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/arabic-asr-with-nvidia-nemotron-35-transcribe-why-the-prompt-lang-30837.html</guid>
+                <description>If the prompt already says “Use Arabic script only,” does it matter whether it’s written in English or Arabic? Recent findings suggest that for Arabic transcription, it’s worth testing both. On the 6,189-clip SADA test set, NVIDIA Nemotron 3.5 Transcribe’s word error rate (WER) w...</description>
+            </item>
             <item>
                 <title>Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-the-llamacpp-benchmark-dashboard-for-amd-ryzen-and-ra-30734.html</link>
@@ -91,12 +97,6 @@ Abstract: GPU graph-based ANNS exposes abundant parallelism in neighbor expansio
                 <link>https://railfansday.github.io/artikelsemua68/artikel/serverless-inference-with-hugging-face-and-nvidia-nim-30114.html</link>
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/serverless-inference-with-hugging-face-and-nvidia-nim-30114.html</guid>
                 <description>Sources indicate that enhancement: This service is deprecated and no longer available as of April 10th, 2025. For an alternative, you should consider Inference Providers. Today, we are thrilled to announce the launch of Hugging Face NVIDIA NIM API (serverless), a fresh service on...</description>
-            </item>
-            <item>
-                <title>Industry News: Optimize and deploy with Optimum-Intel and OpenVINO GenAI</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-optimize-and-deploy-with-optimum-intel-and-openvino-30046.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-optimize-and-deploy-with-optimum-intel-and-openvino-30046.html</guid>
-                <description>It has been revealed that deploying Transformers models at the edge or client-side requires careful consideration of performance and compatibility. Python, though powerful, is not always ideal for such deployments, especially in environments dominated by C++. This blog will guide...</description>
             </item>
 </channel>
 </rss>

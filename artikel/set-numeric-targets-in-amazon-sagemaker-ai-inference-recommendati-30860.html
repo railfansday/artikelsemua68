@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Set numeric targets in Amazon SageMaker AI inference recommendations</title>
+    <meta name="description" content="Production generative AI workloads usually have a specific requirement: a latency limit for 90 percent of responses, a minimum throughput at peak, or a cos">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua68/artikel/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendati-30860.html">
+    <meta property="og:title" content="Set numeric targets in Amazon SageMaker AI inference recommendations">
+    <meta property="og:description" content="Production generative AI workloads usually have a specific requirement: a latency limit for 90 percent of responses, a minimum throughput at peak, or a cos">
+    <meta property="og:image" content="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22415-featured-image-1121x630.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua68/artikel/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendati-30860.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Set numeric targets in Amazon SageMaker AI inference recommendations", "image": ["https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22415-featured-image-1121x630.png"], "datePublished": "2026-12-18T10:44:55-08:00", "dateModified": "2026-12-18T22:04:52.559930", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua68/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua68/artikel/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendati-30860.html"}}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">AI & Tech</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Set numeric targets in Amazon SageMaker AI inference recommendations</h1>
+        <div class="meta-line">🌐 Source: <strong>Amazon</strong> &bull; 📅 18 Dec 2026 &bull; ⏱️ 12 min read (2328 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Production generative AI workloads usually have a specific requirement: a latency limit for 90 percent of responses, a minimum throughput at peak, or a cost ceiling per million tokens.</li><li style='margin-bottom:6px;'>Today, we’re announcing numeric performance targets for SageMaker AI inference recommendations.</li><li style='margin-bottom:6px;'>Industry observers note that figure 1 reveals the difference for a model of about 120 billion parameters serving 48 concurrent requests, with a service level objective (SLO) of 8.5 seconds at p90.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-30860"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-30860"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-30860"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Set numeric targets in Amazon SageMaker AI inference recommendations" loading="lazy" src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22415-featured-image-1121x630.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-30860">Production generative AI workloads usually have a specific requirement: a latency limit for 90 percent of responses, a minimum throughput at peak, or a cost ceiling per million tokens. Amazon SageMaker AI inference recommendations already benchmarks candidate configurations on real GPU instances and returns deployment-ready recommendations with measured performance. Until now, though, it could only optimize toward a direction: lowest cost, lowest latency, or highest throughput. It couldn’t tell you which configuration meets your requirement at the lowest cost.</p>
+<p>Today, we’re announcing numeric performance targets for SageMaker AI inference recommendations. Instead of a direction, you state the number your application needs: a latency, throughput, or cost target, such as a 90th-percentile (p90) latency of at most 8,500 milliseconds. For each configuration, SageMaker AI reports the measured value, whether the target was MET or NOT_MET, and an estimated cost. Configurations that meet your target are ranked by cost. If none does, you see the closest options and how far each fell short.</p>
+<p>Industry observers note that figure 1 reveals the difference for a model of about 120 billion parameters serving 48 concurrent requests, with a service level objective (SLO) of 8.5 seconds at p90. Optimizing for lowest cost returns an option that misses the SLO. Optimizing for lowest latency returns the fastest option, at about four times the price of the option you need. A numeric target returns the cheapest option that meets the SLO.</p>
+<p>It has been revealed that figure 1: What a direction picks compared with a numeric target, for 25 deployment options at On-Demand prices in US West (Oregon). Each line is one layout, and each point along it adds an instance. Options under the SLO line are MET. Illustrative data.</p>
+<p>In this post, we show how to translate an SLO into a numeric target. We then walk through a recommendation job with the AWS SDK for Python (Boto3), including what to do when nothing meets your target.</p>
+<p>In a recent development, A recommendation job with a numeric target takes your model, a workload configuration that describes your traffic and the load to carry, one target, and up to three instance types. It returns ranked recommendations, each marked MET or NOT_MET against your target. Figure 2 reveals the flow.</p>
+<p>It has been revealed that figure 2: How a recommendation job with a numeric target works. Each instance type branches into the configurations that fit, which are benchmarked and judged MET or NOT_MET against your target. With OptimizeModel set to true, the job can first optimize them (the dashed step). Results are ranked MET by price, lowest first, or closest first when nothing is MET.</p>
+<p>It has been revealed that unlike a custom benchmark script, the job automatically handles the details that often skew results. It creates and removes the benchmark endpoints, checks that enough requests completed, sizes the deployment to your load, and prices every option from the AWS Price List.</p>
+<p>Most SLOs map to one of four targets (Figure 3): a latency budget for the first token or for the whole response, a throughput floor, or a cost budget.</p>
+<p>It has been revealed that figure 3: The four targets. Latency targets are ceilings judged on one model copy. A throughput target is a floor and a cost target a ceiling, both judged on the whole deployment.</p>
+<p>To follow the walkthrough, you need the following prerequisites:.</p>
+<p>According to recent reports, benchmarks run on real instances and incur standard SageMaker AI charges, with no additional charge for numeric targets. Each latency job in this post ran for about 62 minutes on a single ml.g7e.12xlarge, about $11 at On-Demand prices.</p>
+<p>The running example. Serve a mixture-of-experts (MoE) model with about 120 billion parameters in 8-bit floating point (FP8, about 120 GB). The model serves chat traffic of about 512 input tokens and 256 output tokens for each request. The p90 end-to-end latency must stay at or under 8.5 seconds while the deployment carries 48 requests at once. You want to deploy on ml.g7e.12xlarge, which has 2 GPUs, and you start with a budget of 2 GPUs.</p>
+<p>Industry observers note that A workload configuration says what a request looks like and how much load the deployment must handle. Setting concurrency to 48 tells the job to size every recommendation that meets your target to carry 48 requests at once. Setting concurrency_min to 16 also measures lower loads for each model copy, so that 1, 2, or 3 copies could share the load (Figure 4). For a p90 target, set request_count, the number of requests sent at each load level, to at least 100 and at least 5 times your concurrency. aiperf is the open source benchmark client that the job runs.</p>
+<p>Figure 4: Sizing. The same 48 concurrent requests on 1, 2, or 3 model copies. Fewer copies cost less, so the highest load per copy that meets your target gives the cheapest deployment.</p>
+<p>Pick the one number you care most about and the value it must not cross. Every configuration that meets it is then ranked by cost.</p>
+<p>It has been revealed that figure 5: TTFT and end-to-end latency for one request. Doubling the output length leaves TTFT unchanged and nearly doubles end-to-end latency.</p>
+<p>Figure 6: What a p90 target checks, for the 400 requests sent at each load. At 16 requests per copy, the p90 is under the 8.5-second target: MET. At 48 requests per copy, it crosses the target: NOT_MET. Illustrative data.</p>
+<p>According to recent reports, name up to three instance types, each once. To cap the GPUs that a deployment can use, set ComputeSpec.ResourceLimits.AcceleratorLimits. The budget applies to each instance type across the whole deployment (its instances and model copies), not to each model copy (Figure 7).</p>
+<p>Figure 7: Deployment configurations. With tensor parallelism (TP), one model copy spans several GPUs. ResourceLimits caps the GPUs of an instance type across the whole deployment: 6 GPUs on ml.g7e.12xlarge means at most 3 instances and 3 copies.</p>
+<p>It has been revealed that the target is one constraint. ResourceLimits caps the GPUs a deployment on each instance type can use. OptimizeModel (true by default) is set to false here, which measures every layout that fits, as explained in the next section.</p>
+<p>The following AWS CLI command sends the same request and reads the compute specification from a file:.</p>
+<p>According to recent reports, with OptimizeModel set to true, the job tries to make your model faster on each instance type before it measures it. For a latency target on an MoE model, it tunes the GPU kernels that the model’s expert layers run on, for one layout per instance type. For a throughput target, it can instead train a small draft model (EAGLE) for speculative decoding, where the Region and the model’s architecture support it.</p>
+<p>If your model has its own multi-token prediction (MTP) head, the job uses it for speculative decoding whether OptimizeModel is true or false (Figure 8). Tuning doesn’t change the price per hour, so a tuned layout that gets faster can meet your target with fewer copies (Figure 9). The recommendation’s optimization details say what was applied to each option.</p>
+<p>In a recent development, kernel tuning runs in your account as a SageMaker optimization job. It’s billed like other jobs, needs training job quota, and adds minutes to a few hours, depending on the GPU. Setting OptimizeModel to false, as in this walkthrough, measures every layout that fits without tuning, which can find a lower-cost layout that tuning would skip. The walkthrough’s model has an MTP head, so its measurements already include speculative decoding.</p>
+<p id="sec-mid-30860">Recent findings suggest that figure 8: Speculative decoding. A draft, either the model’s own MTP head or a draft model that the job trains, proposes tokens, and the model verifies them in one pass.</p>
+<p>It has been revealed that figure 9: The outcome of tuning, on the options of Figure 1. Each tuned option keeps its price and gets faster. Two ml.g7e.12xlarge instances drop from 8.8 to 8.1 seconds and become the cheapest MET option, at $20.72 per hour. The gain, about 1.1 times, is assumed and depends on the model, the GPU, and the load. Illustrative data.</p>
+<p>It has been revealed that runtime depends on the model size, the number of instance types and configurations, the loads measured, and the capacity available. Figure 10, after the code, indicates where the time goes. Poll DescribeAIRecommendationJob until it ends:.</p>
+<p>Figure 10: Where the time goes in a job like the walkthrough’s. The two serving images share one benchmark endpoint and measure their loads one after another. Phase durations are illustrative.</p>
+<p>Important: A job status of Completed doesn’t mean that your target was met. A recommendation meets your goal only when every entry in its TargetEvaluations is MET.</p>
+<p>With a budget of 2 GPUs, the job returns two recommendations, and neither meets every target evaluation:.</p>
+<p>Recent findings suggest that A 2-GPU budget allows exactly 1 model copy, and 1 copy can’t carry 48 requests fast enough. The second row shows that 1 copy does meet the latency at 16 requests, so 3 copies could carry the 48. The job claims so in the recommendation’s RecommendationDescription: “ml.g7e.12xlarge needs at least 6 accelerator devices to carry the stated concurrency; MaxAcceleratorDevices is 2.” The job doesn’t exceed your budget to meet the target. Figure 11 shows the job’s results.</p>
+<p>It has been revealed that figure 11: The 2-GPU job’s results, rendered from its DescribeAIRecommendationJob response, trimmed, and renamed for this post. The numbered fields are described in the table later in this post.</p>
+<p>Raise the budget to the 6 GPUs the job asked for, and keep everything else the same:.</p>
+<p>This time, the first recommendation meets every target evaluation. Each model copy measured a p90 of 7,161 ms at its share of 16 requests. As a result, 3 ml.g7e.12xlarge instances, each with 1 copy on 2 GPUs, are sized to carry all 48 requests for $31.07 per hour. The second recommendation is the same layout on the other serving image, also MET. At the same price, the newer serving image is listed first. Figure 12 shows the results.</p>
+<p>It has been revealed that figure 13 highlights why the job asked for 6 GPUs. It measured each copy at 16, 32, and 48 requests, and only 16 meets the target, so carrying 48 takes 3 copies.</p>
+<p>Figure 12: The 6-GPU job’s results, rendered from its DescribeAIRecommendationJob response and trimmed the same way as Figure 11.</p>
+<p>Industry observers note that figure 13: Measured p90 latency of one model copy on ml.g7e.12xlarge at each load benchmarked. At 16 requests per copy, it meets the 8.5-second SLO, so 3 copies carry the 48.</p>
+<p>Industry observers note that the latency holds in production only if requests are spread evenly across the three copies. That’s why each recommendation reports the routing to use in DeploymentConfiguration.RoutingConfig, with RoutingStrategy set to LEAST_OUTSTANDING_REQUESTS.</p>
+<p>The following table describes the main fields in each recommendation.</p>
+<p>It has been revealed that the list starts with the closest configuration that can carry your load, then the others. You can relax the target to a value the closest configuration reaches, add or change an instance type, raise a GPU budget, or measure lower loads for each model copy. When a latency target was already missed at the lowest load measured, the description of the job’s model package (DescribeModelPackage) names the setting to lower.</p>
+<p>In the API response, a nothing-met result looks like the following example. It’s the 2-GPU job from the walkthrough, trimmed and renamed as in Figure 11. Most fields are left out, including the serving image, where the two recommendations differ.</p>
+<p>Sources indicate that results come from your stated traffic shape on benchmark endpoints. Your production latency matches them when your real traffic matches that shape and you deploy with the reported routing. EstimatedCost uses public On-Demand list prices: it’s an estimate, not a bill.</p>
+<p>The same pattern works for a throughput floor or a cost ceiling. For both, we used a small model (Qwen3-0.6B) and a workload configuration of 128 input and 64 output tokens, concurrency 8, and request_count 200, with OptimizeModel set to false.</p>
+<p>Figure 14: The throughput and cost jobs on Qwen3-0.6B, against a floor of 20 requests per second and a ceiling of $1.00 per million output tokens.</p>
+<p>Recent findings suggest that each recommendation carries what you need to deploy it: the serving image, its environment variables, the model’s data channels, the instance type and count, and the routing. To deploy it to a SageMaker AI real-time endpoint, see Deploy a generative AI inference recommendation in the Amazon SageMaker AI Developer Guide. Then set the reported RoutingConfig on the production variant.</p>
+<p>In a recent development, A recommendation job removes the endpoints that it creates for benchmarking. If you deployed a recommendation, delete its endpoint, endpoint configuration, and model when you no longer need them. After both jobs end, delete the workload configuration that you created:.</p>
+<p>A recommendation job also creates a workload configuration for each load level it benchmarks, named ai-rec-wl--bmk-. They stay after the job ends, and deleting them doesn’t change its results. Collect the names first, then delete them:.</p>
+<p>Sources indicate that the jobs’ results, their model packages, and their output in Amazon S3 are kept. If you don’t need them, delete the jobs with sm.delete_ai_recommendation_job(AIRecommendationJobName="moe-p90-cap2"), the same for moe-p90-cap6, and the job output under your S3 output location.</p>
+<p id="sec-end-30860">With numeric performance targets, you start from the number your application must meet instead of from an instance type. In our walkthrough, two jobs and one changed setting were enough. The first indicated that a 2-GPU budget can’t carry 48 concurrent requests within 8.5 seconds. The second, with 6 GPUs, returned 3 ml.g7e.12xlarge instances for about $31 per hour at On-Demand prices. The same approach works for TTFT, throughput, and cost per million output tokens. To get started, see Amazon SageMaker AI inference recommendations in the Amazon SageMaker AI Developer Guide, or visit the Amazon SageMaker AI product page.</p>
+<p style="margin-top: 25px;">
+<a href="https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="deploy-gpt-j-6b-for-inference-using-hugging-face-transformers-and-30472.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #30472. Deploy GPT-J 6B for inference using  Hugging Face Transformers and Amazon SageMaker
+        </a>
+        
+        <a href="introducing-the-hugging-face-llm-inference-container-for-amazon-s-30331.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #30331. Introducing the Hugging Face LLM Inference Container for Amazon SageMaker
+        </a>
+        
+        <a href="agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2-30883.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #30883. Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2
+        </a>
+        
+        <a href="the-partnership-amazon-sagemaker-and-hugging-face-30488.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #30488. The Partnership: Amazon SageMaker and Hugging Face
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>
