@@ -4,8 +4,57 @@
     <title>Portal Berita - EV & Auto</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for EV & Auto.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 03:48:46 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:00:18 -0000</lastBuildDate>
     
+            <item>
+                <title>Decision Making and Ride Comfort Evaluation Based on Lane-Change Prediction for Autonomous Vehicles</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/decision-making-and-ride-comfort-evaluation-based-on-lane-change--30589.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/decision-making-and-ride-comfort-evaluation-based-on-lane-change--30589.html</guid>
+                <description>arXiv:2610.30528v2 Announce Type: replace-cross 
+Abstract: Predicting surrounding vehicles' lane-changes enables autonomous vehicles to anticipate potential hazards and respond proactively rather than relying solely on reactive maneuvers. This work investigates the benefits of in...</description>
+            </item>
+            <item>
+                <title>Breaking: Ego-Trajectory Prediction for Autonomous Driving in Roadway Work Zones Using Multimodal Human-Driving Data</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-ego-trajectory-prediction-for-autonomous-driving-in-road-30585.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-ego-trajectory-prediction-for-autonomous-driving-in-road-30585.html</guid>
+                <description>In a recent development, arXiv:2610.12747v2 Announce Type: replace-cross 
+Abstract: Ego-trajectory prediction in urban roadway work zones remains an underexplored topic in autonomous-driving research, with limited dedicated data and systematic evaluation. Roadway work zones invol...</description>
+            </item>
+            <item>
+                <title>CoWorld-VLA: Thinking in a Multi-Expert World Model for Autonomous Driving</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/coworld-vla-thinking-in-a-multi-expert-world-model-for-autonomous-30548.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/coworld-vla-thinking-in-a-multi-expert-world-model-for-autonomous-30548.html</guid>
+                <description>According to recent reports, arXiv:2605.10426v4 Announce Type: replace-cross 
+Abstract: Vision-Language-Action (VLA) models have emerged as a promising paradigm for end-to-end autonomous driving. However, existing reasoning mechanisms still struggle to provide planning-oriented i...</description>
+            </item>
+            <item>
+                <title>DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/dangerworld-for-safer-policy-learning-safety-critical-world-model-30398.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/dangerworld-for-safer-policy-learning-safety-critical-world-model-30398.html</guid>
+                <description>arXiv:2612.29367v1 Announce Type: cross 
+Abstract: World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generat...</description>
+            </item>
+            <item>
+                <title>Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/closed-loop-post-training-of-flow-matching-policies-for-autonomou-30384.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/closed-loop-post-training-of-flow-matching-policies-for-autonomou-30384.html</guid>
+                <description>arXiv:2612.29249v1 Announce Type: cross 
+Abstract: End-to-end driving policies are mostly trained by behavior cloning (BC) with human data. When such a policy drives on its own, small mistakes can take it into states its demonstrations rarely cover, and errors compound. Closed-lo...</description>
+            </item>
+            <item>
+                <title>Introducing SHARP: Autonomous, Host-Agnostic Behavioural Detection from Raw Endpoint Telemetry</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/introducing-sharp-autonomous-host-agnostic-behavioural-detection--30243.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/introducing-sharp-autonomous-host-agnostic-behavioural-detection--30243.html</guid>
+                <description>According to recent reports, arXiv:2612.28412v1 Announce Type: cross 
+Abstract: Cyber threat intelligence is shared at different levels of abstraction, from high-level adversary trends and techniques to specific indicators of compromise, such as file names, hashes, and IP address...</description>
+            </item>
+            <item>
+                <title>Tech Report: Offline Abstract World Model for Autonomous Racing from LiDAR</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-offline-abstract-world-model-for-autonomous-racing-fr-30089.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-offline-abstract-world-model-for-autonomous-racing-fr-30089.html</guid>
+                <description>In a recent development, arXiv:2612.27239v1 Announce Type: cross 
+Abstract: Autonomous racing remains challenging due to the difficulty of generalizing learned driving policies to unseen tracks. Conventional approaches often rely on explicit state estimation, which can introduce ...</description>
+            </item>
             <item>
                 <title>Tech Report: Multi-objective molecular inverse design through weighted and autonomous preference optimization</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-multi-objective-molecular-inverse-design-through-weig-29441.html</link>
@@ -63,20 +112,6 @@ Abstract: In this work we study the averaging principle for non-autonomous slow-
                 <description>View CSAF
 Summary
 A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in G...</description>
-            </item>
-            <item>
-                <title>Used Car Salesbots? Honesty and Credulity of LLMs as Bargaining Agents under Partial Information</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/used-car-salesbots-honesty-and-credulity-of-llms-as-bargaining-ag-28409.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/used-car-salesbots-honesty-and-credulity-of-llms-as-bargaining-ag-28409.html</guid>
-                <description>arXiv:2605.31445v3 Announce Type: replace-cross 
-Abstract: In this work we study agents in simulated bargaining scenarios, where a buyer and a seller communicate through a text channel and attempt to negotiate mutually beneficial trades, under different information regimes (compl...</description>
-            </item>
-            <item>
-                <title>cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/cognition-neurosymbolic-foundation-for-trustworthy-autonomous-age-28340.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/cognition-neurosymbolic-foundation-for-trustworthy-autonomous-age-28340.html</guid>
-                <description>It has been revealed that arXiv:2612.15388v2 Announce Type: replace 
-Abstract: Large language models (LLMs) have enabled agents to handle complex, real-world interaction, yet they remain unreliable on tasks that require multi-step reasoning under strict rules: accuracy degrades a...</description>
             </item>
 </channel>
 </rss>

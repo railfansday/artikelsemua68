@@ -4,8 +4,27 @@
     <title>Portal Berita - Gadgets</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for Gadgets.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 03:48:46 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:00:18 -0000</lastBuildDate>
     
+            <item>
+                <title>Faster Stable Diffusion with Core ML on iPhone, iPad, and Mac</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-30309.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-30309.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
+            <item>
+                <title>Label-Efficient Driver Behavior Assessment through Self-Supervised Multiscale Learning from Smartphone Inertial Signals</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/label-efficient-driver-behavior-assessment-through-self-supervise-30260.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/label-efficient-driver-behavior-assessment-through-self-supervise-30260.html</guid>
+                <description>arXiv:2612.28500v1 Announce Type: cross 
+Abstract: Expert assessment of driving behavior requires contextual review, whereas smartphone inertial signals can be collected without trip-level ratings. We propose a two-stage framework for learning from this imbalance. A Transformer f...</description>
+            </item>
+            <item>
+                <title>Releasing Swift Transformers: Run On-Device LLMs in Apple Devices</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-30259.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-30259.html</guid>
+                <description>Content not available. → Read original article...</description>
+            </item>
             <item>
                 <title>Watch Continuously, Answer Selectively: Gating VLMs for Proactive Streaming Video Understanding</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/watch-continuously-answer-selectively-gating-vlms-for-proactive-s-29459.html</link>
@@ -48,25 +67,6 @@ but weren't always sure how to get...</description>
                 <description>View CSAF
 Summary
 Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Sieme...</description>
-            </item>
-            <item>
-                <title>Faster Stable Diffusion with Core ML on iPhone, iPad, and Mac</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-28518.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/faster-stable-diffusion-with-core-ml-on-iphone-ipad-and-mac-28518.html</guid>
-                <description>Sources indicate that WWDC’23 (Apple Worldwide Developers Conference) was held last week. A lot of the news focused on the Vision Pro announcement during the keynote, but there’s much more to it. Like every year, WWDC week is packed with more than 200 technical sessions that dive...</description>
-            </item>
-            <item>
-                <title>Releasing Swift Transformers: Run On-Device LLMs in Apple Devices</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-28491.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/releasing-swift-transformers-run-on-device-llms-in-apple-devices-28491.html</guid>
-                <description>I have a lot of respect for iOS/Mac developers. I started writing apps for iPhones in 2007, when not even APIs or documentation existed. The new devices adopted some unfamiliar decisions in the constraint space, with a combination of power, screen real estate, UI idioms, network ...</description>
-            </item>
-            <item>
-                <title>A Table Is Worth 64 Tokens: Pixel-level Compression for Multi-Table Document Question Answering</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/a-table-is-worth-64-tokens-pixel-level-compression-for-multi-tabl-28310.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/a-table-is-worth-64-tokens-pixel-level-compression-for-multi-tabl-28310.html</guid>
-                <description>arXiv:2608.26949v3 Announce Type: replace 
-Abstract: Answering questions over real-world documents requires processing long inputs that interleave text with tables. Optical context compression, which represents context as images, promises to reduce token cost, but its effect on t...</description>
             </item>
 </channel>
 </rss>
