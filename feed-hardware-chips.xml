@@ -4,8 +4,20 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 22:07:45 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 03:42:26 -0000</lastBuildDate>
     
+            <item>
+                <title>Where to split large models across GPU nodes, Part 2: Inference</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/where-to-split-large-models-across-gpu-nodes-part-2-inference-30941.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/where-to-split-large-models-across-gpu-nodes-part-2-inference-30941.html</guid>
+                <description>When you serve large language models (LLMs) across GPU nodes, the microseconds the network adds reach your people, because generating each token waits on a chain of small messages. In Part 1, you built a placement-aware workflow for multi-node training, where layout decided almos...</description>
+            </item>
+            <item>
+                <title>Where to split large models across GPU nodes, Part 1: Training</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/where-to-split-large-models-across-gpu-nodes-part-1-training-30930.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/where-to-split-large-models-across-gpu-nodes-part-1-training-30930.html</guid>
+                <description>When a training job spans more than one GPU node, part of every step waits on the network, and every GPU waits with it. In our internal tests on two p5en.48xlarge nodes, one choice of layout cost the same model 47 percent of its throughput, and a silent fallback from Elastic Fabr...</description>
+            </item>
             <item>
                 <title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/arabic-asr-with-nvidia-nemotron-35-transcribe-why-the-prompt-lang-30837.html</link>
@@ -85,18 +97,6 @@ Abstract: GPU graph-based ANNS exposes abundant parallelism in neighbor expansio
                 <link>https://railfansday.github.io/artikelsemua68/artikel/supply-chain-resilience-in-a-semiconductor-powered-world-30199.html</link>
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/supply-chain-resilience-in-a-semiconductor-powered-world-30199.html</guid>
                 <description>Amid rising risks of obsolescence and geopolitical disruptions, manufacturers that treat chip choices as strategic decisions and establish long-term supply stability will gain a competitive advantage. → Read original article...</description>
-            </item>
-            <item>
-                <title>Accelerating Protein Language Model ProtST on Intel Gaudi 2</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/accelerating-protein-language-model-protst-on-intel-gaudi-2-30167.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/accelerating-protein-language-model-protst-on-intel-gaudi-2-30167.html</guid>
-                <description>Protein Language Models (PLMs) have emerged as potent tools for predicting and designing protein structure and function. At the International Conference on Machine Learning 2023 (ICML), MILA and Intel Labs released ProtST, a pioneering multi-modal language model for protein desig...</description>
-            </item>
-            <item>
-                <title>Serverless Inference with Hugging Face and NVIDIA NIM</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/serverless-inference-with-hugging-face-and-nvidia-nim-30114.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/serverless-inference-with-hugging-face-and-nvidia-nim-30114.html</guid>
-                <description>Sources indicate that enhancement: This service is deprecated and no longer available as of April 10th, 2025. For an alternative, you should consider Inference Providers. Today, we are thrilled to announce the launch of Hugging Face NVIDIA NIM API (serverless), a fresh service on...</description>
             </item>
 </channel>
 </rss>

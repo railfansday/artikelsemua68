@@ -4,8 +4,52 @@
     <title>Portal Berita - AI & Tech</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for AI & Tech.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 22:07:45 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 03:42:26 -0000</lastBuildDate>
     
+            <item>
+                <title>Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/governing-an-ai-built-evaluation-a-controlled-study-of-the-audit--30953.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/governing-an-ai-built-evaluation-a-controlled-study-of-the-audit--30953.html</guid>
+                <description>arXiv:2612.27668v1 Announce Type: new 
+Abstract: As AI coding agents take on more implementation work, the engineer's main task shifts from writing code to specifying behaviour in advance and demonstrating that it was achieved. This report describes a 13-stage, protocol-driven me...</description>
+            </item>
+            <item>
+                <title>Industry News: From baseline to best model: Customizing and hosting models with SageMaker AI optimizer</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-from-baseline-to-best-model-customizing-and-hosting-30952.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-from-baseline-to-best-model-customizing-and-hosting-30952.html</guid>
+                <description>According to recent reports, customizing large language models (LLMs) and other foundation models (FMs) for particular domains or for specific tasks can increase performance, improve cost-efficiency, or support use cases with certain data and model sovereignty requirements. Howev...</description>
+            </item>
+            <item>
+                <title>Reflections from the Second NIST Cyber AI Profile Workshop</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/reflections-from-the-second-nist-cyber-ai-profile-workshop-30938.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/reflections-from-the-second-nist-cyber-ai-profile-workshop-30938.html</guid>
+                <description>Kat is the program manager for the Cybersecurity, Privacy and AI Program. Before joining NIST, Kat worked in the private sector leading organizations in the development and execution of their ICT strategies. → Read original article...</description>
+            </item>
+            <item>
+                <title>Meta slammed over scam ads</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/meta-slammed-over-scam-ads-30936.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/meta-slammed-over-scam-ads-30936.html</guid>
+                <description>The social media company was dinged at a Senate hearing for not taking more steps to stop scammers committing fraud via its platforms. The social media firm was dinged at a Senate hearing for not taking more steps to stop scammers committing fraud via its platforms. → Read origin...</description>
+            </item>
+            <item>
+                <title>Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/refit-llm-driven-adaptation-of-mapf-algorithms-to-new-agent-model-30925.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/refit-llm-driven-adaptation-of-mapf-algorithms-to-new-agent-model-30925.html</guid>
+                <description>Sources indicate that arXiv:2612.27557v1 Announce Type: new 
+Abstract: Multi-agent path finding (MAPF) algorithms assume agents that occupy one cell, whereas warehouse robots differ in size, occupy several cells and sweep cells as they turn. So far, each new agent model has requi...</description>
+            </item>
+            <item>
+                <title>Shaping the NVD for the Future: We Need Your Feedback on AI-Enabled Vulnerability Management</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/shaping-the-nvd-for-the-future-we-need-your-feedback-on-ai-enable-30907.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/shaping-the-nvd-for-the-future-we-need-your-feedback-on-ai-enable-30907.html</guid>
+                <description>It has been revealed that harold is a Computer Scientist and Group Manager for the Software Security Group at the National Institute of Standards and Technology in the Computer Security Division. Current projects include Dioptra, an open source software platform for the test and ...</description>
+            </item>
+            <item>
+                <title>Latest Update: Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-ash-drives-a-real-robot-arm-from-an-8-gb-jetson-wit-30903.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-ash-drives-a-real-robot-arm-from-an-8-gb-jetson-wit-30903.html</guid>
+                <description>Industry observers note that in our first post we said Ash is built for the edge. Here it is, driving a real arm from a Jetson Orin Nano Super (8 GB), on tasks it learned in simulation. According to recent reports, we fine-tuned Ash-Droid for the SO-101, a low-cost open-source ro...</description>
+            </item>
             <item>
                 <title>Tech Report: ‘Guardrails before scale’ key to speed in agentic software development</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-guardrails-before-scale-key-to-speed-in-agentic-softw-30897.html</link>
@@ -53,50 +97,6 @@
                 <link>https://railfansday.github.io/artikelsemua68/artikel/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2-30883.html</link>
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2-30883.html</guid>
                 <description>According to recent reports, GS Caltex, a Korean energy and petrochemical manufacturer, runs machine learning (ML) models on Amazon SageMaker AI that predict product quality and yield across its refining and petrochemical processes. Process engineers build some of them in Amazon ...</description>
-            </item>
-            <item>
-                <title>Neoclouds grapple with debt reliance, their place in the AI ecosystem</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/neoclouds-grapple-with-debt-reliance-their-place-in-the-ai-ecosys-30880.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/neoclouds-grapple-with-debt-reliance-their-place-in-the-ai-ecosys-30880.html</guid>
-                <description>The specialty compute providers "will go through ups and downs as the AI market inevitably shakes out," according to a report from Bain &amp; Co. The specialty compute providers "will go through ups and downs as the AI market inevitably shakes out," according to a report from Bain &amp; ...</description>
-            </item>
-            <item>
-                <title>Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/understanding-ai-agent-costs-agent-level-cost-visibility-with-ama-30874.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/understanding-ai-agent-costs-agent-level-cost-visibility-with-ama-30874.html</guid>
-                <description>The next frontier of scaling AI agents is not only making them more capable but making their economics predictable. At AWS re:Invent 2026, AWS CEO Matt Garman highlighted how concerns about runaway costs are causing customers to put promising agent deployments on hold. AI agents ...</description>
-            </item>
-            <item>
-                <title>Back to the Future: Why Agentic AI Needs a Strong Identity Foundation</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/back-to-the-future-why-agentic-ai-needs-a-strong-identity-foundat-30864.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/back-to-the-future-why-agentic-ai-needs-a-strong-identity-foundat-30864.html</guid>
-                <description>Bill Fisher is a security engineer at the National Cybersecurity Center of Excellence (NCCoE). In this role, he is responsible for leading a team of engineers that work collaboratively with industry partners to address cybersecurity business challenges facing the nation. He lead ...</description>
-            </item>
-            <item>
-                <title>Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/agent-arena-large-scale-randomized-controlled-trials-for-ai-evalu-30862.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/agent-arena-large-scale-randomized-controlled-trials-for-ai-evalu-30862.html</guid>
-                <description>arXiv:2612.27331v1 Announce Type: new 
-Abstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature of agentic work and...</description>
-            </item>
-            <item>
-                <title>Set numeric targets in Amazon SageMaker AI inference recommendations</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendati-30860.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendati-30860.html</guid>
-                <description>Production generative AI workloads usually have a specific requirement: a latency limit for 90 percent of responses, a minimum throughput at peak, or a cost ceiling per million tokens. Amazon SageMaker AI inference recommendations already benchmarks candidate configurations on re...</description>
-            </item>
-            <item>
-                <title>Breaking: From Assistants to Coworkers: AI Agents in the Enterprise</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-from-assistants-to-coworkers-ai-agents-in-the-enterprise-30858.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-from-assistants-to-coworkers-ai-agents-in-the-enterprise-30858.html</guid>
-                <description>Recent findings suggest that arXiv:2612.27320v1 Announce Type: new 
-Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agen...</description>
-            </item>
-            <item>
-                <title>Industry News: Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-mapping-the-ai-evaluation-ecosystem-expertise-acces-30856.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-mapping-the-ai-evaluation-ecosystem-expertise-acces-30856.html</guid>
-                <description>Third-party evaluation provides external scrutiny of AI systems and plays an key role in assessing their safety and security before and after deployment. The growing availability of open-weight models, public benchmarks and open-source evaluation tools has enabled a broader commu...</description>
             </item>
 </channel>
 </rss>
