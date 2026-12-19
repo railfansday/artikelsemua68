@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harness engineering in practice: moving Deep Insight from development to production</title>
+    <meta name="description" content="Production AI agents need an execution environment that manages resources, preserves state, and limits access to data and tools. Designing that environment">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua68/artikel/harness-engineering-in-practice-moving-deep-insight-from-developm-30979.html">
+    <meta property="og:title" content="Harness engineering in practice: moving Deep Insight from development to production">
+    <meta property="og:description" content="Production AI agents need an execution environment that manages resources, preserves state, and limits access to data and tools. Designing that environment">
+    <meta property="og:image" content="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-21083-featured-image-1-1121x630.png">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua68/artikel/harness-engineering-in-practice-moving-deep-insight-from-developm-30979.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Harness engineering in practice: moving Deep Insight from development to production", "image": ["https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-21083-featured-image-1-1121x630.png"], "datePublished": "2026-12-15T08:34:45-08:00", "dateModified": "2026-12-19T11:26:25.369051", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua68/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua68/artikel/harness-engineering-in-practice-moving-deep-insight-from-developm-30979.html"}}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Harness engineering in practice: moving Deep Insight from development to production</h1>
+        <div class="meta-line">🌐 Source: <strong>Amazon</strong> &bull; 📅 15 Dec 2026 &bull; ⏱️ 10 min read (1969 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Production AI agents need an execution environment that manages resources, preserves state, and limits access to data and tools.</li><li style='margin-bottom:6px;'>It has been revealed that part 2 covered context engineering for agents working over extended sessions.</li><li style='margin-bottom:6px;'>Between late 2024 and early 2026, AI agents moved past the proof of concept (PoC) stage and met the practical challenges of production.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-30979"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-30979"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-30979"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Harness engineering in practice: moving Deep Insight from development to production" loading="lazy" src="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-21083-featured-image-1-1121x630.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-30979">Production AI agents need an execution environment that manages resources, preserves state, and limits access to data and tools. Designing that environment is part of harness engineering. This three-part series uses Deep Insight, a multi-agent system that turns uploaded CSV data and analysis questions into DOCX reports, to explore the engineering choices involved.</p>
+<p>It has been revealed that part 2 covered context engineering for agents working over extended sessions. This post explains how workload separation, external storage, and layered security can support those agents in production. It uses Deep Insight to illustrate the implementation of these principles and examines the behavior observed in one execution.</p>
+<p>Between late 2024 and early 2026, AI agents moved past the proof of concept (PoC) stage and met the practical challenges of production. Gartner projects a third of enterprise software will incorporate agentic AI by 2028. During the same period, guidance such as Anthropic’s “Building Effective Agents” and interoperability standards like Model Context Protocol (MCP) and Agent-to-Agent (A2A) took shape. Alongside reasoning and orchestration, teams also need to address production infrastructure and operations.</p>
+<p>Agents can produce different results across runs, maintain long sessions, and call external tools autonomously. These characteristics make their operating environment an engineering concern in its own right. Research includes empirical findings on how the surrounding harness affects system performance and security reports on prompt injection, alongside agent-specific Zero Trust and OWASP threat-model work.</p>
+<p>In a recent development, managed services such as Amazon Bedrock AgentCore provide infrastructure for running agents. Teams still need to decide how agent reasoning, tools, storage, and security controls fit together. This post focuses on that infrastructure aspect of harness engineering.</p>
+<p>In a recent development, an agent harness is the environment and set of controls within which an agent operates. Its scope extends beyond prompts and model behavior to include:.</p>
+<p>It has been revealed that harness engineering brings these components together so agents can carry out tasks over extended sessions. It connects prompt composition and tool definitions with execution environments, session management, authentication, and monitoring. How these components interact affects the system’s behavior and reliability.</p>
+<p>The following example addresses two related design objectives:.</p>
+<p>Part 2 addressed agent behavior through context engineering. It covered note-taking, file-based externalization, skills, and prompt caching to manage context over long tasks, along with Validators and Trackers to check results and monitor progress.</p>
+<p>Moving an agent from local development to production introduces additional requirements around concurrency, state, and access control. These requirements raise several design questions:.</p>
+<p>The following sections examine three principles that address these questions and show how Deep Insight applies them.</p>
+<p>In a recent development, deep Insight runs its agents on AgentCore runtime, a capability of Amazon Bedrock AgentCore. The runtime provides the foundation for the implementation examples that follow.</p>
+<p>In a recent development, amazon Bedrock AgentCore is a platform for building, connecting, and optimizing agents at scale, with any framework or model. Its AgentCore runtime component is a serverless execution environment that manages servers, scaling, session management, and authentication. Four capabilities are relevant to this implementation:.</p>
+<p>The first design consideration is how the agent runtime connects to the environment that executes generated code.</p>
+<p>The AWS Well-Architected Framework recommends loosely coupled dependencies to limit the impact of failures and allow components to scale according to their resource needs. For an agent system, separating generated-code execution from orchestration can help when the two workloads have different resource requirements or need different isolation boundaries.</p>
+<p>Three considerations help determine whether separate execution environments are appropriate:.</p>
+<p>Industry observers note that isolation: Generated code may behave unexpectedly or consume resources needed by the agent. Session isolation protects the boundary between customers. Separating code execution also limits its effect on the orchestration process within a session.</p>
+<p>Resource requirements: Agent orchestration often waits for model and tool responses, while data analysis can require substantial CPU and memory. Separate environments allow each workload to use resources suited to its needs.</p>
+<p>Scaling: Separate components can scale independently, so an increase in analysis demand does not require the same increase in agent runtime capacity.</p>
+<p>Deep Insight applies this separation by keeping agent orchestration and code generation in AgentCore runtime and running the generated analysis code in AWS Fargate.</p>
+<p>According to recent reports, the Coder agent generates Python and invokes write_and_execute_tool. In the local self-hosted version, this tool saves the code as a .py file and executes it with subprocess.run():.</p>
+<p>It has been revealed that the early self-hosted version ran on Amazon Elastic Compute Cloud (Amazon EC2) and handled single requests successfully. Under concurrent requests, however, only one succeeded while the others failed as agent reasoning and code execution competed for resources in the same runtime. This development experience illustrates the resource contention that the production design addresses.</p>
+<p>Figure 2: Code execution environment separation architecture.</p>
+<p>Deep Insight’s code execution environment had to meet four requirements:.</p>
+<p>For these requirements, Deep Insight uses Fargate with the ALB and session manager described in the following sections.</p>
+<p>Sources indicate that fargate also gives control over the execution environment at build time. By packaging it with a Dockerfile, we can pin system libraries, language packs (for example, the Korean fonts matplotlib needs for chart labels), Python versions, and SQL drivers. Once the image is in Amazon Elastic Container Registry (Amazon ECR), every Fargate task starts with the identical environment and needs no per-session setup.</p>
+<p>According to recent reports, we packaged a Docker image with the pinned dependencies of write_and_execute_tool (such as pandas, numpy, matplotlib, and seaborn) and registered it in ECR. Fargate provisions identical tasks from it as traffic grows. The following Dockerfile excerpt reveals how:.</p>
+<p>We also refresh the font cache with fc-cache and call matplotlib.font_manager once at build time, removing font-scan delays on the first chart after startup.</p>
+<p>Recent findings suggest that in the Fargate deployment, generated code travels over HTTP through an Application Load Balancer (ALB) before the container saves and executes it. The code may contain special characters, multiline strings, Korean text, and quotes. To preserve that content during transport, write_and_execute_tool separates file writing from execution.</p>
+<p>Sources indicate that the first stage only writes the file. Piping raw code through the HTTP → ALB → bash path risks escaping conflicts at each layer, so the code is Base64-encoded into an ASCII-safe form and restored with base64.b64decode on the container before being saved.</p>
+<p id="sec-mid-30979">Industry observers note that the second stage executes the saved file in a subprocess. A BASH: prefix marks the execution path, and a timeout utility caps long runs.</p>
+<p>Separating file writing from execution makes each stage easier to handle: Base64 encoding avoids shell-escaping conflicts while transferring the code, and the timeout limits how long the resulting process can run.</p>
+<p>According to recent reports, an ALB (Application Load Balancer) sits between AgentCore runtime and Fargate. When the Coder agent invokes write_and_execute_tool, the generated code reaches one of the Fargate tasks as an HTTP request routed through the ALB.</p>
+<p>The ALB does more than load balancing:.</p>
+<p>A custom module, GlobalFargateSessionManager (see global_fargate_coordinator.py in the GitHub repo), manages the full lifecycle of Fargate tasks from creation to termination.</p>
+<p>Long-running agents need a way to retain information beyond their current context. In Effective context engineering for AI agents, Anthropic describes structured note-taking: agents persist notes outside the context window and retrieve them when needed. This provides a basis for the file-based note-taking approach introduced in Part 2.</p>
+<p>According to recent reports, deep Insight stores these notes and other intermediate artifacts in Amazon Simple Storage Service (Amazon S3). S3 gives AgentCore runtime and Fargate a shared storage location that remains available after an individual process ends. The deployment accesses S3 through a VPC endpoint.</p>
+<p>Deep Insight organizes objects under a separate prefix for each session:.</p>
+<p>A single session’s directory looks like this:.</p>
+<p>In this implementation, S3 serves three purposes:.</p>
+<p>Artifact storage: Fargate produces matplotlib charts, preprocessed CSV/Parquet files, and summary statistics. These artifacts are uploaded to S3 when the session completes.</p>
+<p>External memory: The file-based note-taking approach from Part 2 stores intermediate results outside the agent’s context. Other agents can retrieve the details they need, such as the Reporter reading all_results.txt.</p>
+<p>Human feedback: Deep Insight also uses S3 to return strategy-review feedback to the running workflow. The client writes a feedback file and the agent polls for it, as shown in the following code. This polling mechanism is a separate implementation choice from the note-taking pattern.</p>
+<p>The AWS Well-Architected Security Pillar recommends least-privilege access and security controls at multiple layers. For agent systems, these principles apply to the runtime, tool execution environment, service connections, and stored data. The aim is to limit permitted actions and reduce the impact of a failure in any one control.</p>
+<p>Deep Insight applies these principles with private subnets, VPC endpoints, security groups, and IAM roles. Together, these controls govern the path from uploaded CSV data through model inference and Fargate analysis to results stored in S3.</p>
+<p>According to recent reports, deep Insight’s runtime connections, Fargate tasks, and internal ALB use private subnets with no route to an internet gateway. Configured VPC endpoints provide access to the AWS services used by the workflow.</p>
+<p>The VPC endpoints configured by Deep Insight are:.</p>
+<p>Figure 4: VPC architecture diagram.</p>
+<p>Deep Insight’s security groups allow the service-to-service connections required by the workflow:.</p>
+<p>According to recent reports, these controls address different parts of the access path: private subnets limit direct internet exposure, VPC endpoints provide private service connectivity, security groups restrict network traffic, and IAM roles limit permitted actions. Their effectiveness depends on the configuration and permissions at each layer.</p>
+<p>Collect metrics that distinguish model activity, tool execution, failures, and cost. The AWS Well-Architected guidance on workload metrics recommends using measurements to understand behavior and guide improvements. Anthropic’s Writing effective tools for agents also recommends tracking runtime, tool calls, token consumption, and tool errors when evaluating tools.</p>
+<p>In a recent development, deep Insight records per-execution latency and per-agent token usage. In one traced 22.5-minute session, it analyzed 14 days of sales data containing 830 transactions. The Coder generated 9 charts across 14 scripts in the first 8 minutes, the Validator ran 7 verification steps in 2 minutes, and the Reporter compiled the final DOCX over 11 steps.</p>
+<p>Sources indicate that across all 79 Fargate executions in that session, code execution totaled 19.8 seconds. LLM reasoning time was 61 times the code execution time. This ratio describes where time was spent in one run. It is not a before-and-after speedup or a benchmark comparing architectures.</p>
+<p>Sources indicate that agents need tool results to assess progress and decide what to do next. Anthropic’s Building effective agents describes using feedback from the environment, including tool calls and code execution, during this process. Deep Insight’s execution tool returns failure messages and stderr to the agent rather than discarding them. In the traced session, the agent rewrote two failed scripts and continued the analysis.</p>
+<p>The same session also provides a basis for estimating the cost of model calls and supporting infrastructure.</p>
+<p>The estimated cost per session based on public pricing is shown in this table (April 2026, us-west-2):.</p>
+<p>Development and production environments serve different needs. Local execution makes it easier to test and debug a workflow, while production requires controls for concurrency, persistent state, access, and scaling.</p>
+<p>Sources indicate that deep Insight maintains two versions for these purposes. The managed version implements the workload separation, external storage, and layered security described in the preceding sections:.</p>
+<p>Recent findings suggest that harness engineering connects agent behavior with the environment in which it runs. Part 2 examined how agents manage context and check results. This post applied workload separation, external storage, and layered security to a production deployment, using Deep Insight as an implementation example.</p>
+<p>When applying these principles to another agent system, consider the following:.</p>
+<p id="sec-end-30979">Deep Insight is open source. Check out the code and extend it for your domain.</p>
+<p style="margin-top: 25px;">
+<a href="https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="harness-engineering-in-llm-tool-use-via-agent-native-reusable-too-30570.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #30570. Harness Engineering in LLM Tool Use via Agent-Native Reusable Tool Primitives
+        </a>
+        
+        <a href="harness-engineering-as-a-capacity-substitute-for-small-language-m-30156.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #30156. Harness engineering as a capacity substitute for small language models on commodity hardware
+        </a>
+        
+        <a href="industry-news-from-pilot-to-production-what-it-takes-to-deploy-aw-30981.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #30981. Industry News: From pilot to production: What it takes to deploy AWS Quick at enterprise scale
+        </a>
+        
+        <a href="when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-q-30978.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #30978. When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>

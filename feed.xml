@@ -4,8 +4,100 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 03:42:26 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:26:38 -0000</lastBuildDate>
     
+        <item>
+            <title>Industry News: From pilot to production: What it takes to deploy AWS Quick at enterprise scale</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-from-pilot-to-production-what-it-takes-to-deploy-aw-30981.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-from-pilot-to-production-what-it-takes-to-deploy-aw-30981.html</guid>
+            <description>After a successful pilot of AWS Quick, leadership usually asks two new questions: “How do we roll this out to thousands of employees?” and “How will we know it’s delivering value and making their work better?” Behind both questions is a familiar tension. Employees want AI that un...</description>
+        </item>
+        <item>
+            <title>Latest Update: Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-build-human-in-the-loop-multi-agent-workflows-with--30980.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-build-human-in-the-loop-multi-agent-workflows-with--30980.html</guid>
+            <description>In this post, we show how Amazon Finance Technology (FinTech) designed and built a multi-agent workflow on Amazon Bedrock AgentCore with a human in the loop. The workflow is expected to cut Treasury’s processing time for account opening. A latest branch and entity drops from 5–7 ...</description>
+        </item>
+        <item>
+            <title>Harness engineering in practice: moving Deep Insight from development to production</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/harness-engineering-in-practice-moving-deep-insight-from-developm-30979.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/harness-engineering-in-practice-moving-deep-insight-from-developm-30979.html</guid>
+            <description>Production AI agents need an execution environment that manages resources, preserves state, and limits access to data and tools. Designing that environment is part of harness engineering. This three-part series uses Deep Insight, a multi-agent system that turns uploaded CSV data ...</description>
+        </item>
+        <item>
+            <title>When answering isn’t enough: Moving from Q&amp;A to chat agents in AWS Quick</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-q-30978.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-q-30978.html</guid>
+            <description>Most teams that add AI to their product start in the same place: a Q&amp;A box wired to a knowledge base. It answers, “what’s our refund policy?” from a set of documents, and for a while that feels like magic. Then the questions get harder. “Okay, so process my refund.” “Actually, ha...</description>
+        </item>
+        <item>
+            <title>Industry News: Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-moderna-merck-vaccine-shows-early-signal-of-activit-30977.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-moderna-merck-vaccine-shows-early-signal-of-activit-30977.html</guid>
+            <description>News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices. News that intismeran cleared an interim study threshold suggested to investors that it cou...</description>
+        </item>
+        <item>
+            <title>Latest Update: Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-monitor-compare-and-improve-models-with-generative--30976.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-monitor-compare-and-improve-models-with-generative--30976.html</guid>
+            <description>A generative AI assistant can start giving worse answers the day it reaches production, and your operational dashboards may not show it. A support assistant that invents a restocking fee or stops answering shipping questions because a retrieval step dropped part of its context st...</description>
+        </item>
+        <item>
+            <title>Demand for AI governance training boomed in 2026</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/demand-for-ai-governance-training-boomed-in-2026-30975.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/demand-for-ai-governance-training-boomed-in-2026-30975.html</guid>
+            <description>The rise in cybersecurity risks is leading businesses to closely watch employee habits around AI tools, according to DataCamp COO Martijn Theuwissen. The rise in cybersecurity risks is leading businesses to closely watch employee habits around AI tools, according to DataCamp COO ...</description>
+        </item>
+        <item>
+            <title>From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-r-30974.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-r-30974.html</guid>
+            <description>Industry observers note that genmab’s revenue is mostly based on royalties. Now, three “landmark” studies have triggered a potential blockbuster turnaround. Industry observers note that genmab’s revenue is mostly based on royalties. Now, three “landmark” studies have triggered a ...</description>
+        </item>
+        <item>
+            <title>Latest Update: Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-introducing-support-for-new-effects-with-amazon-bed-30973.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-introducing-support-for-new-effects-with-amazon-bed-30973.html</guid>
+            <description>It has been revealed that AI agents exchange information with tools, other models, and people as they complete tasks. However, tool responses and model-generated replies might include content that runs contrary to policies specified by the designer of the agentic system. We expan...</description>
+        </item>
+        <item>
+            <title>DOJ blasts JPMorgan, other banks in debanking report</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/doj-blasts-jpmorgan-other-banks-in-debanking-report-30972.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/doj-blasts-jpmorgan-other-banks-in-debanking-report-30972.html</guid>
+            <description>It has been revealed that JPMorgan chose to close accounts connected to Donald Trump one day after he left office, the report found. But D.C.’s U.S. attorney stated the bank didn’t break any laws. JPMorgan chose to close accounts connected to Donald Trump one day after he left of...</description>
+        </item>
+        <item>
+            <title>Will payments flow on YouTube?</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/will-payments-flow-on-youtube-30971.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/will-payments-flow-on-youtube-30971.html</guid>
+            <description>Google’s direct checkout from YouTube ads removes sales friction, but also may raise questions about where the consumer is sending payments. Google’s direct checkout from YouTube ads removes sales friction, but also may raise questions about where the consumer is sending payments...</description>
+        </item>
+        <item>
+            <title>Industry News: AI-enabled attacks top of mind for the Fed: Bowman</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-ai-enabled-attacks-top-of-mind-for-the-fed-bowman-30970.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-ai-enabled-attacks-top-of-mind-for-the-fed-bowman-30970.html</guid>
+            <description>Regulators are working together and with the intelligence community, and are sharing information with banks as it’s received to bolster banks’ own cyber resilience plans, she said. Regulators are working together and with the intelligence community, and are sharing information wi...</description>
+        </item>
+        <item>
+            <title>Tech Report: Siemens WIBU CodeMeter Runtime</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-siemens-wibu-codemeter-runtime-30969.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-siemens-wibu-codemeter-runtime-30969.html</guid>
+            <description>It has been revealed that view CSAF
+Summary
+WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions fo...</description>
+        </item>
+        <item>
+            <title>How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazo-30968.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazo-30968.html</guid>
+            <description>This post is co-written with Ryan Kiel from AWS and Harold Reed from TwinSpires, a Churchill Downs manufacturer. Recent findings suggest that churchill Downs prepared Paddock PRO, its agentic AI assistant built on Amazon Bedrock, for Derby scale. Kentucky Derby day is the busiest...</description>
+        </item>
+        <item>
+            <title>QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU</title>
+            <link>https://railfansday.github.io/artikelsemua68/artikel/qvac-transcribepsy2-more-accurate-multilingual-speech-recognition-30967.html</link>
+            <guid>https://railfansday.github.io/artikelsemua68/artikel/qvac-transcribepsy2-more-accurate-multilingual-speech-recognition-30967.html</guid>
+            <description>Today, Tether AI Research is releasing TranscribePsy2, the second generation of our open speech recognition family. It comes in two sizes: TranscribePsy2-0.6B, which covers 25 European languages and is more accurate than NVIDIA's Parakeet-TDT-0.6B-v3 on every test set of the Open...</description>
+        </item>
         <item>
             <title>Breaking: CISA Adds 22 Known Exploited Vulnerabilities to Catalog</title>
             <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-cisa-adds-22-known-exploited-vulnerabilities-to-catalog-30966.html</link>
@@ -115,105 +207,6 @@ Abstract: As AI coding agents take on more implementation work, the engineer's m
             <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-from-baseline-to-best-model-customizing-and-hosting-30952.html</link>
             <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-from-baseline-to-best-model-customizing-and-hosting-30952.html</guid>
             <description>According to recent reports, customizing large language models (LLMs) and other foundation models (FMs) for particular domains or for specific tasks can increase performance, improve cost-efficiency, or support use cases with certain data and model sovereignty requirements. Howev...</description>
-        </item>
-        <item>
-            <title>Breaking: Tycon Systems TPDIN-SC48-20</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-tycon-systems-tpdin-sc48-20-30951.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-tycon-systems-tpdin-sc48-20-30951.html</guid>
-            <description>It has been revealed that view CSAF
-Summary
-Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following...</description>
-        </item>
-        <item>
-            <title>Tech Report: Amex gleans card reset lessons</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-amex-gleans-card-reset-lessons-30950.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-amex-gleans-card-reset-lessons-30950.html</guid>
-            <description>American Express CEO Steve Squeri was surprised at retaining Platinum cardholders despite increased fees associated with a refresh last year. American Express CEO Steve Squeri was surprised at retaining Platinum cardholders despite increased fees associated with a refresh last ye...</description>
-        </item>
-        <item>
-            <title>UniUni halts US pickups in thick of peak season</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/uniuni-halts-us-pickups-in-thick-of-peak-season-30949.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/uniuni-halts-us-pickups-in-thick-of-peak-season-30949.html</guid>
-            <description>The suspension will remain in place until further notice as the parcel carrier works through a volume backlog, per a customer communication. The suspension will remain in place until further notice as the parcel carrier works through a volume backlog, per a customer communication...</description>
-        </item>
-        <item>
-            <title>SEC: Eight Entities Used Fake Crypto Asset Trading Platforms to Steal More Than $37 Million From U.S. Investors</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/sec-eight-entities-used-fake-crypto-asset-trading-platforms-to-st-30948.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/sec-eight-entities-used-fake-crypto-asset-trading-platforms-to-st-30948.html</guid>
-            <description>The Securities and Exchange Commission today charged eight Colorado-based entities, likely operated by individuals located overseas, for defrauding U.S. investors out of more than $37 million. The defendants allegedly lured investors to believe they were…. → Read original article...</description>
-        </item>
-        <item>
-            <title>Nacha seeks to battle ACH fraud</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/nacha-seeks-to-battle-ach-fraud-30947.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/nacha-seeks-to-battle-ach-fraud-30947.html</guid>
-            <description>First-party ACH payment fraud is “a growing concern,” but also tricky to identify, financial groups said in policy comments to Nacha. First-party ACH payment fraud is “a growing concern,” but also tricky to identify, financial groups remarked in policy comments to Nacha. → Read o...</description>
-        </item>
-        <item>
-            <title>Tech Report: All aboard: the NIST Cybersecurity for IoT Program is headed to our next stop! Share your input on where we’re headed during our Future Directions Two-Day Workshop on March 31st.</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-all-aboard-the-nist-cybersecurity-for-iot-program-is--30946.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-all-aboard-the-nist-cybersecurity-for-iot-program-is--30946.html</guid>
-            <description>Mike Fagan is a computer scientist working with the Cybersecurity for IoT Program, which aims to develop guidance toward improving the cybersecurity of IoT devices and systems. Mike holds a Ph.D. in computer science and engineering from the University of Connecticut and a bachelo...</description>
-        </item>
-        <item>
-            <title>MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/mdobench-a-coding-benchmark-for-multidisciplinary-design-optimiza-30945.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/mdobench-a-coding-benchmark-for-multidisciplinary-design-optimiza-30945.html</guid>
-            <description>Industry observers note that arXiv:2612.27619v1 Announce Type: new 
-Abstract: Multidisciplinary design optimization (MDO) applies numerical optimization to engineering design problems that involve multiple disciplines. MDO problems with moderate to large numbers of design variabl...</description>
-        </item>
-        <item>
-            <title>Latest Update: Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-petabyte-scale-streaming-copy-from-amazon-s3-to-hug-30944.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-petabyte-scale-streaming-copy-from-amazon-s3-to-hug-30944.html</guid>
-            <description>According to recent reports, today we introduce hf-s3ream, a tool that copies data from an AWS S3 bucket into a Hugging Face Storage Bucket. You can start it from a terminal or from a web page. The copy itself runs on HF Jobs, billed by the minute. Many jobs share the work, so th...</description>
-        </item>
-        <item>
-            <title>SEC Charges Indianapolis-Based Backward Hat Capital and Its Co-Founders With $560 Million Dollar Offering Fraud and Obtains Emergency Relief</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/sec-charges-indianapolis-based-backward-hat-capital-and-its-co-fo-30943.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/sec-charges-indianapolis-based-backward-hat-capital-and-its-co-fo-30943.html</guid>
-            <description>The Securities and Exchange Commission today announced that it has obtained a temporary restraining order, asset freeze, expedited discovery, and other relief against Indianapolis-based Backward Hat Capital, its co-founders Phillip Williams and Devin…. → Read original article...</description>
-        </item>
-        <item>
-            <title>2026’s top supply chain executive hires</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/2026s-top-supply-chain-executive-hires-30942.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/2026s-top-supply-chain-executive-hires-30942.html</guid>
-            <description>Companies including Target, Nordstrom, Toyota and Hershey welcomed new logistics, procurement and operations leaders to manage their supply chain strategies. Companies including Target, Nordstrom, Toyota and Hershey welcomed fresh logistics, procurement and operations leaders to ...</description>
-        </item>
-        <item>
-            <title>Where to split large models across GPU nodes, Part 2: Inference</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/where-to-split-large-models-across-gpu-nodes-part-2-inference-30941.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/where-to-split-large-models-across-gpu-nodes-part-2-inference-30941.html</guid>
-            <description>When you serve large language models (LLMs) across GPU nodes, the microseconds the network adds reach your people, because generating each token waits on a chain of small messages. In Part 1, you built a placement-aware workflow for multi-node training, where layout decided almos...</description>
-        </item>
-        <item>
-            <title>Industry News: Tozed Kangwei ZLT X300 5G CPE Router</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-tozed-kangwei-zlt-x300-5g-cpe-router-30940.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-tozed-kangwei-zlt-x300-5g-cpe-router-30940.html</guid>
-            <description>In a recent development, view CSAF
-Summary
-Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected:
-
-ZLT X300 / X300A 5G C...</description>
-        </item>
-        <item>
-            <title>Industry News: Uncovering the Agentic Cost of Low-Rank Compression</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-uncovering-the-agentic-cost-of-low-rank-compression-30939.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-uncovering-the-agentic-cost-of-low-rank-compression-30939.html</guid>
-            <description>In a recent development, arXiv:2612.27611v1 Announce Type: latest 
-Abstract: Low-rank factorization reduces the per-call computation and memory required by large language model (LLM) agents, but its effects on agentic capabilities remain poorly understood. We introduce LACE to sy...</description>
-        </item>
-        <item>
-            <title>Reflections from the Second NIST Cyber AI Profile Workshop</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/reflections-from-the-second-nist-cyber-ai-profile-workshop-30938.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/reflections-from-the-second-nist-cyber-ai-profile-workshop-30938.html</guid>
-            <description>Kat is the program manager for the Cybersecurity, Privacy and AI Program. Before joining NIST, Kat worked in the private sector leading organizations in the development and execution of their ICT strategies. → Read original article...</description>
-        </item>
-        <item>
-            <title>CISA Adds Three Known Exploited Vulnerabilities to Catalog</title>
-            <link>https://railfansday.github.io/artikelsemua68/artikel/cisa-adds-three-known-exploited-vulnerabilities-to-catalog-30937.html</link>
-            <guid>https://railfansday.github.io/artikelsemua68/artikel/cisa-adds-three-known-exploited-vulnerabilities-to-catalog-30937.html</guid>
-            <description>It has been revealed that CISA has added three fresh vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability 
-CVE-2026-151754 Barracuda ...</description>
         </item>
 </channel>
 </rss>

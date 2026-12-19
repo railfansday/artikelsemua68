@@ -4,8 +4,26 @@
     <title>Portal Berita - AI & Tech</title>
     <link>https://railfansday.github.io/artikelsemua68/</link>
     <description>Curated news feed for AI & Tech.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 03:42:26 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:26:38 -0000</lastBuildDate>
     
+            <item>
+                <title>Latest Update: Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/latest-update-monitor-compare-and-improve-models-with-generative--30976.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/latest-update-monitor-compare-and-improve-models-with-generative--30976.html</guid>
+                <description>A generative AI assistant can start giving worse answers the day it reaches production, and your operational dashboards may not show it. A support assistant that invents a restocking fee or stops answering shipping questions because a retrieval step dropped part of its context st...</description>
+            </item>
+            <item>
+                <title>Demand for AI governance training boomed in 2026</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/demand-for-ai-governance-training-boomed-in-2026-30975.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/demand-for-ai-governance-training-boomed-in-2026-30975.html</guid>
+                <description>The rise in cybersecurity risks is leading businesses to closely watch employee habits around AI tools, according to DataCamp COO Martijn Theuwissen. The rise in cybersecurity risks is leading businesses to closely watch employee habits around AI tools, according to DataCamp COO ...</description>
+            </item>
+            <item>
+                <title>Industry News: AI-enabled attacks top of mind for the Fed: Bowman</title>
+                <link>https://railfansday.github.io/artikelsemua68/artikel/industry-news-ai-enabled-attacks-top-of-mind-for-the-fed-bowman-30970.html</link>
+                <guid>https://railfansday.github.io/artikelsemua68/artikel/industry-news-ai-enabled-attacks-top-of-mind-for-the-fed-bowman-30970.html</guid>
+                <description>Regulators are working together and with the intelligence community, and are sharing information with banks as it’s received to bolster banks’ own cyber resilience plans, she said. Regulators are working together and with the intelligence community, and are sharing information wi...</description>
+            </item>
             <item>
                 <title>Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill</title>
                 <link>https://railfansday.github.io/artikelsemua68/artikel/governing-an-ai-built-evaluation-a-controlled-study-of-the-audit--30953.html</link>
@@ -79,24 +97,6 @@ Abstract: Multi-agent path finding (MAPF) algorithms assume agents that occupy o
                 <link>https://railfansday.github.io/artikelsemua68/artikel/tech-report-how-visma-is-building-a-software-business-for-the-ai--30893.html</link>
                 <guid>https://railfansday.github.io/artikelsemua68/artikel/tech-report-how-visma-is-building-a-software-business-for-the-ai--30893.html</guid>
                 <description>What does it take to scale a software business in the AI age? Visma’s CEO Merete Hverven shares lessons on acquisitions, innovation, and building an organization ready for change. → Read original article...</description>
-            </item>
-            <item>
-                <title>Rethinking work for the AI era: A conversation with UKG’s Prakash Kota</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/rethinking-work-for-the-ai-era-a-conversation-with-ukgs-prakash-k-30890.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/rethinking-work-for-the-ai-era-a-conversation-with-ukgs-prakash-k-30890.html</guid>
-                <description>UKG’s chief transformation officer explains why companies should redesign work around AI and why the people side of change matters most for progress. → Read original article...</description>
-            </item>
-            <item>
-                <title>Breaking: The trust imperative: Getting AI-era financial metrics right</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/breaking-the-trust-imperative-getting-ai-era-financial-metrics-ri-30889.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/breaking-the-trust-imperative-getting-ai-era-financial-metrics-ri-30889.html</guid>
-                <description>Our study revealed flaws in how popular LLMs retrieve figures and calculate metrics. Here’s what investors, analysts, and CFOs need to know. → Read original article...</description>
-            </item>
-            <item>
-                <title>Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2</title>
-                <link>https://railfansday.github.io/artikelsemua68/artikel/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2-30883.html</link>
-                <guid>https://railfansday.github.io/artikelsemua68/artikel/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2-30883.html</guid>
-                <description>According to recent reports, GS Caltex, a Korean energy and petrochemical manufacturer, runs machine learning (ML) models on Amazon SageMaker AI that predict product quality and yield across its refining and petrochemical processes. Process engineers build some of them in Amazon ...</description>
             </item>
 </channel>
 </rss>
